@@ -1,0 +1,1016 @@
+=== ITENS DE FERRAMENTAS ===
+gto:aluminum_axe_basic | Orebound_BP/items/aluminum_axe_basic.json
+gto:aluminum_battle_axe | Orebound_BP/items/aluminum_battle_axe.json
+gto:aluminum_hammer | Orebound_BP/items/aluminum_hammer.json
+gto:aluminum_hoe | Orebound_BP/items/aluminum_hoe.json
+gto:aluminum_pickaxe | Orebound_BP/items/aluminum_pickaxe.json
+gto:aluminum_scythe | Orebound_BP/items/aluminum_scythe.json
+gto:aluminum_shears | Orebound_BP/items/aluminum_shears.json
+gto:aluminum_shovel | Orebound_BP/items/aluminum_shovel.json
+gto:aluminum_shovel_basic | Orebound_BP/items/aluminum_shovel_basic.json
+gto:aquamarine_battle_axe | Orebound_BP/items/aquamarine_battle_axe.json
+gto:aquamarine_excavator | Orebound_BP/items/aquamarine_excavator.json
+gto:aquamarine_hammer | Orebound_BP/items/aquamarine_hammer.json
+gto:aquamarine_hoe | Orebound_BP/items/aquamarine_hoe.json
+gto:aquamarine_pickaxe | Orebound_BP/items/aquamarine_pickaxe.json
+gto:aquamarine_scythe | Orebound_BP/items/aquamarine_scythe.json
+gto:aquamarine_shears | Orebound_BP/items/aquamarine_shears.json
+gto:aquamarine_shovel | Orebound_BP/items/aquamarine_shovel.json
+gto:copper_battle_axe | Orebound_BP/items/copper_battle_axe.json
+gto:copper_excavator | Orebound_BP/items/copper_excavator.json
+gto:copper_hammer | Orebound_BP/items/copper_hammer.json
+gto:copper_scythe | Orebound_BP/items/copper_scythe.json
+gto:copper_shears | Orebound_BP/items/copper_shears.json
+gto:diamond_battle_axe | Orebound_BP/items/diamond_battle_axe.json
+gto:diamond_excavator | Orebound_BP/items/diamond_excavator.json
+gto:diamond_hammer | Orebound_BP/items/diamond_hammer.json
+gto:diamond_scythe | Orebound_BP/items/diamond_scythe.json
+gto:diamond_shears | Orebound_BP/items/diamond_shears.json
+gto:emerald_battle_axe | Orebound_BP/items/emerald_battle_axe.json
+gto:emerald_excavator | Orebound_BP/items/emerald_excavator.json
+gto:emerald_hammer | Orebound_BP/items/emerald_hammer.json
+gto:emerald_hoe | Orebound_BP/items/emerald_hoe.json
+gto:emerald_pickaxe | Orebound_BP/items/emerald_pickaxe.json
+gto:emerald_scythe | Orebound_BP/items/emerald_scythe.json
+gto:emerald_shears | Orebound_BP/items/emerald_shears.json
+gto:emerald_shovel | Orebound_BP/items/emerald_shovel.json
+gto:gold_battle_axe | Orebound_BP/items/gold_battle_axe.json
+gto:gold_excavator | Orebound_BP/items/gold_excavator.json
+gto:gold_hammer | Orebound_BP/items/gold_hammer.json
+gto:gold_scythe | Orebound_BP/items/gold_scythe.json
+gto:gold_shears | Orebound_BP/items/gold_shears.json
+gto:iron_battle_axe | Orebound_BP/items/iron_battle_axe.json
+gto:iron_excavator | Orebound_BP/items/iron_excavator.json
+gto:iron_hammer | Orebound_BP/items/iron_hammer.json
+gto:iron_scythe | Orebound_BP/items/iron_scythe.json
+gto:iron_shears | Orebound_BP/items/iron_shears.json
+gto:lapis_battle_axe | Orebound_BP/items/lapis_battle_axe.json
+gto:lapis_excavator | Orebound_BP/items/lapis_excavator.json
+gto:lapis_hammer | Orebound_BP/items/lapis_hammer.json
+gto:lapis_hoe | Orebound_BP/items/lapis_hoe.json
+gto:lapis_pickaxe | Orebound_BP/items/lapis_pickaxe.json
+gto:lapis_scythe | Orebound_BP/items/lapis_scythe.json
+gto:lapis_shears | Orebound_BP/items/lapis_shears.json
+gto:lapis_shovel | Orebound_BP/items/lapis_shovel.json
+gto:lead_axe_basic | Orebound_BP/items/lead_axe_basic.json
+gto:lead_battle_axe | Orebound_BP/items/lead_battle_axe.json
+gto:lead_hammer | Orebound_BP/items/lead_hammer.json
+gto:lead_hoe | Orebound_BP/items/lead_hoe.json
+gto:lead_pickaxe | Orebound_BP/items/lead_pickaxe.json
+gto:lead_scythe | Orebound_BP/items/lead_scythe.json
+gto:lead_shears | Orebound_BP/items/lead_shears.json
+gto:lead_shovel | Orebound_BP/items/lead_shovel.json
+gto:lead_shovel_basic | Orebound_BP/items/lead_shovel_basic.json
+gto:netherite_battle_axe | Orebound_BP/items/netherite_battle_axe.json
+gto:netherite_excavator | Orebound_BP/items/netherite_excavator.json
+gto:netherite_hammer | Orebound_BP/items/netherite_hammer.json
+gto:netherite_scythe | Orebound_BP/items/netherite_scythe.json
+gto:netherite_shears | Orebound_BP/items/netherite_shears.json
+gto:nickel_axe_basic | Orebound_BP/items/nickel_axe_basic.json
+gto:nickel_battle_axe | Orebound_BP/items/nickel_battle_axe.json
+gto:nickel_hammer | Orebound_BP/items/nickel_hammer.json
+gto:nickel_hoe | Orebound_BP/items/nickel_hoe.json
+gto:nickel_pickaxe | Orebound_BP/items/nickel_pickaxe.json
+gto:nickel_scythe | Orebound_BP/items/nickel_scythe.json
+gto:nickel_shears | Orebound_BP/items/nickel_shears.json
+gto:nickel_shovel | Orebound_BP/items/nickel_shovel.json
+gto:nickel_shovel_basic | Orebound_BP/items/nickel_shovel_basic.json
+gto:opal_battle_axe | Orebound_BP/items/opal_battle_axe.json
+gto:opal_excavator | Orebound_BP/items/opal_excavator.json
+gto:opal_hammer | Orebound_BP/items/opal_hammer.json
+gto:opal_hoe | Orebound_BP/items/opal_hoe.json
+gto:opal_pickaxe | Orebound_BP/items/opal_pickaxe.json
+gto:opal_scythe | Orebound_BP/items/opal_scythe.json
+gto:opal_shears | Orebound_BP/items/opal_shears.json
+gto:opal_shovel | Orebound_BP/items/opal_shovel.json
+gto:peridot_battle_axe | Orebound_BP/items/peridot_battle_axe.json
+gto:peridot_excavator | Orebound_BP/items/peridot_excavator.json
+gto:peridot_hammer | Orebound_BP/items/peridot_hammer.json
+gto:peridot_hoe | Orebound_BP/items/peridot_hoe.json
+gto:peridot_pickaxe | Orebound_BP/items/peridot_pickaxe.json
+gto:peridot_scythe | Orebound_BP/items/peridot_scythe.json
+gto:peridot_shears | Orebound_BP/items/peridot_shears.json
+gto:peridot_shovel | Orebound_BP/items/peridot_shovel.json
+gto:platinum_axe_basic | Orebound_BP/items/platinum_axe_basic.json
+gto:platinum_battle_axe | Orebound_BP/items/platinum_battle_axe.json
+gto:platinum_hammer | Orebound_BP/items/platinum_hammer.json
+gto:platinum_hoe | Orebound_BP/items/platinum_hoe.json
+gto:platinum_pickaxe | Orebound_BP/items/platinum_pickaxe.json
+gto:platinum_scythe | Orebound_BP/items/platinum_scythe.json
+gto:platinum_shears | Orebound_BP/items/platinum_shears.json
+gto:platinum_shovel | Orebound_BP/items/platinum_shovel.json
+gto:platinum_shovel_basic | Orebound_BP/items/platinum_shovel_basic.json
+gto:redstone_battle_axe | Orebound_BP/items/redstone_battle_axe.json
+gto:redstone_excavator | Orebound_BP/items/redstone_excavator.json
+gto:redstone_hammer | Orebound_BP/items/redstone_hammer.json
+gto:redstone_hoe | Orebound_BP/items/redstone_hoe.json
+gto:redstone_pickaxe | Orebound_BP/items/redstone_pickaxe.json
+gto:redstone_scythe | Orebound_BP/items/redstone_scythe.json
+gto:redstone_shears | Orebound_BP/items/redstone_shears.json
+gto:redstone_shovel | Orebound_BP/items/redstone_shovel.json
+gto:rose_quartz_battle_axe | Orebound_BP/items/rose_quartz_battle_axe.json
+gto:rose_quartz_excavator | Orebound_BP/items/rose_quartz_excavator.json
+gto:rose_quartz_hammer | Orebound_BP/items/rose_quartz_hammer.json
+gto:rose_quartz_hoe | Orebound_BP/items/rose_quartz_hoe.json
+gto:rose_quartz_pickaxe | Orebound_BP/items/rose_quartz_pickaxe.json
+gto:rose_quartz_scythe | Orebound_BP/items/rose_quartz_scythe.json
+gto:rose_quartz_shears | Orebound_BP/items/rose_quartz_shears.json
+gto:rose_quartz_shovel | Orebound_BP/items/rose_quartz_shovel.json
+gto:ruby_battle_axe | Orebound_BP/items/ruby_battle_axe.json
+gto:ruby_excavator | Orebound_BP/items/ruby_excavator.json
+gto:ruby_hammer | Orebound_BP/items/ruby_hammer.json
+gto:ruby_hoe | Orebound_BP/items/ruby_hoe.json
+gto:ruby_pickaxe | Orebound_BP/items/ruby_pickaxe.json
+gto:ruby_scythe | Orebound_BP/items/ruby_scythe.json
+gto:ruby_shears | Orebound_BP/items/ruby_shears.json
+gto:ruby_shovel | Orebound_BP/items/ruby_shovel.json
+gto:sapphire_battle_axe | Orebound_BP/items/sapphire_battle_axe.json
+gto:sapphire_excavator | Orebound_BP/items/sapphire_excavator.json
+gto:sapphire_hammer | Orebound_BP/items/sapphire_hammer.json
+gto:sapphire_hoe | Orebound_BP/items/sapphire_hoe.json
+gto:sapphire_pickaxe | Orebound_BP/items/sapphire_pickaxe.json
+gto:sapphire_scythe | Orebound_BP/items/sapphire_scythe.json
+gto:sapphire_shears | Orebound_BP/items/sapphire_shears.json
+gto:sapphire_shovel | Orebound_BP/items/sapphire_shovel.json
+gto:silver_axe_basic | Orebound_BP/items/silver_axe_basic.json
+gto:silver_battle_axe | Orebound_BP/items/silver_battle_axe.json
+gto:silver_hammer | Orebound_BP/items/silver_hammer.json
+gto:silver_hoe | Orebound_BP/items/silver_hoe.json
+gto:silver_pickaxe | Orebound_BP/items/silver_pickaxe.json
+gto:silver_scythe | Orebound_BP/items/silver_scythe.json
+gto:silver_shears | Orebound_BP/items/silver_shears.json
+gto:silver_shovel | Orebound_BP/items/silver_shovel.json
+gto:silver_shovel_basic | Orebound_BP/items/silver_shovel_basic.json
+gto:stone_battle_axe | Orebound_BP/items/stone_battle_axe.json
+gto:stone_excavator | Orebound_BP/items/stone_excavator.json
+gto:stone_hammer | Orebound_BP/items/stone_hammer.json
+gto:stone_scythe | Orebound_BP/items/stone_scythe.json
+gto:stone_shears | Orebound_BP/items/stone_shears.json
+gto:tin_axe_basic | Orebound_BP/items/tin_axe_basic.json
+gto:tin_battle_axe | Orebound_BP/items/tin_battle_axe.json
+gto:tin_hammer | Orebound_BP/items/tin_hammer.json
+gto:tin_hoe | Orebound_BP/items/tin_hoe.json
+gto:tin_pickaxe | Orebound_BP/items/tin_pickaxe.json
+gto:tin_scythe | Orebound_BP/items/tin_scythe.json
+gto:tin_shears | Orebound_BP/items/tin_shears.json
+gto:tin_shovel | Orebound_BP/items/tin_shovel.json
+gto:tin_shovel_basic | Orebound_BP/items/tin_shovel_basic.json
+gto:titanium_axe_basic | Orebound_BP/items/titanium_axe_basic.json
+gto:titanium_battle_axe | Orebound_BP/items/titanium_battle_axe.json
+gto:titanium_hammer | Orebound_BP/items/titanium_hammer.json
+gto:titanium_hoe | Orebound_BP/items/titanium_hoe.json
+gto:titanium_pickaxe | Orebound_BP/items/titanium_pickaxe.json
+gto:titanium_scythe | Orebound_BP/items/titanium_scythe.json
+gto:titanium_shears | Orebound_BP/items/titanium_shears.json
+gto:titanium_shovel | Orebound_BP/items/titanium_shovel.json
+gto:titanium_shovel_basic | Orebound_BP/items/titanium_shovel_basic.json
+gto:topaz_battle_axe | Orebound_BP/items/topaz_battle_axe.json
+gto:topaz_excavator | Orebound_BP/items/topaz_excavator.json
+gto:topaz_hammer | Orebound_BP/items/topaz_hammer.json
+gto:topaz_hoe | Orebound_BP/items/topaz_hoe.json
+gto:topaz_pickaxe | Orebound_BP/items/topaz_pickaxe.json
+gto:topaz_scythe | Orebound_BP/items/topaz_scythe.json
+gto:topaz_shears | Orebound_BP/items/topaz_shears.json
+gto:topaz_shovel | Orebound_BP/items/topaz_shovel.json
+gto:uranium_axe_basic | Orebound_BP/items/uranium_axe_basic.json
+gto:uranium_battle_axe | Orebound_BP/items/uranium_battle_axe.json
+gto:uranium_hammer | Orebound_BP/items/uranium_hammer.json
+gto:uranium_hoe | Orebound_BP/items/uranium_hoe.json
+gto:uranium_pickaxe | Orebound_BP/items/uranium_pickaxe.json
+gto:uranium_scythe | Orebound_BP/items/uranium_scythe.json
+gto:uranium_shears | Orebound_BP/items/uranium_shears.json
+gto:uranium_shovel | Orebound_BP/items/uranium_shovel.json
+gto:uranium_shovel_basic | Orebound_BP/items/uranium_shovel_basic.json
+gto:wood_battle_axe | Orebound_BP/items/wood_battle_axe.json
+gto:wood_excavator | Orebound_BP/items/wood_excavator.json
+gto:wood_hammer | Orebound_BP/items/wood_hammer.json
+gto:wood_scythe | Orebound_BP/items/wood_scythe.json
+gto:wood_shears | Orebound_BP/items/wood_shears.json
+gto:zinc_axe_basic | Orebound_BP/items/zinc_axe_basic.json
+gto:zinc_battle_axe | Orebound_BP/items/zinc_battle_axe.json
+gto:zinc_hammer | Orebound_BP/items/zinc_hammer.json
+gto:zinc_hoe | Orebound_BP/items/zinc_hoe.json
+gto:zinc_pickaxe | Orebound_BP/items/zinc_pickaxe.json
+gto:zinc_scythe | Orebound_BP/items/zinc_scythe.json
+gto:zinc_shears | Orebound_BP/items/zinc_shears.json
+gto:zinc_shovel | Orebound_BP/items/zinc_shovel.json
+gto:zinc_shovel_basic | Orebound_BP/items/zinc_shovel_basic.json
+
+=== ROLES REGISTRADAS ===
+gto:tin_hammer | hammer
+gto:tin_scythe | scythe
+gto:tin_shovel | shovel
+gto:aluminum_hammer | hammer
+gto:aluminum_scythe | scythe
+gto:aluminum_shovel | shovel
+gto:zinc_hammer | hammer
+gto:zinc_scythe | scythe
+gto:zinc_shovel | shovel
+gto:lead_hammer | hammer
+gto:lead_scythe | scythe
+gto:lead_shovel | shovel
+gto:silver_hammer | hammer
+gto:silver_scythe | scythe
+gto:silver_shovel | shovel
+gto:nickel_hammer | hammer
+gto:nickel_scythe | scythe
+gto:nickel_shovel | shovel
+gto:platinum_hammer | hammer
+gto:platinum_scythe | scythe
+gto:platinum_shovel | shovel
+gto:uranium_hammer | hammer
+gto:uranium_scythe | scythe
+gto:uranium_shovel | shovel
+gto:titanium_hammer | hammer
+gto:titanium_scythe | scythe
+gto:titanium_shovel | shovel
+gto:wood_hammer | hammer
+gto:wood_scythe | scythe
+gto:wood_excavator | shovel
+gto:stone_hammer | hammer
+gto:stone_scythe | scythe
+gto:stone_excavator | shovel
+gto:copper_hammer | hammer
+gto:copper_scythe | scythe
+gto:copper_excavator | shovel
+gto:iron_hammer | hammer
+gto:iron_scythe | scythe
+gto:iron_excavator | shovel
+gto:gold_hammer | hammer
+gto:gold_scythe | scythe
+gto:gold_excavator | shovel
+gto:diamond_hammer | hammer
+gto:diamond_scythe | scythe
+gto:diamond_excavator | shovel
+gto:netherite_hammer | hammer
+gto:netherite_scythe | scythe
+gto:netherite_excavator | shovel
+gto:emerald_hammer | hammer
+gto:emerald_scythe | scythe
+gto:emerald_excavator | shovel
+gto:redstone_hammer | hammer
+gto:redstone_scythe | scythe
+gto:redstone_excavator | shovel
+gto:lapis_hammer | hammer
+gto:lapis_scythe | scythe
+gto:lapis_excavator | shovel
+gto:ruby_hammer | hammer
+gto:ruby_scythe | scythe
+gto:ruby_excavator | shovel
+gto:topaz_hammer | hammer
+gto:topaz_scythe | scythe
+gto:topaz_excavator | shovel
+gto:opal_hammer | hammer
+gto:opal_scythe | scythe
+gto:opal_excavator | shovel
+gto:peridot_hammer | hammer
+gto:peridot_scythe | scythe
+gto:peridot_excavator | shovel
+gto:sapphire_hammer | hammer
+gto:sapphire_scythe | scythe
+gto:sapphire_excavator | shovel
+gto:aquamarine_hammer | hammer
+gto:aquamarine_scythe | scythe
+gto:aquamarine_excavator | shovel
+gto:rose_quartz_hammer | hammer
+gto:rose_quartz_scythe | scythe
+gto:rose_quartz_excavator | shovel
+
+=== RECEITAS DE FERRAMENTAS ===
+Orebound_BP/recipes/aluminum_axe_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aluminum_axe_basic"}, "tags": ["crafting_table"], "pattern": ["II", "IS", " S"], "key": {"I": {"item": "gto:aluminum_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:aluminum_axe_basic", "count": 1}}}
+Orebound_BP/recipes/aluminum_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aluminum_battle_axe"}, "tags": ["crafting_table"], "pattern": ["BIB", "IS ", " S "], "key": {"B": {"item": "gto:aluminum_block"}, "I": {"item": "gto:aluminum_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:aluminum_battle_axe", "count": 1}}}
+Orebound_BP/recipes/aluminum_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aluminum_hammer"}, "tags": ["crafting_table"], "pattern": ["BIB", " S ", " S "], "key": {"B": {"item": "gto:aluminum_block"}, "I": {"item": "gto:aluminum_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:aluminum_hammer", "count": 1}}}
+Orebound_BP/recipes/aluminum_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aluminum_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:aluminum_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:aluminum_hoe", "count": 1}}}
+Orebound_BP/recipes/aluminum_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aluminum_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:aluminum_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:aluminum_pickaxe", "count": 1}}}
+Orebound_BP/recipes/aluminum_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aluminum_scythe"}, "tags": ["crafting_table"], "pattern": ["IIB", "  S", "  S"], "key": {"B": {"item": "gto:aluminum_block"}, "I": {"item": "gto:aluminum_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:aluminum_scythe", "count": 1}}}
+Orebound_BP/recipes/aluminum_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aluminum_shears"}, "tags": ["crafting_table"], "pattern": ["I ", " I"], "key": {"I": {"item": "gto:aluminum_ingot"}}, "result": {"item": "gto:aluminum_shears", "count": 1}}}
+Orebound_BP/recipes/aluminum_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aluminum_shovel"}, "tags": ["crafting_table"], "pattern": ["B", "S", "S"], "key": {"B": {"item": "gto:aluminum_block"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:aluminum_shovel", "count": 1}}}
+Orebound_BP/recipes/aluminum_shovel_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aluminum_shovel_basic"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:aluminum_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:aluminum_shovel_basic", "count": 1}}}
+Orebound_BP/recipes/aquamarine_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aquamarine_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "gto:aquamarine"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:aquamarine_battle_axe", "count": 1}}}
+Orebound_BP/recipes/aquamarine_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aquamarine_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "gto:aquamarine"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:aquamarine_excavator", "count": 1}}}
+Orebound_BP/recipes/aquamarine_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aquamarine_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "gto:aquamarine"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:aquamarine_hammer", "count": 1}}}
+Orebound_BP/recipes/aquamarine_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aquamarine_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:aquamarine"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:aquamarine_hoe", "count": 1}}}
+Orebound_BP/recipes/aquamarine_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aquamarine_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:aquamarine"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:aquamarine_pickaxe", "count": 1}}}
+Orebound_BP/recipes/aquamarine_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aquamarine_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "gto:aquamarine"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:aquamarine_scythe", "count": 1}}}
+Orebound_BP/recipes/aquamarine_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aquamarine_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "gto:aquamarine"}}, "result": {"item": "gto:aquamarine_shears", "count": 1}}}
+Orebound_BP/recipes/aquamarine_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:aquamarine_shovel"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:aquamarine"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:aquamarine_shovel", "count": 1}}}
+Orebound_BP/recipes/copper_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:copper_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "minecraft:copper_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:copper_battle_axe", "count": 1}}}
+Orebound_BP/recipes/copper_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:copper_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "minecraft:copper_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:copper_excavator", "count": 1}}}
+Orebound_BP/recipes/copper_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:copper_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "minecraft:copper_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:copper_hammer", "count": 1}}}
+Orebound_BP/recipes/copper_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:copper_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "minecraft:copper_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:copper_scythe", "count": 1}}}
+Orebound_BP/recipes/copper_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:copper_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "minecraft:copper_ingot"}}, "result": {"item": "gto:copper_shears", "count": 1}}}
+Orebound_BP/recipes/diamond_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:diamond_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "minecraft:diamond"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:diamond_battle_axe", "count": 1}}}
+Orebound_BP/recipes/diamond_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:diamond_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "minecraft:diamond"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:diamond_excavator", "count": 1}}}
+Orebound_BP/recipes/diamond_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:diamond_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "minecraft:diamond"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:diamond_hammer", "count": 1}}}
+Orebound_BP/recipes/diamond_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:diamond_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "minecraft:diamond"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:diamond_scythe", "count": 1}}}
+Orebound_BP/recipes/diamond_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:diamond_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "minecraft:diamond"}}, "result": {"item": "gto:diamond_shears", "count": 1}}}
+Orebound_BP/recipes/emerald_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:emerald_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "minecraft:emerald"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:emerald_battle_axe", "count": 1}}}
+Orebound_BP/recipes/emerald_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:emerald_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "minecraft:emerald"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:emerald_excavator", "count": 1}}}
+Orebound_BP/recipes/emerald_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:emerald_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "minecraft:emerald"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:emerald_hammer", "count": 1}}}
+Orebound_BP/recipes/emerald_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:emerald_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "minecraft:emerald"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:emerald_hoe", "count": 1}}}
+Orebound_BP/recipes/emerald_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:emerald_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "minecraft:emerald"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:emerald_pickaxe", "count": 1}}}
+Orebound_BP/recipes/emerald_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:emerald_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "minecraft:emerald"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:emerald_scythe", "count": 1}}}
+Orebound_BP/recipes/emerald_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:emerald_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "minecraft:emerald"}}, "result": {"item": "gto:emerald_shears", "count": 1}}}
+Orebound_BP/recipes/emerald_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:emerald_shovel"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "minecraft:emerald"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:emerald_shovel", "count": 1}}}
+Orebound_BP/recipes/gold_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:gold_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "minecraft:gold_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:gold_battle_axe", "count": 1}}}
+Orebound_BP/recipes/gold_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:gold_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "minecraft:gold_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:gold_excavator", "count": 1}}}
+Orebound_BP/recipes/gold_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:gold_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "minecraft:gold_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:gold_hammer", "count": 1}}}
+Orebound_BP/recipes/gold_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:gold_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "minecraft:gold_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:gold_scythe", "count": 1}}}
+Orebound_BP/recipes/gold_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:gold_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "minecraft:gold_ingot"}}, "result": {"item": "gto:gold_shears", "count": 1}}}
+Orebound_BP/recipes/iron_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:iron_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "minecraft:iron_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:iron_battle_axe", "count": 1}}}
+Orebound_BP/recipes/iron_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:iron_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "minecraft:iron_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:iron_excavator", "count": 1}}}
+Orebound_BP/recipes/iron_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:iron_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "minecraft:iron_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:iron_hammer", "count": 1}}}
+Orebound_BP/recipes/iron_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:iron_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "minecraft:iron_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:iron_scythe", "count": 1}}}
+Orebound_BP/recipes/iron_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:iron_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "minecraft:iron_ingot"}}, "result": {"item": "gto:iron_shears", "count": 1}}}
+Orebound_BP/recipes/lapis_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lapis_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "minecraft:lapis_lazuli"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:lapis_battle_axe", "count": 1}}}
+Orebound_BP/recipes/lapis_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lapis_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "minecraft:lapis_lazuli"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:lapis_excavator", "count": 1}}}
+Orebound_BP/recipes/lapis_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lapis_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "minecraft:lapis_lazuli"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:lapis_hammer", "count": 1}}}
+Orebound_BP/recipes/lapis_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lapis_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "minecraft:lapis_lazuli"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:lapis_hoe", "count": 1}}}
+Orebound_BP/recipes/lapis_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lapis_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "minecraft:lapis_lazuli"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:lapis_pickaxe", "count": 1}}}
+Orebound_BP/recipes/lapis_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lapis_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "minecraft:lapis_lazuli"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:lapis_scythe", "count": 1}}}
+Orebound_BP/recipes/lapis_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lapis_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "minecraft:lapis_lazuli"}}, "result": {"item": "gto:lapis_shears", "count": 1}}}
+Orebound_BP/recipes/lapis_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lapis_shovel"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "minecraft:lapis_lazuli"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:lapis_shovel", "count": 1}}}
+Orebound_BP/recipes/lead_axe_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lead_axe_basic"}, "tags": ["crafting_table"], "pattern": ["II", "IS", " S"], "key": {"I": {"item": "gto:lead_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:lead_axe_basic", "count": 1}}}
+Orebound_BP/recipes/lead_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lead_battle_axe"}, "tags": ["crafting_table"], "pattern": ["BIB", "IS ", " S "], "key": {"B": {"item": "gto:lead_block"}, "I": {"item": "gto:lead_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:lead_battle_axe", "count": 1}}}
+Orebound_BP/recipes/lead_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lead_hammer"}, "tags": ["crafting_table"], "pattern": ["BIB", " S ", " S "], "key": {"B": {"item": "gto:lead_block"}, "I": {"item": "gto:lead_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:lead_hammer", "count": 1}}}
+Orebound_BP/recipes/lead_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lead_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:lead_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:lead_hoe", "count": 1}}}
+Orebound_BP/recipes/lead_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lead_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:lead_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:lead_pickaxe", "count": 1}}}
+Orebound_BP/recipes/lead_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lead_scythe"}, "tags": ["crafting_table"], "pattern": ["IIB", "  S", "  S"], "key": {"B": {"item": "gto:lead_block"}, "I": {"item": "gto:lead_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:lead_scythe", "count": 1}}}
+Orebound_BP/recipes/lead_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lead_shears"}, "tags": ["crafting_table"], "pattern": ["I ", " I"], "key": {"I": {"item": "gto:lead_ingot"}}, "result": {"item": "gto:lead_shears", "count": 1}}}
+Orebound_BP/recipes/lead_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lead_shovel"}, "tags": ["crafting_table"], "pattern": ["B", "S", "S"], "key": {"B": {"item": "gto:lead_block"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:lead_shovel", "count": 1}}}
+Orebound_BP/recipes/lead_shovel_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:lead_shovel_basic"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:lead_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:lead_shovel_basic", "count": 1}}}
+Orebound_BP/recipes/netherite_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:netherite_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "minecraft:netherite_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:netherite_battle_axe", "count": 1}}}
+Orebound_BP/recipes/netherite_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:netherite_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "minecraft:netherite_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:netherite_excavator", "count": 1}}}
+Orebound_BP/recipes/netherite_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:netherite_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "minecraft:netherite_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:netherite_hammer", "count": 1}}}
+Orebound_BP/recipes/netherite_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:netherite_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "minecraft:netherite_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:netherite_scythe", "count": 1}}}
+Orebound_BP/recipes/netherite_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:netherite_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "minecraft:netherite_ingot"}}, "result": {"item": "gto:netherite_shears", "count": 1}}}
+Orebound_BP/recipes/nickel_axe_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:nickel_axe_basic"}, "tags": ["crafting_table"], "pattern": ["II", "IS", " S"], "key": {"I": {"item": "gto:nickel_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:nickel_axe_basic", "count": 1}}}
+Orebound_BP/recipes/nickel_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:nickel_battle_axe"}, "tags": ["crafting_table"], "pattern": ["BIB", "IS ", " S "], "key": {"B": {"item": "gto:nickel_block"}, "I": {"item": "gto:nickel_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:nickel_battle_axe", "count": 1}}}
+Orebound_BP/recipes/nickel_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:nickel_hammer"}, "tags": ["crafting_table"], "pattern": ["BIB", " S ", " S "], "key": {"B": {"item": "gto:nickel_block"}, "I": {"item": "gto:nickel_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:nickel_hammer", "count": 1}}}
+Orebound_BP/recipes/nickel_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:nickel_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:nickel_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:nickel_hoe", "count": 1}}}
+Orebound_BP/recipes/nickel_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:nickel_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:nickel_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:nickel_pickaxe", "count": 1}}}
+Orebound_BP/recipes/nickel_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:nickel_scythe"}, "tags": ["crafting_table"], "pattern": ["IIB", "  S", "  S"], "key": {"B": {"item": "gto:nickel_block"}, "I": {"item": "gto:nickel_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:nickel_scythe", "count": 1}}}
+Orebound_BP/recipes/nickel_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:nickel_shears"}, "tags": ["crafting_table"], "pattern": ["I ", " I"], "key": {"I": {"item": "gto:nickel_ingot"}}, "result": {"item": "gto:nickel_shears", "count": 1}}}
+Orebound_BP/recipes/nickel_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:nickel_shovel"}, "tags": ["crafting_table"], "pattern": ["B", "S", "S"], "key": {"B": {"item": "gto:nickel_block"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:nickel_shovel", "count": 1}}}
+Orebound_BP/recipes/nickel_shovel_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:nickel_shovel_basic"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:nickel_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:nickel_shovel_basic", "count": 1}}}
+Orebound_BP/recipes/opal_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:opal_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "gto:opal"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:opal_battle_axe", "count": 1}}}
+Orebound_BP/recipes/opal_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:opal_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "gto:opal"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:opal_excavator", "count": 1}}}
+Orebound_BP/recipes/opal_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:opal_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "gto:opal"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:opal_hammer", "count": 1}}}
+Orebound_BP/recipes/opal_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:opal_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:opal"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:opal_hoe", "count": 1}}}
+Orebound_BP/recipes/opal_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:opal_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:opal"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:opal_pickaxe", "count": 1}}}
+Orebound_BP/recipes/opal_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:opal_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "gto:opal"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:opal_scythe", "count": 1}}}
+Orebound_BP/recipes/opal_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:opal_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "gto:opal"}}, "result": {"item": "gto:opal_shears", "count": 1}}}
+Orebound_BP/recipes/opal_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:opal_shovel"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:opal"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:opal_shovel", "count": 1}}}
+Orebound_BP/recipes/peridot_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:peridot_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "gto:peridot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:peridot_battle_axe", "count": 1}}}
+Orebound_BP/recipes/peridot_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:peridot_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "gto:peridot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:peridot_excavator", "count": 1}}}
+Orebound_BP/recipes/peridot_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:peridot_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "gto:peridot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:peridot_hammer", "count": 1}}}
+Orebound_BP/recipes/peridot_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:peridot_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:peridot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:peridot_hoe", "count": 1}}}
+Orebound_BP/recipes/peridot_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:peridot_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:peridot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:peridot_pickaxe", "count": 1}}}
+Orebound_BP/recipes/peridot_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:peridot_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "gto:peridot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:peridot_scythe", "count": 1}}}
+Orebound_BP/recipes/peridot_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:peridot_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "gto:peridot"}}, "result": {"item": "gto:peridot_shears", "count": 1}}}
+Orebound_BP/recipes/peridot_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:peridot_shovel"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:peridot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:peridot_shovel", "count": 1}}}
+Orebound_BP/recipes/platinum_axe_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:platinum_axe_basic"}, "tags": ["crafting_table"], "pattern": ["II", "IS", " S"], "key": {"I": {"item": "gto:platinum_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:platinum_axe_basic", "count": 1}}}
+Orebound_BP/recipes/platinum_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:platinum_battle_axe"}, "tags": ["crafting_table"], "pattern": ["BIB", "IS ", " S "], "key": {"B": {"item": "gto:platinum_block"}, "I": {"item": "gto:platinum_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:platinum_battle_axe", "count": 1}}}
+Orebound_BP/recipes/platinum_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:platinum_hammer"}, "tags": ["crafting_table"], "pattern": ["BIB", " S ", " S "], "key": {"B": {"item": "gto:platinum_block"}, "I": {"item": "gto:platinum_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:platinum_hammer", "count": 1}}}
+Orebound_BP/recipes/platinum_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:platinum_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:platinum_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:platinum_hoe", "count": 1}}}
+Orebound_BP/recipes/platinum_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:platinum_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:platinum_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:platinum_pickaxe", "count": 1}}}
+Orebound_BP/recipes/platinum_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:platinum_scythe"}, "tags": ["crafting_table"], "pattern": ["IIB", "  S", "  S"], "key": {"B": {"item": "gto:platinum_block"}, "I": {"item": "gto:platinum_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:platinum_scythe", "count": 1}}}
+Orebound_BP/recipes/platinum_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:platinum_shears"}, "tags": ["crafting_table"], "pattern": ["I ", " I"], "key": {"I": {"item": "gto:platinum_ingot"}}, "result": {"item": "gto:platinum_shears", "count": 1}}}
+Orebound_BP/recipes/platinum_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:platinum_shovel"}, "tags": ["crafting_table"], "pattern": ["B", "S", "S"], "key": {"B": {"item": "gto:platinum_block"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:platinum_shovel", "count": 1}}}
+Orebound_BP/recipes/platinum_shovel_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:platinum_shovel_basic"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:platinum_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:platinum_shovel_basic", "count": 1}}}
+Orebound_BP/recipes/redstone_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:redstone_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "minecraft:redstone"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:redstone_battle_axe", "count": 1}}}
+Orebound_BP/recipes/redstone_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:redstone_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "minecraft:redstone"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:redstone_excavator", "count": 1}}}
+Orebound_BP/recipes/redstone_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:redstone_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "minecraft:redstone"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:redstone_hammer", "count": 1}}}
+Orebound_BP/recipes/redstone_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:redstone_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "minecraft:redstone"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:redstone_hoe", "count": 1}}}
+Orebound_BP/recipes/redstone_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:redstone_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "minecraft:redstone"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:redstone_pickaxe", "count": 1}}}
+Orebound_BP/recipes/redstone_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:redstone_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "minecraft:redstone"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:redstone_scythe", "count": 1}}}
+Orebound_BP/recipes/redstone_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:redstone_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "minecraft:redstone"}}, "result": {"item": "gto:redstone_shears", "count": 1}}}
+Orebound_BP/recipes/redstone_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:redstone_shovel"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "minecraft:redstone"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:redstone_shovel", "count": 1}}}
+Orebound_BP/recipes/rose_quartz_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:rose_quartz_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "gto:rose_quartz"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:rose_quartz_battle_axe", "count": 1}}}
+Orebound_BP/recipes/rose_quartz_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:rose_quartz_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "gto:rose_quartz"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:rose_quartz_excavator", "count": 1}}}
+Orebound_BP/recipes/rose_quartz_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:rose_quartz_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "gto:rose_quartz"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:rose_quartz_hammer", "count": 1}}}
+Orebound_BP/recipes/rose_quartz_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:rose_quartz_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:rose_quartz"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:rose_quartz_hoe", "count": 1}}}
+Orebound_BP/recipes/rose_quartz_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:rose_quartz_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:rose_quartz"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:rose_quartz_pickaxe", "count": 1}}}
+Orebound_BP/recipes/rose_quartz_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:rose_quartz_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "gto:rose_quartz"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:rose_quartz_scythe", "count": 1}}}
+Orebound_BP/recipes/rose_quartz_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:rose_quartz_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "gto:rose_quartz"}}, "result": {"item": "gto:rose_quartz_shears", "count": 1}}}
+Orebound_BP/recipes/rose_quartz_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:rose_quartz_shovel"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:rose_quartz"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:rose_quartz_shovel", "count": 1}}}
+Orebound_BP/recipes/ruby_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:ruby_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "gto:ruby"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:ruby_battle_axe", "count": 1}}}
+Orebound_BP/recipes/ruby_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:ruby_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "gto:ruby"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:ruby_excavator", "count": 1}}}
+Orebound_BP/recipes/ruby_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:ruby_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "gto:ruby"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:ruby_hammer", "count": 1}}}
+Orebound_BP/recipes/ruby_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:ruby_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:ruby"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:ruby_hoe", "count": 1}}}
+Orebound_BP/recipes/ruby_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:ruby_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:ruby"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:ruby_pickaxe", "count": 1}}}
+Orebound_BP/recipes/ruby_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:ruby_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "gto:ruby"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:ruby_scythe", "count": 1}}}
+Orebound_BP/recipes/ruby_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:ruby_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "gto:ruby"}}, "result": {"item": "gto:ruby_shears", "count": 1}}}
+Orebound_BP/recipes/ruby_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:ruby_shovel"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:ruby"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:ruby_shovel", "count": 1}}}
+Orebound_BP/recipes/sapphire_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:sapphire_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "gto:sapphire"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:sapphire_battle_axe", "count": 1}}}
+Orebound_BP/recipes/sapphire_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:sapphire_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "gto:sapphire"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:sapphire_excavator", "count": 1}}}
+Orebound_BP/recipes/sapphire_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:sapphire_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "gto:sapphire"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:sapphire_hammer", "count": 1}}}
+Orebound_BP/recipes/sapphire_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:sapphire_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:sapphire"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:sapphire_hoe", "count": 1}}}
+Orebound_BP/recipes/sapphire_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:sapphire_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:sapphire"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:sapphire_pickaxe", "count": 1}}}
+Orebound_BP/recipes/sapphire_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:sapphire_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "gto:sapphire"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:sapphire_scythe", "count": 1}}}
+Orebound_BP/recipes/sapphire_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:sapphire_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "gto:sapphire"}}, "result": {"item": "gto:sapphire_shears", "count": 1}}}
+Orebound_BP/recipes/sapphire_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:sapphire_shovel"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:sapphire"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:sapphire_shovel", "count": 1}}}
+Orebound_BP/recipes/silver_axe_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:silver_axe_basic"}, "tags": ["crafting_table"], "pattern": ["II", "IS", " S"], "key": {"I": {"item": "gto:silver_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:silver_axe_basic", "count": 1}}}
+Orebound_BP/recipes/silver_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:silver_battle_axe"}, "tags": ["crafting_table"], "pattern": ["BIB", "IS ", " S "], "key": {"B": {"item": "gto:silver_block"}, "I": {"item": "gto:silver_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:silver_battle_axe", "count": 1}}}
+Orebound_BP/recipes/silver_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:silver_hammer"}, "tags": ["crafting_table"], "pattern": ["BIB", " S ", " S "], "key": {"B": {"item": "gto:silver_block"}, "I": {"item": "gto:silver_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:silver_hammer", "count": 1}}}
+Orebound_BP/recipes/silver_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:silver_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:silver_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:silver_hoe", "count": 1}}}
+Orebound_BP/recipes/silver_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:silver_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:silver_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:silver_pickaxe", "count": 1}}}
+Orebound_BP/recipes/silver_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:silver_scythe"}, "tags": ["crafting_table"], "pattern": ["IIB", "  S", "  S"], "key": {"B": {"item": "gto:silver_block"}, "I": {"item": "gto:silver_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:silver_scythe", "count": 1}}}
+Orebound_BP/recipes/silver_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:silver_shears"}, "tags": ["crafting_table"], "pattern": ["I ", " I"], "key": {"I": {"item": "gto:silver_ingot"}}, "result": {"item": "gto:silver_shears", "count": 1}}}
+Orebound_BP/recipes/silver_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:silver_shovel"}, "tags": ["crafting_table"], "pattern": ["B", "S", "S"], "key": {"B": {"item": "gto:silver_block"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:silver_shovel", "count": 1}}}
+Orebound_BP/recipes/silver_shovel_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:silver_shovel_basic"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:silver_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:silver_shovel_basic", "count": 1}}}
+Orebound_BP/recipes/stone_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:stone_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "minecraft:cobblestone"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:stone_battle_axe", "count": 1}}}
+Orebound_BP/recipes/stone_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:stone_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "minecraft:cobblestone"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:stone_excavator", "count": 1}}}
+Orebound_BP/recipes/stone_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:stone_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "minecraft:cobblestone"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:stone_hammer", "count": 1}}}
+Orebound_BP/recipes/stone_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:stone_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "minecraft:cobblestone"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:stone_scythe", "count": 1}}}
+Orebound_BP/recipes/stone_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:stone_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "minecraft:cobblestone"}}, "result": {"item": "gto:stone_shears", "count": 1}}}
+Orebound_BP/recipes/tin_axe_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:tin_axe_basic"}, "tags": ["crafting_table"], "pattern": ["II", "IS", " S"], "key": {"I": {"item": "gto:tin_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:tin_axe_basic", "count": 1}}}
+Orebound_BP/recipes/tin_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:tin_battle_axe"}, "tags": ["crafting_table"], "pattern": ["BIB", "IS ", " S "], "key": {"B": {"item": "gto:tin_block"}, "I": {"item": "gto:tin_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:tin_battle_axe", "count": 1}}}
+Orebound_BP/recipes/tin_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:tin_hammer"}, "tags": ["crafting_table"], "pattern": ["BIB", " S ", " S "], "key": {"B": {"item": "gto:tin_block"}, "I": {"item": "gto:tin_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:tin_hammer", "count": 1}}}
+Orebound_BP/recipes/tin_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:tin_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:tin_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:tin_hoe", "count": 1}}}
+Orebound_BP/recipes/tin_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:tin_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:tin_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:tin_pickaxe", "count": 1}}}
+Orebound_BP/recipes/tin_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:tin_scythe"}, "tags": ["crafting_table"], "pattern": ["IIB", "  S", "  S"], "key": {"B": {"item": "gto:tin_block"}, "I": {"item": "gto:tin_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:tin_scythe", "count": 1}}}
+Orebound_BP/recipes/tin_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:tin_shears"}, "tags": ["crafting_table"], "pattern": ["I ", " I"], "key": {"I": {"item": "gto:tin_ingot"}}, "result": {"item": "gto:tin_shears", "count": 1}}}
+Orebound_BP/recipes/tin_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:tin_shovel"}, "tags": ["crafting_table"], "pattern": ["B", "S", "S"], "key": {"B": {"item": "gto:tin_block"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:tin_shovel", "count": 1}}}
+Orebound_BP/recipes/tin_shovel_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:tin_shovel_basic"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:tin_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:tin_shovel_basic", "count": 1}}}
+Orebound_BP/recipes/titanium_axe_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:titanium_axe_basic"}, "tags": ["crafting_table"], "pattern": ["II", "IS", " S"], "key": {"I": {"item": "gto:titanium_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:titanium_axe_basic", "count": 1}}}
+Orebound_BP/recipes/titanium_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:titanium_battle_axe"}, "tags": ["crafting_table"], "pattern": ["BIB", "IS ", " S "], "key": {"B": {"item": "gto:titanium_block"}, "I": {"item": "gto:titanium_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:titanium_battle_axe", "count": 1}}}
+Orebound_BP/recipes/titanium_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:titanium_hammer"}, "tags": ["crafting_table"], "pattern": ["BIB", " S ", " S "], "key": {"B": {"item": "gto:titanium_block"}, "I": {"item": "gto:titanium_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:titanium_hammer", "count": 1}}}
+Orebound_BP/recipes/titanium_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:titanium_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:titanium_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:titanium_hoe", "count": 1}}}
+Orebound_BP/recipes/titanium_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:titanium_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:titanium_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:titanium_pickaxe", "count": 1}}}
+Orebound_BP/recipes/titanium_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:titanium_scythe"}, "tags": ["crafting_table"], "pattern": ["IIB", "  S", "  S"], "key": {"B": {"item": "gto:titanium_block"}, "I": {"item": "gto:titanium_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:titanium_scythe", "count": 1}}}
+Orebound_BP/recipes/titanium_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:titanium_shears"}, "tags": ["crafting_table"], "pattern": ["I ", " I"], "key": {"I": {"item": "gto:titanium_ingot"}}, "result": {"item": "gto:titanium_shears", "count": 1}}}
+Orebound_BP/recipes/titanium_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:titanium_shovel"}, "tags": ["crafting_table"], "pattern": ["B", "S", "S"], "key": {"B": {"item": "gto:titanium_block"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:titanium_shovel", "count": 1}}}
+Orebound_BP/recipes/titanium_shovel_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:titanium_shovel_basic"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:titanium_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:titanium_shovel_basic", "count": 1}}}
+Orebound_BP/recipes/topaz_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:topaz_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "gto:topaz"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:topaz_battle_axe", "count": 1}}}
+Orebound_BP/recipes/topaz_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:topaz_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "gto:topaz"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:topaz_excavator", "count": 1}}}
+Orebound_BP/recipes/topaz_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:topaz_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "gto:topaz"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:topaz_hammer", "count": 1}}}
+Orebound_BP/recipes/topaz_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:topaz_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:topaz"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:topaz_hoe", "count": 1}}}
+Orebound_BP/recipes/topaz_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:topaz_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:topaz"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:topaz_pickaxe", "count": 1}}}
+Orebound_BP/recipes/topaz_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:topaz_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "gto:topaz"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:topaz_scythe", "count": 1}}}
+Orebound_BP/recipes/topaz_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:topaz_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "gto:topaz"}}, "result": {"item": "gto:topaz_shears", "count": 1}}}
+Orebound_BP/recipes/topaz_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:topaz_shovel"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:topaz"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:topaz_shovel", "count": 1}}}
+Orebound_BP/recipes/uranium_axe_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:uranium_axe_basic"}, "tags": ["crafting_table"], "pattern": ["II", "IS", " S"], "key": {"I": {"item": "gto:uranium_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:uranium_axe_basic", "count": 1}}}
+Orebound_BP/recipes/uranium_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:uranium_battle_axe"}, "tags": ["crafting_table"], "pattern": ["BIB", "IS ", " S "], "key": {"B": {"item": "gto:uranium_block"}, "I": {"item": "gto:uranium_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:uranium_battle_axe", "count": 1}}}
+Orebound_BP/recipes/uranium_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:uranium_hammer"}, "tags": ["crafting_table"], "pattern": ["BIB", " S ", " S "], "key": {"B": {"item": "gto:uranium_block"}, "I": {"item": "gto:uranium_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:uranium_hammer", "count": 1}}}
+Orebound_BP/recipes/uranium_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:uranium_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:uranium_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:uranium_hoe", "count": 1}}}
+Orebound_BP/recipes/uranium_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:uranium_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:uranium_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:uranium_pickaxe", "count": 1}}}
+Orebound_BP/recipes/uranium_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:uranium_scythe"}, "tags": ["crafting_table"], "pattern": ["IIB", "  S", "  S"], "key": {"B": {"item": "gto:uranium_block"}, "I": {"item": "gto:uranium_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:uranium_scythe", "count": 1}}}
+Orebound_BP/recipes/uranium_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:uranium_shears"}, "tags": ["crafting_table"], "pattern": ["I ", " I"], "key": {"I": {"item": "gto:uranium_ingot"}}, "result": {"item": "gto:uranium_shears", "count": 1}}}
+Orebound_BP/recipes/uranium_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:uranium_shovel"}, "tags": ["crafting_table"], "pattern": ["B", "S", "S"], "key": {"B": {"item": "gto:uranium_block"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:uranium_shovel", "count": 1}}}
+Orebound_BP/recipes/uranium_shovel_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:uranium_shovel_basic"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:uranium_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:uranium_shovel_basic", "count": 1}}}
+Orebound_BP/recipes/wood_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:wood_battle_axe"}, "tags": ["crafting_table"], "pattern": ["I I", "III", " S "], "key": {"I": {"item": "minecraft:oak_planks"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:wood_battle_axe", "count": 1}}}
+Orebound_BP/recipes/wood_excavator.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:wood_excavator"}, "tags": ["crafting_table"], "pattern": [" I ", "ISI", " S "], "key": {"I": {"item": "minecraft:oak_planks"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:wood_excavator", "count": 1}}}
+Orebound_BP/recipes/wood_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:wood_hammer"}, "tags": ["crafting_table"], "pattern": ["III", "ISI", " S "], "key": {"I": {"item": "minecraft:oak_planks"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:wood_hammer", "count": 1}}}
+Orebound_BP/recipes/wood_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:wood_scythe"}, "tags": ["crafting_table"], "pattern": ["II ", "  S", "  S"], "key": {"I": {"item": "minecraft:oak_planks"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:wood_scythe", "count": 1}}}
+Orebound_BP/recipes/wood_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:wood_shears"}, "tags": ["crafting_table"], "pattern": ["I I", " I "], "key": {"I": {"item": "minecraft:oak_planks"}}, "result": {"item": "gto:wood_shears", "count": 1}}}
+Orebound_BP/recipes/zinc_axe_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:zinc_axe_basic"}, "tags": ["crafting_table"], "pattern": ["II", "IS", " S"], "key": {"I": {"item": "gto:zinc_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:zinc_axe_basic", "count": 1}}}
+Orebound_BP/recipes/zinc_battle_axe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:zinc_battle_axe"}, "tags": ["crafting_table"], "pattern": ["BIB", "IS ", " S "], "key": {"B": {"item": "gto:zinc_block"}, "I": {"item": "gto:zinc_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:zinc_battle_axe", "count": 1}}}
+Orebound_BP/recipes/zinc_hammer.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:zinc_hammer"}, "tags": ["crafting_table"], "pattern": ["BIB", " S ", " S "], "key": {"B": {"item": "gto:zinc_block"}, "I": {"item": "gto:zinc_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:zinc_hammer", "count": 1}}}
+Orebound_BP/recipes/zinc_hoe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:zinc_hoe"}, "tags": ["crafting_table"], "pattern": ["II", " S", " S"], "key": {"I": {"item": "gto:zinc_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:zinc_hoe", "count": 1}}}
+Orebound_BP/recipes/zinc_pickaxe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:zinc_pickaxe"}, "tags": ["crafting_table"], "pattern": ["III", " S ", " S "], "key": {"I": {"item": "gto:zinc_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:zinc_pickaxe", "count": 1}}}
+Orebound_BP/recipes/zinc_scythe.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:zinc_scythe"}, "tags": ["crafting_table"], "pattern": ["IIB", "  S", "  S"], "key": {"B": {"item": "gto:zinc_block"}, "I": {"item": "gto:zinc_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:zinc_scythe", "count": 1}}}
+Orebound_BP/recipes/zinc_shears.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:zinc_shears"}, "tags": ["crafting_table"], "pattern": ["I ", " I"], "key": {"I": {"item": "gto:zinc_ingot"}}, "result": {"item": "gto:zinc_shears", "count": 1}}}
+Orebound_BP/recipes/zinc_shovel.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:zinc_shovel"}, "tags": ["crafting_table"], "pattern": ["B", "S", "S"], "key": {"B": {"item": "gto:zinc_block"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:zinc_shovel", "count": 1}}}
+Orebound_BP/recipes/zinc_shovel_basic.json
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "gto:zinc_shovel_basic"}, "tags": ["crafting_table"], "pattern": ["I", "S", "S"], "key": {"I": {"item": "gto:zinc_ingot"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "gto:zinc_shovel_basic", "count": 1}}}
+
+=== VERIFICAÇÃO DE COBERTURA ===
+hammer: 26 itens; 0 sem ROLES
+excavator: 17 itens; 0 sem ROLES
+battle_axe: 26 itens; 26 sem ROLES
+  SEM ROLE: gto:aluminum_battle_axe
+  SEM ROLE: gto:aquamarine_battle_axe
+  SEM ROLE: gto:copper_battle_axe
+  SEM ROLE: gto:diamond_battle_axe
+  SEM ROLE: gto:emerald_battle_axe
+  SEM ROLE: gto:gold_battle_axe
+  SEM ROLE: gto:iron_battle_axe
+  SEM ROLE: gto:lapis_battle_axe
+  SEM ROLE: gto:lead_battle_axe
+  SEM ROLE: gto:netherite_battle_axe
+  SEM ROLE: gto:nickel_battle_axe
+  SEM ROLE: gto:opal_battle_axe
+  SEM ROLE: gto:peridot_battle_axe
+  SEM ROLE: gto:platinum_battle_axe
+  SEM ROLE: gto:redstone_battle_axe
+  SEM ROLE: gto:rose_quartz_battle_axe
+  SEM ROLE: gto:ruby_battle_axe
+  SEM ROLE: gto:sapphire_battle_axe
+  SEM ROLE: gto:silver_battle_axe
+  SEM ROLE: gto:stone_battle_axe
+  SEM ROLE: gto:tin_battle_axe
+  SEM ROLE: gto:titanium_battle_axe
+  SEM ROLE: gto:topaz_battle_axe
+  SEM ROLE: gto:uranium_battle_axe
+  SEM ROLE: gto:wood_battle_axe
+  SEM ROLE: gto:zinc_battle_axe
+scythe: 26 itens; 0 sem ROLES
+shears: 26 itens; 26 sem ROLES
+  SEM ROLE: gto:aluminum_shears
+  SEM ROLE: gto:aquamarine_shears
+  SEM ROLE: gto:copper_shears
+  SEM ROLE: gto:diamond_shears
+  SEM ROLE: gto:emerald_shears
+  SEM ROLE: gto:gold_shears
+  SEM ROLE: gto:iron_shears
+  SEM ROLE: gto:lapis_shears
+  SEM ROLE: gto:lead_shears
+  SEM ROLE: gto:netherite_shears
+  SEM ROLE: gto:nickel_shears
+  SEM ROLE: gto:opal_shears
+  SEM ROLE: gto:peridot_shears
+  SEM ROLE: gto:platinum_shears
+  SEM ROLE: gto:redstone_shears
+  SEM ROLE: gto:rose_quartz_shears
+  SEM ROLE: gto:ruby_shears
+  SEM ROLE: gto:sapphire_shears
+  SEM ROLE: gto:silver_shears
+  SEM ROLE: gto:stone_shears
+  SEM ROLE: gto:tin_shears
+  SEM ROLE: gto:titanium_shears
+  SEM ROLE: gto:topaz_shears
+  SEM ROLE: gto:uranium_shears
+  SEM ROLE: gto:wood_shears
+  SEM ROLE: gto:zinc_shears
+shovel: 28 itens; 19 sem ROLES
+  SEM ROLE: gto:aluminum_shovel_basic
+  SEM ROLE: gto:aquamarine_shovel
+  SEM ROLE: gto:emerald_shovel
+  SEM ROLE: gto:lapis_shovel
+  SEM ROLE: gto:lead_shovel_basic
+  SEM ROLE: gto:nickel_shovel_basic
+  SEM ROLE: gto:opal_shovel
+  SEM ROLE: gto:peridot_shovel
+  SEM ROLE: gto:platinum_shovel_basic
+  SEM ROLE: gto:redstone_shovel
+  SEM ROLE: gto:rose_quartz_shovel
+  SEM ROLE: gto:ruby_shovel
+  SEM ROLE: gto:sapphire_shovel
+  SEM ROLE: gto:silver_shovel_basic
+  SEM ROLE: gto:tin_shovel_basic
+  SEM ROLE: gto:titanium_shovel_basic
+  SEM ROLE: gto:topaz_shovel
+  SEM ROLE: gto:uranium_shovel_basic
+  SEM ROLE: gto:zinc_shovel_basic
+axe: 54 itens; 54 sem ROLES
+  SEM ROLE: gto:aluminum_axe_basic
+  SEM ROLE: gto:aluminum_battle_axe
+  SEM ROLE: gto:aluminum_pickaxe
+  SEM ROLE: gto:aquamarine_battle_axe
+  SEM ROLE: gto:aquamarine_pickaxe
+  SEM ROLE: gto:copper_battle_axe
+  SEM ROLE: gto:diamond_battle_axe
+  SEM ROLE: gto:emerald_battle_axe
+  SEM ROLE: gto:emerald_pickaxe
+  SEM ROLE: gto:gold_battle_axe
+  SEM ROLE: gto:iron_battle_axe
+  SEM ROLE: gto:lapis_battle_axe
+  SEM ROLE: gto:lapis_pickaxe
+  SEM ROLE: gto:lead_axe_basic
+  SEM ROLE: gto:lead_battle_axe
+  SEM ROLE: gto:lead_pickaxe
+  SEM ROLE: gto:netherite_battle_axe
+  SEM ROLE: gto:nickel_axe_basic
+  SEM ROLE: gto:nickel_battle_axe
+  SEM ROLE: gto:nickel_pickaxe
+  SEM ROLE: gto:opal_battle_axe
+  SEM ROLE: gto:opal_pickaxe
+  SEM ROLE: gto:peridot_battle_axe
+  SEM ROLE: gto:peridot_pickaxe
+  SEM ROLE: gto:platinum_axe_basic
+  SEM ROLE: gto:platinum_battle_axe
+  SEM ROLE: gto:platinum_pickaxe
+  SEM ROLE: gto:redstone_battle_axe
+  SEM ROLE: gto:redstone_pickaxe
+  SEM ROLE: gto:rose_quartz_battle_axe
+  SEM ROLE: gto:rose_quartz_pickaxe
+  SEM ROLE: gto:ruby_battle_axe
+  SEM ROLE: gto:ruby_pickaxe
+  SEM ROLE: gto:sapphire_battle_axe
+  SEM ROLE: gto:sapphire_pickaxe
+  SEM ROLE: gto:silver_axe_basic
+  SEM ROLE: gto:silver_battle_axe
+  SEM ROLE: gto:silver_pickaxe
+  SEM ROLE: gto:stone_battle_axe
+  SEM ROLE: gto:tin_axe_basic
+  SEM ROLE: gto:tin_battle_axe
+  SEM ROLE: gto:tin_pickaxe
+  SEM ROLE: gto:titanium_axe_basic
+  SEM ROLE: gto:titanium_battle_axe
+  SEM ROLE: gto:titanium_pickaxe
+  SEM ROLE: gto:topaz_battle_axe
+  SEM ROLE: gto:topaz_pickaxe
+  SEM ROLE: gto:uranium_axe_basic
+  SEM ROLE: gto:uranium_battle_axe
+  SEM ROLE: gto:uranium_pickaxe
+  SEM ROLE: gto:wood_battle_axe
+  SEM ROLE: gto:zinc_axe_basic
+  SEM ROLE: gto:zinc_battle_axe
+  SEM ROLE: gto:zinc_pickaxe
+hoe: 19 itens; 19 sem ROLES
+  SEM ROLE: gto:aluminum_hoe
+  SEM ROLE: gto:aquamarine_hoe
+  SEM ROLE: gto:emerald_hoe
+  SEM ROLE: gto:lapis_hoe
+  SEM ROLE: gto:lead_hoe
+  SEM ROLE: gto:nickel_hoe
+  SEM ROLE: gto:opal_hoe
+  SEM ROLE: gto:peridot_hoe
+  SEM ROLE: gto:platinum_hoe
+  SEM ROLE: gto:redstone_hoe
+  SEM ROLE: gto:rose_quartz_hoe
+  SEM ROLE: gto:ruby_hoe
+  SEM ROLE: gto:sapphire_hoe
+  SEM ROLE: gto:silver_hoe
+  SEM ROLE: gto:tin_hoe
+  SEM ROLE: gto:titanium_hoe
+  SEM ROLE: gto:topaz_hoe
+  SEM ROLE: gto:uranium_hoe
+  SEM ROLE: gto:zinc_hoe
+
+=== TRECHOS DO SCRIPT PRINCIPAL ===
+
+--- toolType ---
+orced_deepslate",
+  "minecraft:end_portal_frame", "minecraft:end_portal", "minecraft:portal", "minecraft:mob_spawner",
+  "minecraft:jigsaw", "minecraft:light_block",
+]);
+
+function toolType(item) {
+  return item ? ROLES[item.typeId] : undefined;
+}
+
+function getBlock(dim, x, y, z) {
+  try {
+    return dim.getBlock({ x, y, z });
+  } catch {
+    return undefined;
+  }
+}
+
+function isPick(b) {
+  return b.hasTag("stone") || b.hasTag("metal") || b.hasTag("minecraft:is_pickaxe_item_destructible");
+}
+function isShovelable(b) {
+  return (
+    b
+
+--- toolType ---
+// Foreign ore (from another addon) -> unify its drops
+  if (isForeign(id) && id.includes("ore")) {
+    system.runTimeout(() => unifyDrops(dimension, loc), 2);
+  }
+
+  const type = toolType(item);
+  if (!type || player.isSneaking) return; // sneak = break a single block
+
+  let used = 0;
+  if (type === "hammer" && (perm.hasTag("stone") || perm.hasTag("metal") || perm.hasTag("minecraft:is_pickaxe_item_destructible"))) {
+    used = areaBreak(player, loc, dimension, isPick, item);
+  } else if (type === "shovel" && (perm.hasTag("dirt") ||
+
+--- chopTree ---
+igin.z + oz);
+    if (!b || b.isAir || b.isLiquid || UNBREAKABLE.has(b.typeId) || !test(b)) continue;
+    if (destroy(dim, b.x, b.y, b.z)) count++;
+  }
+  return count;
+}
+
+function chopTree(player, origin, dim, item) {
+  const budget = Math.min(remaining(item) - 1, 256);
+  const seen = new Set([`${origin.x},${origin.y},${origin.z}`]);
+  const queue = [origin];
+  let head = 0;
+  let count = 0;
+  while (head < queue.length && count < budget) {
+    const cur = queue[head++];
+    for (let dx = -1; dx <= 1; dx++)
+      for (let dy = -1; d
+
+--- chopTree ---
+hasTag("minecraft:is_shovel_item_destructible"))) {
+    used = areaBreak(player, loc, dimension, isShovelable, item);
+  } else if (type === "battle_axe" && isLog(id)) {
+    used = chopTree(player, loc, dimension, item);
+  } else if (type === "battle_axe" && /ore/.test(id)) {
+    used = areaBreak(player, loc, dimension, (b) => /ore/.test(b.typeId), item);
+  } else if (type === "scythe" && isLeaf(id)) {
+    used = cutLeaves(player, loc, dimension, item);
+  }
+  if (used > 0) useDurability(player, used);
+});
+
+// ===== Announce detected 
+
+--- cutLeaves ---
+ (count >= budget) continue;
+          if (destroy(dim, x, y, z)) {
+            count++;
+            queue.push({ x, y, z });
+          }
+        }
+  }
+  return count;
+}
+
+function cutLeaves(player, origin, dim, item) {
+  const budget = remaining(item) - 1;
+  let count = 0;
+  const R = 3;
+  for (let dx = -R; dx <= R; dx++)
+    for (let dy = -R; dy <= R; dy++)
+      for (let dz = -R; dz <= R; dz++) {
+        if (count >= budget) return count;
+        if (dx === 0 && dy === 0 && dz === 0) continue;
+        const b = getBlock(dim, origin
+
+--- cutLeaves ---
+e === "battle_axe" && /ore/.test(id)) {
+    used = areaBreak(player, loc, dimension, (b) => /ore/.test(b.typeId), item);
+  } else if (type === "scythe" && isLeaf(id)) {
+    used = cutLeaves(player, loc, dimension, item);
+  }
+  if (used > 0) useDurability(player, used);
+});
+
+// ===== Announce detected foreign ores =====
+world.afterEvents.playerSpawn.subscribe((ev) => {
+  if (!ev.initialSpawn) return;
+  try {
+    const foreign = BlockTypes.getAll().filter((t) => isForeign(t.id) && /_ore|ore_/.test(t.id));
+    if (foreign.length > 0) {
+
+
+--- areaBreak ---
+t b = -1; b <= 1; b++) out.push([0, a, b]);
+    } else {
+      for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) out.push([a, b, 0]);
+    }
+  }
+  return out;
+}
+
+function areaBreak(player, origin, dim, test, item) {
+  let count = 0;
+  const budget = remaining(item) - 1;
+  for (const [ox, oy, oz] of planeOffsets(player)) {
+    if (ox === 0 && oy === 0 && oz === 0) continue;
+    if (count >= budget) break;
+    const b = getBlock(dim, origin.x + ox, origin.y + oy, origin.z + oz);
+    if (!b || b.isAir || b.isLiquid || UNBREAKAB
+
+--- areaBreak ---
+ak a single block
+
+  let used = 0;
+  if (type === "hammer" && (perm.hasTag("stone") || perm.hasTag("metal") || perm.hasTag("minecraft:is_pickaxe_item_destructible"))) {
+    used = areaBreak(player, loc, dimension, isPick, item);
+  } else if (type === "shovel" && (perm.hasTag("dirt") || perm.hasTag("sand") || perm.hasTag("gravel") || perm.hasTag("minecraft:is_shovel_item_destructible"))) {
+    used = areaBreak(player, loc, dimension, isShovelable, item);
+  } else if (type === "battle_axe" && isLog(id)) {
+    used = chopTree(player, lo
+
+--- areaBreak ---
+tem);
+  } else if (type === "shovel" && (perm.hasTag("dirt") || perm.hasTag("sand") || perm.hasTag("gravel") || perm.hasTag("minecraft:is_shovel_item_destructible"))) {
+    used = areaBreak(player, loc, dimension, isShovelable, item);
+  } else if (type === "battle_axe" && isLog(id)) {
+    used = chopTree(player, loc, dimension, item);
+  } else if (type === "battle_axe" && /ore/.test(id)) {
+    used = areaBreak(player, loc, dimension, (b) => /ore/.test(b.typeId), item);
+  } else if (type === "scythe" && isLeaf(id)) {
+    used = cutLea
+
+--- areaBreak ---
+le, item);
+  } else if (type === "battle_axe" && isLog(id)) {
+    used = chopTree(player, loc, dimension, item);
+  } else if (type === "battle_axe" && /ore/.test(id)) {
+    used = areaBreak(player, loc, dimension, (b) => /ore/.test(b.typeId), item);
+  } else if (type === "scythe" && isLeaf(id)) {
+    used = cutLeaves(player, loc, dimension, item);
+  }
+  if (used > 0) useDurability(player, used);
+});
+
+// ===== Announce detected foreign ores =====
+world.afterEvents.playerSpawn.subscribe((ev) => {
+  if (!ev.initialSpawn) return;
+  try {
+
+--- playerBreakBlock ---
+    const amount = stack.amount;
+      e.remove();
+      dim.spawnItem(new ItemStack(newId, amount), pos);
+    } catch {
+      /* entity vanished */
+    }
+  }
+}
+
+world.afterEvents.playerBreakBlock.subscribe((ev) => {
+  const { player, block, dimension, brokenBlockPermutation: perm, itemStackAfterBreak: item } = ev;
+  const id = perm.type.id;
+  const loc = { x: block.x, y: block.y, z: block.z };
+
+
+  // Foreign ore (from another addon) -> unify its drops
+  if (isForeign(id) && id.includes("ore")) {
+    system.runTimeout(() => unifyDrops(dimen
