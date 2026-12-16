@@ -1,0 +1,11 @@
+Arquivos de imagem: 627
+
+=== POSSÍVEIS TEXTURAS AUSENTES ===
+Nenhuma referência suspeita encontrada
+
+=== IMAGENS POR PASTA ===
+Orebound_BP: 1
+Orebound_RP: 1
+Orebound_RP/textures/blocks: 151
+Orebound_RP/textures/items: 436
+Orebound_RP/textures/models/armor: 38
