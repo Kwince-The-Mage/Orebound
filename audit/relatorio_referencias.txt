@@ -1,0 +1,409 @@
+=== REFERÊNCIAS SEM IDENTIFICADOR DECLARADO ===
+Nenhuma encontrada
+
+=== IDENTIFICADORES DUPLICADOS ===
+gto:aluminum_axe_basic | Orebound_BP/recipes/aluminum_axe_basic.json, Orebound_BP/items/aluminum_axe_basic.json
+gto:aluminum_battle_axe | Orebound_BP/recipes/aluminum_battle_axe.json, Orebound_BP/items/aluminum_battle_axe.json
+gto:aluminum_block | Orebound_BP/recipes/aluminum_block.json, Orebound_BP/blocks/aluminum_block.json
+gto:aluminum_boots | Orebound_RP/attachables/aluminum_boots.attachable.json, Orebound_BP/recipes/aluminum_boots.json, Orebound_BP/items/aluminum_boots.json
+gto:aluminum_chestplate | Orebound_RP/attachables/aluminum_chestplate.attachable.json, Orebound_BP/recipes/aluminum_chestplate.json, Orebound_BP/items/aluminum_chestplate.json
+gto:aluminum_dagger | Orebound_BP/recipes/aluminum_dagger.json, Orebound_BP/items/aluminum_dagger.json
+gto:aluminum_greatsword | Orebound_BP/recipes/aluminum_greatsword.json, Orebound_BP/items/aluminum_greatsword.json
+gto:aluminum_hammer | Orebound_BP/recipes/aluminum_hammer.json, Orebound_BP/items/aluminum_hammer.json
+gto:aluminum_helmet | Orebound_RP/attachables/aluminum_helmet.attachable.json, Orebound_BP/recipes/aluminum_helmet.json, Orebound_BP/items/aluminum_helmet.json
+gto:aluminum_hoe | Orebound_BP/recipes/aluminum_hoe.json, Orebound_BP/items/aluminum_hoe.json
+gto:aluminum_leggings | Orebound_RP/attachables/aluminum_leggings.attachable.json, Orebound_BP/recipes/aluminum_leggings.json, Orebound_BP/items/aluminum_leggings.json
+gto:aluminum_pickaxe | Orebound_BP/recipes/aluminum_pickaxe.json, Orebound_BP/items/aluminum_pickaxe.json
+gto:aluminum_rapier | Orebound_BP/recipes/aluminum_rapier.json, Orebound_BP/items/aluminum_rapier.json
+gto:aluminum_scythe | Orebound_BP/recipes/aluminum_scythe.json, Orebound_BP/items/aluminum_scythe.json
+gto:aluminum_shears | Orebound_BP/recipes/aluminum_shears.json, Orebound_BP/items/aluminum_shears.json
+gto:aluminum_shovel | Orebound_BP/recipes/aluminum_shovel.json, Orebound_BP/items/aluminum_shovel.json
+gto:aluminum_shovel_basic | Orebound_BP/recipes/aluminum_shovel_basic.json, Orebound_BP/items/aluminum_shovel_basic.json
+gto:aluminum_sword | Orebound_BP/recipes/aluminum_sword.json, Orebound_BP/items/aluminum_sword.json
+gto:aquamarine_battle_axe | Orebound_BP/recipes/aquamarine_battle_axe.json, Orebound_BP/items/aquamarine_battle_axe.json
+gto:aquamarine_block | Orebound_BP/recipes/aquamarine_block.json, Orebound_BP/blocks/aquamarine_block.json
+gto:aquamarine_boots | Orebound_RP/attachables/aquamarine_boots.attachable.json, Orebound_BP/recipes/aquamarine_boots.json, Orebound_BP/items/aquamarine_boots.json
+gto:aquamarine_chestplate | Orebound_RP/attachables/aquamarine_chestplate.attachable.json, Orebound_BP/recipes/aquamarine_chestplate.json, Orebound_BP/items/aquamarine_chestplate.json
+gto:aquamarine_dagger | Orebound_BP/recipes/aquamarine_dagger.json, Orebound_BP/items/aquamarine_dagger.json
+gto:aquamarine_excavator | Orebound_BP/recipes/aquamarine_excavator.json, Orebound_BP/items/aquamarine_excavator.json
+gto:aquamarine_greatsword | Orebound_BP/recipes/aquamarine_greatsword.json, Orebound_BP/items/aquamarine_greatsword.json
+gto:aquamarine_hammer | Orebound_BP/recipes/aquamarine_hammer.json, Orebound_BP/items/aquamarine_hammer.json
+gto:aquamarine_helmet | Orebound_RP/attachables/aquamarine_helmet.attachable.json, Orebound_BP/recipes/aquamarine_helmet.json, Orebound_BP/items/aquamarine_helmet.json
+gto:aquamarine_hoe | Orebound_BP/recipes/aquamarine_hoe.json, Orebound_BP/items/aquamarine_hoe.json
+gto:aquamarine_leggings | Orebound_RP/attachables/aquamarine_leggings.attachable.json, Orebound_BP/recipes/aquamarine_leggings.json, Orebound_BP/items/aquamarine_leggings.json
+gto:aquamarine_pickaxe | Orebound_BP/recipes/aquamarine_pickaxe.json, Orebound_BP/items/aquamarine_pickaxe.json
+gto:aquamarine_rapier | Orebound_BP/recipes/aquamarine_rapier.json, Orebound_BP/items/aquamarine_rapier.json
+gto:aquamarine_scythe | Orebound_BP/recipes/aquamarine_scythe.json, Orebound_BP/items/aquamarine_scythe.json
+gto:aquamarine_shears | Orebound_BP/recipes/aquamarine_shears.json, Orebound_BP/items/aquamarine_shears.json
+gto:aquamarine_shovel | Orebound_BP/recipes/aquamarine_shovel.json, Orebound_BP/items/aquamarine_shovel.json
+gto:aquamarine_sword | Orebound_BP/recipes/aquamarine_sword.json, Orebound_BP/items/aquamarine_sword.json
+gto:beheading_tome_1 | Orebound_BP/recipes/beheading_tome_1.json, Orebound_BP/items/beheading_tome_1.json
+gto:beheading_tome_2 | Orebound_BP/recipes/beheading_tome_2.json, Orebound_BP/items/beheading_tome_2.json
+gto:beheading_tome_3 | Orebound_BP/recipes/beheading_tome_3.json, Orebound_BP/items/beheading_tome_3.json
+gto:beheading_tome_4 | Orebound_BP/recipes/beheading_tome_4.json, Orebound_BP/items/beheading_tome_4.json
+gto:beheading_tome_5 | Orebound_BP/recipes/beheading_tome_5.json, Orebound_BP/items/beheading_tome_5.json
+gto:chiseled_rose_quartz | Orebound_BP/recipes/chiseled_rose_quartz.json, Orebound_BP/blocks/chiseled_rose_quartz.json
+gto:copper_battle_axe | Orebound_BP/recipes/copper_battle_axe.json, Orebound_BP/items/copper_battle_axe.json
+gto:copper_dagger | Orebound_BP/recipes/copper_dagger.json, Orebound_BP/items/copper_dagger.json
+gto:copper_excavator | Orebound_BP/recipes/copper_excavator.json, Orebound_BP/items/copper_excavator.json
+gto:copper_greatsword | Orebound_BP/recipes/copper_greatsword.json, Orebound_BP/items/copper_greatsword.json
+gto:copper_hammer | Orebound_BP/recipes/copper_hammer.json, Orebound_BP/items/copper_hammer.json
+gto:copper_rapier | Orebound_BP/recipes/copper_rapier.json, Orebound_BP/items/copper_rapier.json
+gto:copper_scythe | Orebound_BP/recipes/copper_scythe.json, Orebound_BP/items/copper_scythe.json
+gto:copper_shears | Orebound_BP/recipes/copper_shears.json, Orebound_BP/items/copper_shears.json
+gto:diamond_battle_axe | Orebound_BP/recipes/diamond_battle_axe.json, Orebound_BP/items/diamond_battle_axe.json
+gto:diamond_dagger | Orebound_BP/recipes/diamond_dagger.json, Orebound_BP/items/diamond_dagger.json
+gto:diamond_excavator | Orebound_BP/recipes/diamond_excavator.json, Orebound_BP/items/diamond_excavator.json
+gto:diamond_greatsword | Orebound_BP/recipes/diamond_greatsword.json, Orebound_BP/items/diamond_greatsword.json
+gto:diamond_hammer | Orebound_BP/recipes/diamond_hammer.json, Orebound_BP/items/diamond_hammer.json
+gto:diamond_rapier | Orebound_BP/recipes/diamond_rapier.json, Orebound_BP/items/diamond_rapier.json
+gto:diamond_scythe | Orebound_BP/recipes/diamond_scythe.json, Orebound_BP/items/diamond_scythe.json
+gto:diamond_shears | Orebound_BP/recipes/diamond_shears.json, Orebound_BP/items/diamond_shears.json
+gto:emerald_battle_axe | Orebound_BP/recipes/emerald_battle_axe.json, Orebound_BP/items/emerald_battle_axe.json
+gto:emerald_boots | Orebound_RP/attachables/emerald_boots.attachable.json, Orebound_BP/recipes/emerald_boots.json, Orebound_BP/items/emerald_boots.json
+gto:emerald_chestplate | Orebound_RP/attachables/emerald_chestplate.attachable.json, Orebound_BP/recipes/emerald_chestplate.json, Orebound_BP/items/emerald_chestplate.json
+gto:emerald_dagger | Orebound_BP/recipes/emerald_dagger.json, Orebound_BP/items/emerald_dagger.json
+gto:emerald_excavator | Orebound_BP/recipes/emerald_excavator.json, Orebound_BP/items/emerald_excavator.json
+gto:emerald_greatsword | Orebound_BP/recipes/emerald_greatsword.json, Orebound_BP/items/emerald_greatsword.json
+gto:emerald_hammer | Orebound_BP/recipes/emerald_hammer.json, Orebound_BP/items/emerald_hammer.json
+gto:emerald_helmet | Orebound_RP/attachables/emerald_helmet.attachable.json, Orebound_BP/recipes/emerald_helmet.json, Orebound_BP/items/emerald_helmet.json
+gto:emerald_hoe | Orebound_BP/recipes/emerald_hoe.json, Orebound_BP/items/emerald_hoe.json
+gto:emerald_leggings | Orebound_RP/attachables/emerald_leggings.attachable.json, Orebound_BP/recipes/emerald_leggings.json, Orebound_BP/items/emerald_leggings.json
+gto:emerald_pickaxe | Orebound_BP/recipes/emerald_pickaxe.json, Orebound_BP/items/emerald_pickaxe.json
+gto:emerald_rapier | Orebound_BP/recipes/emerald_rapier.json, Orebound_BP/items/emerald_rapier.json
+gto:emerald_scythe | Orebound_BP/recipes/emerald_scythe.json, Orebound_BP/items/emerald_scythe.json
+gto:emerald_shears | Orebound_BP/recipes/emerald_shears.json, Orebound_BP/items/emerald_shears.json
+gto:emerald_shovel | Orebound_BP/recipes/emerald_shovel.json, Orebound_BP/items/emerald_shovel.json
+gto:emerald_sword | Orebound_BP/recipes/emerald_sword.json, Orebound_BP/items/emerald_sword.json
+gto:gold_battle_axe | Orebound_BP/recipes/gold_battle_axe.json, Orebound_BP/items/gold_battle_axe.json
+gto:gold_dagger | Orebound_BP/recipes/gold_dagger.json, Orebound_BP/items/gold_dagger.json
+gto:gold_excavator | Orebound_BP/recipes/gold_excavator.json, Orebound_BP/items/gold_excavator.json
+gto:gold_greatsword | Orebound_BP/recipes/gold_greatsword.json, Orebound_BP/items/gold_greatsword.json
+gto:gold_hammer | Orebound_BP/recipes/gold_hammer.json, Orebound_BP/items/gold_hammer.json
+gto:gold_rapier | Orebound_BP/recipes/gold_rapier.json, Orebound_BP/items/gold_rapier.json
+gto:gold_scythe | Orebound_BP/recipes/gold_scythe.json, Orebound_BP/items/gold_scythe.json
+gto:gold_shears | Orebound_BP/recipes/gold_shears.json, Orebound_BP/items/gold_shears.json
+gto:iron_battle_axe | Orebound_BP/recipes/iron_battle_axe.json, Orebound_BP/items/iron_battle_axe.json
+gto:iron_dagger | Orebound_BP/recipes/iron_dagger.json, Orebound_BP/items/iron_dagger.json
+gto:iron_excavator | Orebound_BP/recipes/iron_excavator.json, Orebound_BP/items/iron_excavator.json
+gto:iron_greatsword | Orebound_BP/recipes/iron_greatsword.json, Orebound_BP/items/iron_greatsword.json
+gto:iron_hammer | Orebound_BP/recipes/iron_hammer.json, Orebound_BP/items/iron_hammer.json
+gto:iron_rapier | Orebound_BP/recipes/iron_rapier.json, Orebound_BP/items/iron_rapier.json
+gto:iron_scythe | Orebound_BP/recipes/iron_scythe.json, Orebound_BP/items/iron_scythe.json
+gto:iron_shears | Orebound_BP/recipes/iron_shears.json, Orebound_BP/items/iron_shears.json
+gto:lapis_battle_axe | Orebound_BP/recipes/lapis_battle_axe.json, Orebound_BP/items/lapis_battle_axe.json
+gto:lapis_boots | Orebound_RP/attachables/lapis_boots.attachable.json, Orebound_BP/recipes/lapis_boots.json, Orebound_BP/items/lapis_boots.json
+gto:lapis_chestplate | Orebound_RP/attachables/lapis_chestplate.attachable.json, Orebound_BP/recipes/lapis_chestplate.json, Orebound_BP/items/lapis_chestplate.json
+gto:lapis_dagger | Orebound_BP/recipes/lapis_dagger.json, Orebound_BP/items/lapis_dagger.json
+gto:lapis_excavator | Orebound_BP/recipes/lapis_excavator.json, Orebound_BP/items/lapis_excavator.json
+gto:lapis_greatsword | Orebound_BP/recipes/lapis_greatsword.json, Orebound_BP/items/lapis_greatsword.json
+gto:lapis_hammer | Orebound_BP/recipes/lapis_hammer.json, Orebound_BP/items/lapis_hammer.json
+gto:lapis_helmet | Orebound_RP/attachables/lapis_helmet.attachable.json, Orebound_BP/recipes/lapis_helmet.json, Orebound_BP/items/lapis_helmet.json
+gto:lapis_hoe | Orebound_BP/recipes/lapis_hoe.json, Orebound_BP/items/lapis_hoe.json
+gto:lapis_leggings | Orebound_RP/attachables/lapis_leggings.attachable.json, Orebound_BP/recipes/lapis_leggings.json, Orebound_BP/items/lapis_leggings.json
+gto:lapis_pickaxe | Orebound_BP/recipes/lapis_pickaxe.json, Orebound_BP/items/lapis_pickaxe.json
+gto:lapis_rapier | Orebound_BP/recipes/lapis_rapier.json, Orebound_BP/items/lapis_rapier.json
+gto:lapis_scythe | Orebound_BP/recipes/lapis_scythe.json, Orebound_BP/items/lapis_scythe.json
+gto:lapis_shears | Orebound_BP/recipes/lapis_shears.json, Orebound_BP/items/lapis_shears.json
+gto:lapis_shovel | Orebound_BP/recipes/lapis_shovel.json, Orebound_BP/items/lapis_shovel.json
+gto:lapis_sword | Orebound_BP/recipes/lapis_sword.json, Orebound_BP/items/lapis_sword.json
+gto:lead_axe_basic | Orebound_BP/recipes/lead_axe_basic.json, Orebound_BP/items/lead_axe_basic.json
+gto:lead_battle_axe | Orebound_BP/recipes/lead_battle_axe.json, Orebound_BP/items/lead_battle_axe.json
+gto:lead_block | Orebound_BP/recipes/lead_block.json, Orebound_BP/blocks/lead_block.json
+gto:lead_boots | Orebound_RP/attachables/lead_boots.attachable.json, Orebound_BP/recipes/lead_boots.json, Orebound_BP/items/lead_boots.json
+gto:lead_chestplate | Orebound_RP/attachables/lead_chestplate.attachable.json, Orebound_BP/recipes/lead_chestplate.json, Orebound_BP/items/lead_chestplate.json
+gto:lead_dagger | Orebound_BP/recipes/lead_dagger.json, Orebound_BP/items/lead_dagger.json
+gto:lead_greatsword | Orebound_BP/recipes/lead_greatsword.json, Orebound_BP/items/lead_greatsword.json
+gto:lead_hammer | Orebound_BP/recipes/lead_hammer.json, Orebound_BP/items/lead_hammer.json
+gto:lead_helmet | Orebound_RP/attachables/lead_helmet.attachable.json, Orebound_BP/recipes/lead_helmet.json, Orebound_BP/items/lead_helmet.json
+gto:lead_hoe | Orebound_BP/recipes/lead_hoe.json, Orebound_BP/items/lead_hoe.json
+gto:lead_leggings | Orebound_RP/attachables/lead_leggings.attachable.json, Orebound_BP/recipes/lead_leggings.json, Orebound_BP/items/lead_leggings.json
+gto:lead_pickaxe | Orebound_BP/recipes/lead_pickaxe.json, Orebound_BP/items/lead_pickaxe.json
+gto:lead_rapier | Orebound_BP/recipes/lead_rapier.json, Orebound_BP/items/lead_rapier.json
+gto:lead_scythe | Orebound_BP/recipes/lead_scythe.json, Orebound_BP/items/lead_scythe.json
+gto:lead_shears | Orebound_BP/recipes/lead_shears.json, Orebound_BP/items/lead_shears.json
+gto:lead_shovel | Orebound_BP/recipes/lead_shovel.json, Orebound_BP/items/lead_shovel.json
+gto:lead_shovel_basic | Orebound_BP/recipes/lead_shovel_basic.json, Orebound_BP/items/lead_shovel_basic.json
+gto:lead_sword | Orebound_BP/recipes/lead_sword.json, Orebound_BP/items/lead_sword.json
+gto:netherite_battle_axe | Orebound_BP/recipes/netherite_battle_axe.json, Orebound_BP/items/netherite_battle_axe.json
+gto:netherite_dagger | Orebound_BP/recipes/netherite_dagger.json, Orebound_BP/items/netherite_dagger.json
+gto:netherite_excavator | Orebound_BP/recipes/netherite_excavator.json, Orebound_BP/items/netherite_excavator.json
+gto:netherite_greatsword | Orebound_BP/recipes/netherite_greatsword.json, Orebound_BP/items/netherite_greatsword.json
+gto:netherite_hammer | Orebound_BP/recipes/netherite_hammer.json, Orebound_BP/items/netherite_hammer.json
+gto:netherite_rapier | Orebound_BP/recipes/netherite_rapier.json, Orebound_BP/items/netherite_rapier.json
+gto:netherite_scythe | Orebound_BP/recipes/netherite_scythe.json, Orebound_BP/items/netherite_scythe.json
+gto:netherite_shears | Orebound_BP/recipes/netherite_shears.json, Orebound_BP/items/netherite_shears.json
+gto:nickel_axe_basic | Orebound_BP/recipes/nickel_axe_basic.json, Orebound_BP/items/nickel_axe_basic.json
+gto:nickel_battle_axe | Orebound_BP/recipes/nickel_battle_axe.json, Orebound_BP/items/nickel_battle_axe.json
+gto:nickel_block | Orebound_BP/recipes/nickel_block.json, Orebound_BP/blocks/nickel_block.json
+gto:nickel_boots | Orebound_RP/attachables/nickel_boots.attachable.json, Orebound_BP/recipes/nickel_boots.json, Orebound_BP/items/nickel_boots.json
+gto:nickel_chestplate | Orebound_RP/attachables/nickel_chestplate.attachable.json, Orebound_BP/recipes/nickel_chestplate.json, Orebound_BP/items/nickel_chestplate.json
+gto:nickel_dagger | Orebound_BP/recipes/nickel_dagger.json, Orebound_BP/items/nickel_dagger.json
+gto:nickel_greatsword | Orebound_BP/recipes/nickel_greatsword.json, Orebound_BP/items/nickel_greatsword.json
+gto:nickel_hammer | Orebound_BP/recipes/nickel_hammer.json, Orebound_BP/items/nickel_hammer.json
+gto:nickel_helmet | Orebound_RP/attachables/nickel_helmet.attachable.json, Orebound_BP/recipes/nickel_helmet.json, Orebound_BP/items/nickel_helmet.json
+gto:nickel_hoe | Orebound_BP/recipes/nickel_hoe.json, Orebound_BP/items/nickel_hoe.json
+gto:nickel_leggings | Orebound_RP/attachables/nickel_leggings.attachable.json, Orebound_BP/recipes/nickel_leggings.json, Orebound_BP/items/nickel_leggings.json
+gto:nickel_pickaxe | Orebound_BP/recipes/nickel_pickaxe.json, Orebound_BP/items/nickel_pickaxe.json
+gto:nickel_rapier | Orebound_BP/recipes/nickel_rapier.json, Orebound_BP/items/nickel_rapier.json
+gto:nickel_scythe | Orebound_BP/recipes/nickel_scythe.json, Orebound_BP/items/nickel_scythe.json
+gto:nickel_shears | Orebound_BP/recipes/nickel_shears.json, Orebound_BP/items/nickel_shears.json
+gto:nickel_shovel | Orebound_BP/recipes/nickel_shovel.json, Orebound_BP/items/nickel_shovel.json
+gto:nickel_shovel_basic | Orebound_BP/recipes/nickel_shovel_basic.json, Orebound_BP/items/nickel_shovel_basic.json
+gto:nickel_sword | Orebound_BP/recipes/nickel_sword.json, Orebound_BP/items/nickel_sword.json
+gto:opal_battle_axe | Orebound_BP/recipes/opal_battle_axe.json, Orebound_BP/items/opal_battle_axe.json
+gto:opal_block | Orebound_BP/recipes/opal_block.json, Orebound_BP/blocks/opal_block.json
+gto:opal_boots | Orebound_RP/attachables/opal_boots.attachable.json, Orebound_BP/recipes/opal_boots.json, Orebound_BP/items/opal_boots.json
+gto:opal_chestplate | Orebound_RP/attachables/opal_chestplate.attachable.json, Orebound_BP/recipes/opal_chestplate.json, Orebound_BP/items/opal_chestplate.json
+gto:opal_dagger | Orebound_BP/recipes/opal_dagger.json, Orebound_BP/items/opal_dagger.json
+gto:opal_excavator | Orebound_BP/recipes/opal_excavator.json, Orebound_BP/items/opal_excavator.json
+gto:opal_greatsword | Orebound_BP/recipes/opal_greatsword.json, Orebound_BP/items/opal_greatsword.json
+gto:opal_hammer | Orebound_BP/recipes/opal_hammer.json, Orebound_BP/items/opal_hammer.json
+gto:opal_helmet | Orebound_RP/attachables/opal_helmet.attachable.json, Orebound_BP/recipes/opal_helmet.json, Orebound_BP/items/opal_helmet.json
+gto:opal_hoe | Orebound_BP/recipes/opal_hoe.json, Orebound_BP/items/opal_hoe.json
+gto:opal_leggings | Orebound_RP/attachables/opal_leggings.attachable.json, Orebound_BP/recipes/opal_leggings.json, Orebound_BP/items/opal_leggings.json
+gto:opal_pickaxe | Orebound_BP/recipes/opal_pickaxe.json, Orebound_BP/items/opal_pickaxe.json
+gto:opal_rapier | Orebound_BP/recipes/opal_rapier.json, Orebound_BP/items/opal_rapier.json
+gto:opal_scythe | Orebound_BP/recipes/opal_scythe.json, Orebound_BP/items/opal_scythe.json
+gto:opal_shears | Orebound_BP/recipes/opal_shears.json, Orebound_BP/items/opal_shears.json
+gto:opal_shovel | Orebound_BP/recipes/opal_shovel.json, Orebound_BP/items/opal_shovel.json
+gto:opal_sword | Orebound_BP/recipes/opal_sword.json, Orebound_BP/items/opal_sword.json
+gto:peridot_battle_axe | Orebound_BP/recipes/peridot_battle_axe.json, Orebound_BP/items/peridot_battle_axe.json
+gto:peridot_block | Orebound_BP/recipes/peridot_block.json, Orebound_BP/blocks/peridot_block.json
+gto:peridot_boots | Orebound_RP/attachables/peridot_boots.attachable.json, Orebound_BP/recipes/peridot_boots.json, Orebound_BP/items/peridot_boots.json
+gto:peridot_chestplate | Orebound_RP/attachables/peridot_chestplate.attachable.json, Orebound_BP/recipes/peridot_chestplate.json, Orebound_BP/items/peridot_chestplate.json
+gto:peridot_dagger | Orebound_BP/recipes/peridot_dagger.json, Orebound_BP/items/peridot_dagger.json
+gto:peridot_excavator | Orebound_BP/recipes/peridot_excavator.json, Orebound_BP/items/peridot_excavator.json
+gto:peridot_greatsword | Orebound_BP/recipes/peridot_greatsword.json, Orebound_BP/items/peridot_greatsword.json
+gto:peridot_hammer | Orebound_BP/recipes/peridot_hammer.json, Orebound_BP/items/peridot_hammer.json
+gto:peridot_helmet | Orebound_RP/attachables/peridot_helmet.attachable.json, Orebound_BP/recipes/peridot_helmet.json, Orebound_BP/items/peridot_helmet.json
+gto:peridot_hoe | Orebound_BP/recipes/peridot_hoe.json, Orebound_BP/items/peridot_hoe.json
+gto:peridot_leggings | Orebound_RP/attachables/peridot_leggings.attachable.json, Orebound_BP/recipes/peridot_leggings.json, Orebound_BP/items/peridot_leggings.json
+gto:peridot_pickaxe | Orebound_BP/recipes/peridot_pickaxe.json, Orebound_BP/items/peridot_pickaxe.json
+gto:peridot_rapier | Orebound_BP/recipes/peridot_rapier.json, Orebound_BP/items/peridot_rapier.json
+gto:peridot_scythe | Orebound_BP/recipes/peridot_scythe.json, Orebound_BP/items/peridot_scythe.json
+gto:peridot_shears | Orebound_BP/recipes/peridot_shears.json, Orebound_BP/items/peridot_shears.json
+gto:peridot_shovel | Orebound_BP/recipes/peridot_shovel.json, Orebound_BP/items/peridot_shovel.json
+gto:peridot_sword | Orebound_BP/recipes/peridot_sword.json, Orebound_BP/items/peridot_sword.json
+gto:platinum_axe_basic | Orebound_BP/recipes/platinum_axe_basic.json, Orebound_BP/items/platinum_axe_basic.json
+gto:platinum_battle_axe | Orebound_BP/recipes/platinum_battle_axe.json, Orebound_BP/items/platinum_battle_axe.json
+gto:platinum_block | Orebound_BP/recipes/platinum_block.json, Orebound_BP/blocks/platinum_block.json
+gto:platinum_boots | Orebound_RP/attachables/platinum_boots.attachable.json, Orebound_BP/recipes/platinum_boots.json, Orebound_BP/items/platinum_boots.json
+gto:platinum_chestplate | Orebound_RP/attachables/platinum_chestplate.attachable.json, Orebound_BP/recipes/platinum_chestplate.json, Orebound_BP/items/platinum_chestplate.json
+gto:platinum_dagger | Orebound_BP/recipes/platinum_dagger.json, Orebound_BP/items/platinum_dagger.json
+gto:platinum_greatsword | Orebound_BP/recipes/platinum_greatsword.json, Orebound_BP/items/platinum_greatsword.json
+gto:platinum_hammer | Orebound_BP/recipes/platinum_hammer.json, Orebound_BP/items/platinum_hammer.json
+gto:platinum_helmet | Orebound_RP/attachables/platinum_helmet.attachable.json, Orebound_BP/recipes/platinum_helmet.json, Orebound_BP/items/platinum_helmet.json
+gto:platinum_hoe | Orebound_BP/recipes/platinum_hoe.json, Orebound_BP/items/platinum_hoe.json
+gto:platinum_leggings | Orebound_RP/attachables/platinum_leggings.attachable.json, Orebound_BP/recipes/platinum_leggings.json, Orebound_BP/items/platinum_leggings.json
+gto:platinum_pickaxe | Orebound_BP/recipes/platinum_pickaxe.json, Orebound_BP/items/platinum_pickaxe.json
+gto:platinum_rapier | Orebound_BP/recipes/platinum_rapier.json, Orebound_BP/items/platinum_rapier.json
+gto:platinum_scythe | Orebound_BP/recipes/platinum_scythe.json, Orebound_BP/items/platinum_scythe.json
+gto:platinum_shears | Orebound_BP/recipes/platinum_shears.json, Orebound_BP/items/platinum_shears.json
+gto:platinum_shovel | Orebound_BP/recipes/platinum_shovel.json, Orebound_BP/items/platinum_shovel.json
+gto:platinum_shovel_basic | Orebound_BP/recipes/platinum_shovel_basic.json, Orebound_BP/items/platinum_shovel_basic.json
+gto:platinum_sword | Orebound_BP/recipes/platinum_sword.json, Orebound_BP/items/platinum_sword.json
+gto:raw_aluminum_block | Orebound_BP/recipes/raw_aluminum_block.json, Orebound_BP/blocks/raw_aluminum_block.json
+gto:raw_lead_block | Orebound_BP/recipes/raw_lead_block.json, Orebound_BP/blocks/raw_lead_block.json
+gto:raw_nickel_block | Orebound_BP/recipes/raw_nickel_block.json, Orebound_BP/blocks/raw_nickel_block.json
+gto:raw_platinum_block | Orebound_BP/recipes/raw_platinum_block.json, Orebound_BP/blocks/raw_platinum_block.json
+gto:raw_silver_block | Orebound_BP/recipes/raw_silver_block.json, Orebound_BP/blocks/raw_silver_block.json
+gto:raw_tin_block | Orebound_BP/recipes/raw_tin_block.json, Orebound_BP/blocks/raw_tin_block.json
+gto:raw_titanium_block | Orebound_BP/recipes/raw_titanium_block.json, Orebound_BP/blocks/raw_titanium_block.json
+gto:raw_uranium_block | Orebound_BP/recipes/raw_uranium_block.json, Orebound_BP/blocks/raw_uranium_block.json
+gto:raw_zinc_block | Orebound_BP/recipes/raw_zinc_block.json, Orebound_BP/blocks/raw_zinc_block.json
+gto:redstone_battle_axe | Orebound_BP/recipes/redstone_battle_axe.json, Orebound_BP/items/redstone_battle_axe.json
+gto:redstone_boots | Orebound_RP/attachables/redstone_boots.attachable.json, Orebound_BP/recipes/redstone_boots.json, Orebound_BP/items/redstone_boots.json
+gto:redstone_chestplate | Orebound_RP/attachables/redstone_chestplate.attachable.json, Orebound_BP/recipes/redstone_chestplate.json, Orebound_BP/items/redstone_chestplate.json
+gto:redstone_dagger | Orebound_BP/recipes/redstone_dagger.json, Orebound_BP/items/redstone_dagger.json
+gto:redstone_excavator | Orebound_BP/recipes/redstone_excavator.json, Orebound_BP/items/redstone_excavator.json
+gto:redstone_greatsword | Orebound_BP/recipes/redstone_greatsword.json, Orebound_BP/items/redstone_greatsword.json
+gto:redstone_hammer | Orebound_BP/recipes/redstone_hammer.json, Orebound_BP/items/redstone_hammer.json
+gto:redstone_helmet | Orebound_RP/attachables/redstone_helmet.attachable.json, Orebound_BP/recipes/redstone_helmet.json, Orebound_BP/items/redstone_helmet.json
+gto:redstone_hoe | Orebound_BP/recipes/redstone_hoe.json, Orebound_BP/items/redstone_hoe.json
+gto:redstone_leggings | Orebound_RP/attachables/redstone_leggings.attachable.json, Orebound_BP/recipes/redstone_leggings.json, Orebound_BP/items/redstone_leggings.json
+gto:redstone_pickaxe | Orebound_BP/recipes/redstone_pickaxe.json, Orebound_BP/items/redstone_pickaxe.json
+gto:redstone_rapier | Orebound_BP/recipes/redstone_rapier.json, Orebound_BP/items/redstone_rapier.json
+gto:redstone_scythe | Orebound_BP/recipes/redstone_scythe.json, Orebound_BP/items/redstone_scythe.json
+gto:redstone_shears | Orebound_BP/recipes/redstone_shears.json, Orebound_BP/items/redstone_shears.json
+gto:redstone_shovel | Orebound_BP/recipes/redstone_shovel.json, Orebound_BP/items/redstone_shovel.json
+gto:redstone_sword | Orebound_BP/recipes/redstone_sword.json, Orebound_BP/items/redstone_sword.json
+gto:rose_quartz_battle_axe | Orebound_BP/recipes/rose_quartz_battle_axe.json, Orebound_BP/items/rose_quartz_battle_axe.json
+gto:rose_quartz_block | Orebound_BP/recipes/rose_quartz_block.json, Orebound_BP/blocks/rose_quartz_block.json
+gto:rose_quartz_boots | Orebound_RP/attachables/rose_quartz_boots.attachable.json, Orebound_BP/recipes/rose_quartz_boots.json, Orebound_BP/items/rose_quartz_boots.json
+gto:rose_quartz_bricks | Orebound_BP/recipes/rose_quartz_bricks.json, Orebound_BP/blocks/rose_quartz_bricks.json
+gto:rose_quartz_chestplate | Orebound_RP/attachables/rose_quartz_chestplate.attachable.json, Orebound_BP/recipes/rose_quartz_chestplate.json, Orebound_BP/items/rose_quartz_chestplate.json
+gto:rose_quartz_dagger | Orebound_BP/recipes/rose_quartz_dagger.json, Orebound_BP/items/rose_quartz_dagger.json
+gto:rose_quartz_excavator | Orebound_BP/recipes/rose_quartz_excavator.json, Orebound_BP/items/rose_quartz_excavator.json
+gto:rose_quartz_greatsword | Orebound_BP/recipes/rose_quartz_greatsword.json, Orebound_BP/items/rose_quartz_greatsword.json
+gto:rose_quartz_hammer | Orebound_BP/recipes/rose_quartz_hammer.json, Orebound_BP/items/rose_quartz_hammer.json
+gto:rose_quartz_helmet | Orebound_RP/attachables/rose_quartz_helmet.attachable.json, Orebound_BP/recipes/rose_quartz_helmet.json, Orebound_BP/items/rose_quartz_helmet.json
+gto:rose_quartz_hoe | Orebound_BP/recipes/rose_quartz_hoe.json, Orebound_BP/items/rose_quartz_hoe.json
+gto:rose_quartz_leggings | Orebound_RP/attachables/rose_quartz_leggings.attachable.json, Orebound_BP/recipes/rose_quartz_leggings.json, Orebound_BP/items/rose_quartz_leggings.json
+gto:rose_quartz_pickaxe | Orebound_BP/recipes/rose_quartz_pickaxe.json, Orebound_BP/items/rose_quartz_pickaxe.json
+gto:rose_quartz_rapier | Orebound_BP/recipes/rose_quartz_rapier.json, Orebound_BP/items/rose_quartz_rapier.json
+gto:rose_quartz_scythe | Orebound_BP/recipes/rose_quartz_scythe.json, Orebound_BP/items/rose_quartz_scythe.json
+gto:rose_quartz_shears | Orebound_BP/recipes/rose_quartz_shears.json, Orebound_BP/items/rose_quartz_shears.json
+gto:rose_quartz_shovel | Orebound_BP/recipes/rose_quartz_shovel.json, Orebound_BP/items/rose_quartz_shovel.json
+gto:rose_quartz_sword | Orebound_BP/recipes/rose_quartz_sword.json, Orebound_BP/items/rose_quartz_sword.json
+gto:ruby_battle_axe | Orebound_BP/recipes/ruby_battle_axe.json, Orebound_BP/items/ruby_battle_axe.json
+gto:ruby_block | Orebound_BP/recipes/ruby_block.json, Orebound_BP/blocks/ruby_block.json
+gto:ruby_boots | Orebound_RP/attachables/ruby_boots.attachable.json, Orebound_BP/recipes/ruby_boots.json, Orebound_BP/items/ruby_boots.json
+gto:ruby_chestplate | Orebound_RP/attachables/ruby_chestplate.attachable.json, Orebound_BP/recipes/ruby_chestplate.json, Orebound_BP/items/ruby_chestplate.json
+gto:ruby_dagger | Orebound_BP/recipes/ruby_dagger.json, Orebound_BP/items/ruby_dagger.json
+gto:ruby_excavator | Orebound_BP/recipes/ruby_excavator.json, Orebound_BP/items/ruby_excavator.json
+gto:ruby_greatsword | Orebound_BP/recipes/ruby_greatsword.json, Orebound_BP/items/ruby_greatsword.json
+gto:ruby_hammer | Orebound_BP/recipes/ruby_hammer.json, Orebound_BP/items/ruby_hammer.json
+gto:ruby_helmet | Orebound_RP/attachables/ruby_helmet.attachable.json, Orebound_BP/recipes/ruby_helmet.json, Orebound_BP/items/ruby_helmet.json
+gto:ruby_hoe | Orebound_BP/recipes/ruby_hoe.json, Orebound_BP/items/ruby_hoe.json
+gto:ruby_leggings | Orebound_RP/attachables/ruby_leggings.attachable.json, Orebound_BP/recipes/ruby_leggings.json, Orebound_BP/items/ruby_leggings.json
+gto:ruby_pickaxe | Orebound_BP/recipes/ruby_pickaxe.json, Orebound_BP/items/ruby_pickaxe.json
+gto:ruby_rapier | Orebound_BP/recipes/ruby_rapier.json, Orebound_BP/items/ruby_rapier.json
+gto:ruby_scythe | Orebound_BP/recipes/ruby_scythe.json, Orebound_BP/items/ruby_scythe.json
+gto:ruby_shears | Orebound_BP/recipes/ruby_shears.json, Orebound_BP/items/ruby_shears.json
+gto:ruby_shovel | Orebound_BP/recipes/ruby_shovel.json, Orebound_BP/items/ruby_shovel.json
+gto:ruby_sword | Orebound_BP/recipes/ruby_sword.json, Orebound_BP/items/ruby_sword.json
+gto:sapphire_battle_axe | Orebound_BP/recipes/sapphire_battle_axe.json, Orebound_BP/items/sapphire_battle_axe.json
+gto:sapphire_block | Orebound_BP/recipes/sapphire_block.json, Orebound_BP/blocks/sapphire_block.json
+gto:sapphire_boots | Orebound_RP/attachables/sapphire_boots.attachable.json, Orebound_BP/recipes/sapphire_boots.json, Orebound_BP/items/sapphire_boots.json
+gto:sapphire_chestplate | Orebound_RP/attachables/sapphire_chestplate.attachable.json, Orebound_BP/recipes/sapphire_chestplate.json, Orebound_BP/items/sapphire_chestplate.json
+gto:sapphire_dagger | Orebound_BP/recipes/sapphire_dagger.json, Orebound_BP/items/sapphire_dagger.json
+gto:sapphire_excavator | Orebound_BP/recipes/sapphire_excavator.json, Orebound_BP/items/sapphire_excavator.json
+gto:sapphire_greatsword | Orebound_BP/recipes/sapphire_greatsword.json, Orebound_BP/items/sapphire_greatsword.json
+gto:sapphire_hammer | Orebound_BP/recipes/sapphire_hammer.json, Orebound_BP/items/sapphire_hammer.json
+gto:sapphire_helmet | Orebound_RP/attachables/sapphire_helmet.attachable.json, Orebound_BP/recipes/sapphire_helmet.json, Orebound_BP/items/sapphire_helmet.json
+gto:sapphire_hoe | Orebound_BP/recipes/sapphire_hoe.json, Orebound_BP/items/sapphire_hoe.json
+gto:sapphire_leggings | Orebound_RP/attachables/sapphire_leggings.attachable.json, Orebound_BP/recipes/sapphire_leggings.json, Orebound_BP/items/sapphire_leggings.json
+gto:sapphire_pickaxe | Orebound_BP/recipes/sapphire_pickaxe.json, Orebound_BP/items/sapphire_pickaxe.json
+gto:sapphire_rapier | Orebound_BP/recipes/sapphire_rapier.json, Orebound_BP/items/sapphire_rapier.json
+gto:sapphire_scythe | Orebound_BP/recipes/sapphire_scythe.json, Orebound_BP/items/sapphire_scythe.json
+gto:sapphire_shears | Orebound_BP/recipes/sapphire_shears.json, Orebound_BP/items/sapphire_shears.json
+gto:sapphire_shovel | Orebound_BP/recipes/sapphire_shovel.json, Orebound_BP/items/sapphire_shovel.json
+gto:sapphire_sword | Orebound_BP/recipes/sapphire_sword.json, Orebound_BP/items/sapphire_sword.json
+gto:silver_axe_basic | Orebound_BP/recipes/silver_axe_basic.json, Orebound_BP/items/silver_axe_basic.json
+gto:silver_battle_axe | Orebound_BP/recipes/silver_battle_axe.json, Orebound_BP/items/silver_battle_axe.json
+gto:silver_block | Orebound_BP/recipes/silver_block.json, Orebound_BP/blocks/silver_block.json
+gto:silver_boots | Orebound_RP/attachables/silver_boots.attachable.json, Orebound_BP/recipes/silver_boots.json, Orebound_BP/items/silver_boots.json
+gto:silver_chestplate | Orebound_RP/attachables/silver_chestplate.attachable.json, Orebound_BP/recipes/silver_chestplate.json, Orebound_BP/items/silver_chestplate.json
+gto:silver_dagger | Orebound_BP/recipes/silver_dagger.json, Orebound_BP/items/silver_dagger.json
+gto:silver_greatsword | Orebound_BP/recipes/silver_greatsword.json, Orebound_BP/items/silver_greatsword.json
+gto:silver_hammer | Orebound_BP/recipes/silver_hammer.json, Orebound_BP/items/silver_hammer.json
+gto:silver_helmet | Orebound_RP/attachables/silver_helmet.attachable.json, Orebound_BP/recipes/silver_helmet.json, Orebound_BP/items/silver_helmet.json
+gto:silver_hoe | Orebound_BP/recipes/silver_hoe.json, Orebound_BP/items/silver_hoe.json
+gto:silver_leggings | Orebound_RP/attachables/silver_leggings.attachable.json, Orebound_BP/recipes/silver_leggings.json, Orebound_BP/items/silver_leggings.json
+gto:silver_pickaxe | Orebound_BP/recipes/silver_pickaxe.json, Orebound_BP/items/silver_pickaxe.json
+gto:silver_rapier | Orebound_BP/recipes/silver_rapier.json, Orebound_BP/items/silver_rapier.json
+gto:silver_scythe | Orebound_BP/recipes/silver_scythe.json, Orebound_BP/items/silver_scythe.json
+gto:silver_shears | Orebound_BP/recipes/silver_shears.json, Orebound_BP/items/silver_shears.json
+gto:silver_shovel | Orebound_BP/recipes/silver_shovel.json, Orebound_BP/items/silver_shovel.json
+gto:silver_shovel_basic | Orebound_BP/recipes/silver_shovel_basic.json, Orebound_BP/items/silver_shovel_basic.json
+gto:silver_sword | Orebound_BP/recipes/silver_sword.json, Orebound_BP/items/silver_sword.json
+gto:stone_battle_axe | Orebound_BP/recipes/stone_battle_axe.json, Orebound_BP/items/stone_battle_axe.json
+gto:stone_dagger | Orebound_BP/recipes/stone_dagger.json, Orebound_BP/items/stone_dagger.json
+gto:stone_excavator | Orebound_BP/recipes/stone_excavator.json, Orebound_BP/items/stone_excavator.json
+gto:stone_greatsword | Orebound_BP/recipes/stone_greatsword.json, Orebound_BP/items/stone_greatsword.json
+gto:stone_hammer | Orebound_BP/recipes/stone_hammer.json, Orebound_BP/items/stone_hammer.json
+gto:stone_rapier | Orebound_BP/recipes/stone_rapier.json, Orebound_BP/items/stone_rapier.json
+gto:stone_scythe | Orebound_BP/recipes/stone_scythe.json, Orebound_BP/items/stone_scythe.json
+gto:stone_shears | Orebound_BP/recipes/stone_shears.json, Orebound_BP/items/stone_shears.json
+gto:tin_axe_basic | Orebound_BP/recipes/tin_axe_basic.json, Orebound_BP/items/tin_axe_basic.json
+gto:tin_battle_axe | Orebound_BP/recipes/tin_battle_axe.json, Orebound_BP/items/tin_battle_axe.json
+gto:tin_block | Orebound_BP/recipes/tin_block.json, Orebound_BP/blocks/tin_block.json
+gto:tin_boots | Orebound_RP/attachables/tin_boots.attachable.json, Orebound_BP/recipes/tin_boots.json, Orebound_BP/items/tin_boots.json
+gto:tin_chestplate | Orebound_RP/attachables/tin_chestplate.attachable.json, Orebound_BP/recipes/tin_chestplate.json, Orebound_BP/items/tin_chestplate.json
+gto:tin_dagger | Orebound_BP/recipes/tin_dagger.json, Orebound_BP/items/tin_dagger.json
+gto:tin_greatsword | Orebound_BP/recipes/tin_greatsword.json, Orebound_BP/items/tin_greatsword.json
+gto:tin_hammer | Orebound_BP/recipes/tin_hammer.json, Orebound_BP/items/tin_hammer.json
+gto:tin_helmet | Orebound_RP/attachables/tin_helmet.attachable.json, Orebound_BP/recipes/tin_helmet.json, Orebound_BP/items/tin_helmet.json
+gto:tin_hoe | Orebound_BP/recipes/tin_hoe.json, Orebound_BP/items/tin_hoe.json
+gto:tin_leggings | Orebound_RP/attachables/tin_leggings.attachable.json, Orebound_BP/recipes/tin_leggings.json, Orebound_BP/items/tin_leggings.json
+gto:tin_pickaxe | Orebound_BP/recipes/tin_pickaxe.json, Orebound_BP/items/tin_pickaxe.json
+gto:tin_rapier | Orebound_BP/recipes/tin_rapier.json, Orebound_BP/items/tin_rapier.json
+gto:tin_scythe | Orebound_BP/recipes/tin_scythe.json, Orebound_BP/items/tin_scythe.json
+gto:tin_shears | Orebound_BP/recipes/tin_shears.json, Orebound_BP/items/tin_shears.json
+gto:tin_shovel | Orebound_BP/recipes/tin_shovel.json, Orebound_BP/items/tin_shovel.json
+gto:tin_shovel_basic | Orebound_BP/recipes/tin_shovel_basic.json, Orebound_BP/items/tin_shovel_basic.json
+gto:tin_sword | Orebound_BP/recipes/tin_sword.json, Orebound_BP/items/tin_sword.json
+gto:titanium_axe_basic | Orebound_BP/recipes/titanium_axe_basic.json, Orebound_BP/items/titanium_axe_basic.json
+gto:titanium_battle_axe | Orebound_BP/recipes/titanium_battle_axe.json, Orebound_BP/items/titanium_battle_axe.json
+gto:titanium_block | Orebound_BP/recipes/titanium_block.json, Orebound_BP/blocks/titanium_block.json
+gto:titanium_boots | Orebound_RP/attachables/titanium_boots.attachable.json, Orebound_BP/recipes/titanium_boots.json, Orebound_BP/items/titanium_boots.json
+gto:titanium_chestplate | Orebound_RP/attachables/titanium_chestplate.attachable.json, Orebound_BP/recipes/titanium_chestplate.json, Orebound_BP/items/titanium_chestplate.json
+gto:titanium_dagger | Orebound_BP/recipes/titanium_dagger.json, Orebound_BP/items/titanium_dagger.json
+gto:titanium_greatsword | Orebound_BP/recipes/titanium_greatsword.json, Orebound_BP/items/titanium_greatsword.json
+gto:titanium_hammer | Orebound_BP/recipes/titanium_hammer.json, Orebound_BP/items/titanium_hammer.json
+gto:titanium_helmet | Orebound_RP/attachables/titanium_helmet.attachable.json, Orebound_BP/recipes/titanium_helmet.json, Orebound_BP/items/titanium_helmet.json
+gto:titanium_hoe | Orebound_BP/recipes/titanium_hoe.json, Orebound_BP/items/titanium_hoe.json
+gto:titanium_leggings | Orebound_RP/attachables/titanium_leggings.attachable.json, Orebound_BP/recipes/titanium_leggings.json, Orebound_BP/items/titanium_leggings.json
+gto:titanium_pickaxe | Orebound_BP/recipes/titanium_pickaxe.json, Orebound_BP/items/titanium_pickaxe.json
+gto:titanium_rapier | Orebound_BP/recipes/titanium_rapier.json, Orebound_BP/items/titanium_rapier.json
+gto:titanium_scythe | Orebound_BP/recipes/titanium_scythe.json, Orebound_BP/items/titanium_scythe.json
+gto:titanium_shears | Orebound_BP/recipes/titanium_shears.json, Orebound_BP/items/titanium_shears.json
+gto:titanium_shovel | Orebound_BP/recipes/titanium_shovel.json, Orebound_BP/items/titanium_shovel.json
+gto:titanium_shovel_basic | Orebound_BP/recipes/titanium_shovel_basic.json, Orebound_BP/items/titanium_shovel_basic.json
+gto:titanium_sword | Orebound_BP/recipes/titanium_sword.json, Orebound_BP/items/titanium_sword.json
+gto:topaz_battle_axe | Orebound_BP/recipes/topaz_battle_axe.json, Orebound_BP/items/topaz_battle_axe.json
+gto:topaz_block | Orebound_BP/recipes/topaz_block.json, Orebound_BP/blocks/topaz_block.json
+gto:topaz_boots | Orebound_RP/attachables/topaz_boots.attachable.json, Orebound_BP/recipes/topaz_boots.json, Orebound_BP/items/topaz_boots.json
+gto:topaz_chestplate | Orebound_RP/attachables/topaz_chestplate.attachable.json, Orebound_BP/recipes/topaz_chestplate.json, Orebound_BP/items/topaz_chestplate.json
+gto:topaz_dagger | Orebound_BP/recipes/topaz_dagger.json, Orebound_BP/items/topaz_dagger.json
+gto:topaz_excavator | Orebound_BP/recipes/topaz_excavator.json, Orebound_BP/items/topaz_excavator.json
+gto:topaz_greatsword | Orebound_BP/recipes/topaz_greatsword.json, Orebound_BP/items/topaz_greatsword.json
+gto:topaz_hammer | Orebound_BP/recipes/topaz_hammer.json, Orebound_BP/items/topaz_hammer.json
+gto:topaz_helmet | Orebound_RP/attachables/topaz_helmet.attachable.json, Orebound_BP/recipes/topaz_helmet.json, Orebound_BP/items/topaz_helmet.json
+gto:topaz_hoe | Orebound_BP/recipes/topaz_hoe.json, Orebound_BP/items/topaz_hoe.json
+gto:topaz_leggings | Orebound_RP/attachables/topaz_leggings.attachable.json, Orebound_BP/recipes/topaz_leggings.json, Orebound_BP/items/topaz_leggings.json
+gto:topaz_pickaxe | Orebound_BP/recipes/topaz_pickaxe.json, Orebound_BP/items/topaz_pickaxe.json
+gto:topaz_rapier | Orebound_BP/recipes/topaz_rapier.json, Orebound_BP/items/topaz_rapier.json
+gto:topaz_scythe | Orebound_BP/recipes/topaz_scythe.json, Orebound_BP/items/topaz_scythe.json
+gto:topaz_shears | Orebound_BP/recipes/topaz_shears.json, Orebound_BP/items/topaz_shears.json
+gto:topaz_shovel | Orebound_BP/recipes/topaz_shovel.json, Orebound_BP/items/topaz_shovel.json
+gto:topaz_sword | Orebound_BP/recipes/topaz_sword.json, Orebound_BP/items/topaz_sword.json
+gto:uranium_axe_basic | Orebound_BP/recipes/uranium_axe_basic.json, Orebound_BP/items/uranium_axe_basic.json
+gto:uranium_battle_axe | Orebound_BP/recipes/uranium_battle_axe.json, Orebound_BP/items/uranium_battle_axe.json
+gto:uranium_block | Orebound_BP/recipes/uranium_block.json, Orebound_BP/blocks/uranium_block.json
+gto:uranium_boots | Orebound_RP/attachables/uranium_boots.attachable.json, Orebound_BP/recipes/uranium_boots.json, Orebound_BP/items/uranium_boots.json
+gto:uranium_chestplate | Orebound_RP/attachables/uranium_chestplate.attachable.json, Orebound_BP/recipes/uranium_chestplate.json, Orebound_BP/items/uranium_chestplate.json
+gto:uranium_dagger | Orebound_BP/recipes/uranium_dagger.json, Orebound_BP/items/uranium_dagger.json
+gto:uranium_greatsword | Orebound_BP/recipes/uranium_greatsword.json, Orebound_BP/items/uranium_greatsword.json
+gto:uranium_hammer | Orebound_BP/recipes/uranium_hammer.json, Orebound_BP/items/uranium_hammer.json
+gto:uranium_helmet | Orebound_RP/attachables/uranium_helmet.attachable.json, Orebound_BP/recipes/uranium_helmet.json, Orebound_BP/items/uranium_helmet.json
+gto:uranium_hoe | Orebound_BP/recipes/uranium_hoe.json, Orebound_BP/items/uranium_hoe.json
+gto:uranium_leggings | Orebound_RP/attachables/uranium_leggings.attachable.json, Orebound_BP/recipes/uranium_leggings.json, Orebound_BP/items/uranium_leggings.json
+gto:uranium_pickaxe | Orebound_BP/recipes/uranium_pickaxe.json, Orebound_BP/items/uranium_pickaxe.json
+gto:uranium_rapier | Orebound_BP/recipes/uranium_rapier.json, Orebound_BP/items/uranium_rapier.json
+gto:uranium_scythe | Orebound_BP/recipes/uranium_scythe.json, Orebound_BP/items/uranium_scythe.json
+gto:uranium_shears | Orebound_BP/recipes/uranium_shears.json, Orebound_BP/items/uranium_shears.json
+gto:uranium_shovel | Orebound_BP/recipes/uranium_shovel.json, Orebound_BP/items/uranium_shovel.json
+gto:uranium_shovel_basic | Orebound_BP/recipes/uranium_shovel_basic.json, Orebound_BP/items/uranium_shovel_basic.json
+gto:uranium_sword | Orebound_BP/recipes/uranium_sword.json, Orebound_BP/items/uranium_sword.json
+gto:wood_battle_axe | Orebound_BP/recipes/wood_battle_axe.json, Orebound_BP/items/wood_battle_axe.json
+gto:wood_dagger | Orebound_BP/recipes/wood_dagger.json, Orebound_BP/items/wood_dagger.json
+gto:wood_excavator | Orebound_BP/recipes/wood_excavator.json, Orebound_BP/items/wood_excavator.json
+gto:wood_greatsword | Orebound_BP/recipes/wood_greatsword.json, Orebound_BP/items/wood_greatsword.json
+gto:wood_hammer | Orebound_BP/recipes/wood_hammer.json, Orebound_BP/items/wood_hammer.json
+gto:wood_rapier | Orebound_BP/recipes/wood_rapier.json, Orebound_BP/items/wood_rapier.json
+gto:wood_scythe | Orebound_BP/recipes/wood_scythe.json, Orebound_BP/items/wood_scythe.json
+gto:wood_shears | Orebound_BP/recipes/wood_shears.json, Orebound_BP/items/wood_shears.json
+gto:zinc_axe_basic | Orebound_BP/recipes/zinc_axe_basic.json, Orebound_BP/items/zinc_axe_basic.json
+gto:zinc_battle_axe | Orebound_BP/recipes/zinc_battle_axe.json, Orebound_BP/items/zinc_battle_axe.json
+gto:zinc_block | Orebound_BP/recipes/zinc_block.json, Orebound_BP/blocks/zinc_block.json
+gto:zinc_boots | Orebound_RP/attachables/zinc_boots.attachable.json, Orebound_BP/recipes/zinc_boots.json, Orebound_BP/items/zinc_boots.json
+gto:zinc_chestplate | Orebound_RP/attachables/zinc_chestplate.attachable.json, Orebound_BP/recipes/zinc_chestplate.json, Orebound_BP/items/zinc_chestplate.json
+gto:zinc_dagger | Orebound_BP/recipes/zinc_dagger.json, Orebound_BP/items/zinc_dagger.json
+gto:zinc_greatsword | Orebound_BP/recipes/zinc_greatsword.json, Orebound_BP/items/zinc_greatsword.json
+gto:zinc_hammer | Orebound_BP/recipes/zinc_hammer.json, Orebound_BP/items/zinc_hammer.json
+gto:zinc_helmet | Orebound_RP/attachables/zinc_helmet.attachable.json, Orebound_BP/recipes/zinc_helmet.json, Orebound_BP/items/zinc_helmet.json
+gto:zinc_hoe | Orebound_BP/recipes/zinc_hoe.json, Orebound_BP/items/zinc_hoe.json
+gto:zinc_leggings | Orebound_RP/attachables/zinc_leggings.attachable.json, Orebound_BP/recipes/zinc_leggings.json, Orebound_BP/items/zinc_leggings.json
+gto:zinc_pickaxe | Orebound_BP/recipes/zinc_pickaxe.json, Orebound_BP/items/zinc_pickaxe.json
+gto:zinc_rapier | Orebound_BP/recipes/zinc_rapier.json, Orebound_BP/items/zinc_rapier.json
+gto:zinc_scythe | Orebound_BP/recipes/zinc_scythe.json, Orebound_BP/items/zinc_scythe.json
+gto:zinc_shears | Orebound_BP/recipes/zinc_shears.json, Orebound_BP/items/zinc_shears.json
+gto:zinc_shovel | Orebound_BP/recipes/zinc_shovel.json, Orebound_BP/items/zinc_shovel.json
+gto:zinc_shovel_basic | Orebound_BP/recipes/zinc_shovel_basic.json, Orebound_BP/items/zinc_shovel_basic.json
+gto:zinc_sword | Orebound_BP/recipes/zinc_sword.json, Orebound_BP/items/zinc_sword.json
+
+JSON analisados: 1509
+Identificadores declarados: 985
+Referências verificadas: 1435
