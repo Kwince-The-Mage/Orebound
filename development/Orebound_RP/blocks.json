@@ -1,0 +1,457 @@
+{
+  "format_version": [
+    1,
+    1,
+    0
+  ],
+  "gto:raw_tin_block": {
+    "sound": "metal"
+  },
+  "gto:raw_aluminum_block": {
+    "sound": "metal"
+  },
+  "gto:raw_zinc_block": {
+    "sound": "metal"
+  },
+  "gto:raw_lead_block": {
+    "sound": "metal"
+  },
+  "gto:raw_silver_block": {
+    "sound": "metal"
+  },
+  "gto:raw_nickel_block": {
+    "sound": "metal"
+  },
+  "gto:raw_platinum_block": {
+    "sound": "metal"
+  },
+  "gto:raw_uranium_block": {
+    "sound": "metal"
+  },
+  "gto:raw_titanium_block": {
+    "sound": "metal"
+  },
+  "gto:ruby_block": {
+    "sound": "metal"
+  },
+  "gto:topaz_block": {
+    "sound": "metal"
+  },
+  "gto:opal_block": {
+    "sound": "metal"
+  },
+  "gto:peridot_block": {
+    "sound": "metal"
+  },
+  "gto:sapphire_block": {
+    "sound": "metal"
+  },
+  "gto:aquamarine_block": {
+    "sound": "metal"
+  },
+  "gto:rose_quartz_block": {
+    "sound": "stone"
+  },
+  "gto:tin_block": {
+    "sound": "metal"
+  },
+  "gto:aluminum_block": {
+    "sound": "metal"
+  },
+  "gto:zinc_block": {
+    "sound": "metal"
+  },
+  "gto:lead_block": {
+    "sound": "metal"
+  },
+  "gto:silver_block": {
+    "sound": "metal"
+  },
+  "gto:nickel_block": {
+    "sound": "metal"
+  },
+  "gto:platinum_block": {
+    "sound": "metal"
+  },
+  "gto:uranium_block": {
+    "sound": "metal"
+  },
+  "gto:titanium_block": {
+    "sound": "metal"
+  },
+  "gto:tin_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_tin_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_tin_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_tin_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_tin_ore": {
+    "sound": "stone"
+  },
+  "gto:aluminum_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_aluminum_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_aluminum_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_aluminum_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_aluminum_ore": {
+    "sound": "stone"
+  },
+  "gto:zinc_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_zinc_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_zinc_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_zinc_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_zinc_ore": {
+    "sound": "stone"
+  },
+  "gto:lead_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_lead_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_lead_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_lead_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_lead_ore": {
+    "sound": "stone"
+  },
+  "gto:silver_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_silver_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_silver_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_silver_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_silver_ore": {
+    "sound": "stone"
+  },
+  "gto:nickel_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_nickel_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_nickel_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_nickel_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_nickel_ore": {
+    "sound": "stone"
+  },
+  "gto:platinum_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_platinum_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_platinum_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_platinum_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_platinum_ore": {
+    "sound": "stone"
+  },
+  "gto:uranium_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_uranium_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_uranium_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_uranium_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_uranium_ore": {
+    "sound": "stone"
+  },
+  "gto:titanium_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_titanium_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_titanium_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_titanium_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_titanium_ore": {
+    "sound": "stone"
+  },
+  "gto:ruby_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_ruby_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_ruby_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_ruby_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_ruby_ore": {
+    "sound": "stone"
+  },
+  "gto:topaz_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_topaz_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_topaz_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_topaz_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_topaz_ore": {
+    "sound": "stone"
+  },
+  "gto:opal_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_opal_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_opal_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_opal_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_opal_ore": {
+    "sound": "stone"
+  },
+  "gto:peridot_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_peridot_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_peridot_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_peridot_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_peridot_ore": {
+    "sound": "stone"
+  },
+  "gto:sapphire_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_sapphire_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_sapphire_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_sapphire_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_sapphire_ore": {
+    "sound": "stone"
+  },
+  "gto:aquamarine_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_aquamarine_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_aquamarine_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_aquamarine_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_aquamarine_ore": {
+    "sound": "stone"
+  },
+  "gto:rose_quartz_ore": {
+    "sound": "stone"
+  },
+  "gto:deepslate_rose_quartz_ore": {
+    "sound": "deepslate"
+  },
+  "gto:granite_rose_quartz_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_rose_quartz_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_rose_quartz_ore": {
+    "sound": "stone"
+  },
+  "gto:granite_coal_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_coal_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_coal_ore": {
+    "sound": "stone"
+  },
+  "gto:granite_copper_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_copper_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_copper_ore": {
+    "sound": "stone"
+  },
+  "gto:granite_iron_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_iron_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_iron_ore": {
+    "sound": "stone"
+  },
+  "gto:granite_gold_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_gold_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_gold_ore": {
+    "sound": "stone"
+  },
+  "gto:granite_redstone_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_redstone_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_redstone_ore": {
+    "sound": "stone"
+  },
+  "gto:granite_lapis_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_lapis_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_lapis_ore": {
+    "sound": "stone"
+  },
+  "gto:granite_diamond_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_diamond_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_diamond_ore": {
+    "sound": "stone"
+  },
+  "gto:granite_emerald_ore": {
+    "sound": "stone"
+  },
+  "gto:diorite_emerald_ore": {
+    "sound": "stone"
+  },
+  "gto:andesite_emerald_ore": {
+    "sound": "stone"
+  },
+  "gto:rose_quartz_block_top": {
+    "sound": "stone"
+  },
+  "gto:rose_quartz_block_bottom": {
+    "sound": "stone"
+  },
+  "gto:rose_quartz_bricks": {
+    "sound": "stone"
+  },
+  "gto:chiseled_rose_quartz": {
+    "sound": "stone"
+  },
+  "gto:chiseled_rose_quartz_top": {
+    "sound": "stone"
+  },
+  "gto:crystal_white": {
+    "sound": "glass"
+  },
+  "gto:crystal_orange": {
+    "sound": "glass"
+  },
+  "gto:crystal_magenta": {
+    "sound": "glass"
+  },
+  "gto:crystal_light_blue": {
+    "sound": "glass"
+  },
+  "gto:crystal_yellow": {
+    "sound": "glass"
+  },
+  "gto:crystal_lime": {
+    "sound": "glass"
+  },
+  "gto:crystal_pink": {
+    "sound": "glass"
+  },
+  "gto:crystal_gray": {
+    "sound": "glass"
+  },
+  "gto:crystal_light_gray": {
+    "sound": "glass"
+  },
+  "gto:crystal_cyan": {
+    "sound": "glass"
+  },
+  "gto:crystal_purple": {
+    "sound": "glass"
+  },
+  "gto:crystal_blue": {
+    "sound": "glass"
+  },
+  "gto:crystal_brown": {
+    "sound": "glass"
+  },
+  "gto:crystal_green": {
+    "sound": "glass"
+  },
+  "gto:crystal_red": {
+    "sound": "glass"
+  },
+  "gto:crystal_black": {
+    "sound": "glass"
+  }
+}

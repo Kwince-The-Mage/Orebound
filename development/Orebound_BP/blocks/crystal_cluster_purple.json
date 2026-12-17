@@ -1,0 +1,171 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "gto:crystal_cluster_purple",
+      "menu_category": {
+        "category": "nature",
+        "group": "itemGroup.name.ore"
+      },
+      "states": {
+        "gto:dir": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "gto:growth": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.gto_crystal",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "gto_crystal_purple",
+          "render_method": "blend",
+          "face_dimming": false,
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:collision_box": false,
+      "minecraft:selection_box": {
+        "origin": [
+          -4,
+          0,
+          -4
+        ],
+        "size": [
+          8,
+          10,
+          8
+        ]
+      },
+      "minecraft:light_emission": 8,
+      "minecraft:light_dampening": 0,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1.5
+      },
+      "minecraft:map_color": "#8e3ed4",
+      "minecraft:loot": "loot_tables/blocks/crystal_cluster_purple.json"
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('gto:dir') == 1",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gto:dir') == 0",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              180,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gto:dir') == 2",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              270,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gto:dir') == 3",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gto:dir') == 4",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              270
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gto:dir') == 5",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              90
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gto:growth') == 0",
+        "components": {
+          "minecraft:transformation": {
+            "scale": [
+              0.72,
+              0.72,
+              0.72
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gto:growth') == 1",
+        "components": {
+          "minecraft:transformation": {
+            "scale": [
+              0.86,
+              0.86,
+              0.86
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('gto:growth') == 2",
+        "components": {
+          "minecraft:transformation": {
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

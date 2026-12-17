@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "gto:raw_silver_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "RRR",
+      "RRR",
+      "RRR"
+    ],
+    "key": {
+      "R": {
+        "item": "gto:raw_silver"
+      }
+    },
+    "result": {
+      "item": "gto:raw_silver_block",
+      "count": 1
+    }
+  }
+}

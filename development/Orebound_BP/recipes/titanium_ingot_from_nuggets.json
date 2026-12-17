@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "gto:titanium_ingot_from_nuggets"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "NNN",
+      "NNN",
+      "NNN"
+    ],
+    "key": {
+      "N": {
+        "item": "gto:titanium_nugget"
+      }
+    },
+    "result": {
+      "item": "gto:titanium_ingot",
+      "count": 1
+    }
+  }
+}

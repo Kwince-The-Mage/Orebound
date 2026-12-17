@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Orebound — Pacote de Recursos",
+    "description": "Orebound 1.0.11 experimental — identidade visual, modelos e texturas oficiais.",
+    "uuid": "7d3c2a10-5b1e-4c7a-9a55-3f1d0a6b0004",
+    "version": [
+      1,
+      0,
+      11
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      50
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "7d3c2a10-5b1e-4c7a-9a55-3f1d0a6b0005",
+      "version": [
+        1,
+        0,
+        11
+      ]
+    }
+  ]
+}

@@ -1,0 +1,963 @@
+{
+  "resource_pack_name": "gto",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "gto_tin_hammer": {
+      "textures": "textures/items/tin_hammer"
+    },
+    "gto_tin_shears": {
+      "textures": "textures/items/tin_shears"
+    },
+    "gto_tin_scythe": {
+      "textures": "textures/items/tin_scythe"
+    },
+    "gto_tin_shovel": {
+      "textures": "textures/items/tin_shovel"
+    },
+    "gto_tin_lumberjack_axe": {
+      "textures": "textures/items/tin_lumberjack_axe"
+    },
+    "gto_tin_dagger": {
+      "textures": "textures/items/tin_dagger"
+    },
+    "gto_tin_rapier": {
+      "textures": "textures/items/tin_rapier"
+    },
+    "gto_tin_greatsword": {
+      "textures": "textures/items/tin_greatsword"
+    },
+    "gto_tin_sword": {
+      "textures": "textures/items/tin_sword"
+    },
+    "gto_tin_pickaxe": {
+      "textures": "textures/items/tin_pickaxe"
+    },
+    "gto_tin_shovel_basic": {
+      "textures": "textures/items/tin_shovel_basic"
+    },
+    "gto_tin_hoe": {
+      "textures": "textures/items/tin_hoe"
+    },
+    "gto_aluminum_hammer": {
+      "textures": "textures/items/aluminum_hammer"
+    },
+    "gto_aluminum_shears": {
+      "textures": "textures/items/aluminum_shears"
+    },
+    "gto_aluminum_scythe": {
+      "textures": "textures/items/aluminum_scythe"
+    },
+    "gto_aluminum_shovel": {
+      "textures": "textures/items/aluminum_shovel"
+    },
+    "gto_aluminum_lumberjack_axe": {
+      "textures": "textures/items/aluminum_lumberjack_axe"
+    },
+    "gto_aluminum_dagger": {
+      "textures": "textures/items/aluminum_dagger"
+    },
+    "gto_aluminum_rapier": {
+      "textures": "textures/items/aluminum_rapier"
+    },
+    "gto_aluminum_greatsword": {
+      "textures": "textures/items/aluminum_greatsword"
+    },
+    "gto_aluminum_sword": {
+      "textures": "textures/items/aluminum_sword"
+    },
+    "gto_aluminum_pickaxe": {
+      "textures": "textures/items/aluminum_pickaxe"
+    },
+    "gto_aluminum_shovel_basic": {
+      "textures": "textures/items/aluminum_shovel_basic"
+    },
+    "gto_aluminum_hoe": {
+      "textures": "textures/items/aluminum_hoe"
+    },
+    "gto_zinc_hammer": {
+      "textures": "textures/items/zinc_hammer"
+    },
+    "gto_zinc_shears": {
+      "textures": "textures/items/zinc_shears"
+    },
+    "gto_zinc_scythe": {
+      "textures": "textures/items/zinc_scythe"
+    },
+    "gto_zinc_shovel": {
+      "textures": "textures/items/zinc_shovel"
+    },
+    "gto_zinc_lumberjack_axe": {
+      "textures": "textures/items/zinc_lumberjack_axe"
+    },
+    "gto_zinc_dagger": {
+      "textures": "textures/items/zinc_dagger"
+    },
+    "gto_zinc_rapier": {
+      "textures": "textures/items/zinc_rapier"
+    },
+    "gto_zinc_greatsword": {
+      "textures": "textures/items/zinc_greatsword"
+    },
+    "gto_zinc_sword": {
+      "textures": "textures/items/zinc_sword"
+    },
+    "gto_zinc_pickaxe": {
+      "textures": "textures/items/zinc_pickaxe"
+    },
+    "gto_zinc_shovel_basic": {
+      "textures": "textures/items/zinc_shovel_basic"
+    },
+    "gto_zinc_hoe": {
+      "textures": "textures/items/zinc_hoe"
+    },
+    "gto_lead_hammer": {
+      "textures": "textures/items/lead_hammer"
+    },
+    "gto_lead_shears": {
+      "textures": "textures/items/lead_shears"
+    },
+    "gto_lead_scythe": {
+      "textures": "textures/items/lead_scythe"
+    },
+    "gto_lead_shovel": {
+      "textures": "textures/items/lead_shovel"
+    },
+    "gto_lead_lumberjack_axe": {
+      "textures": "textures/items/lead_lumberjack_axe"
+    },
+    "gto_lead_dagger": {
+      "textures": "textures/items/lead_dagger"
+    },
+    "gto_lead_rapier": {
+      "textures": "textures/items/lead_rapier"
+    },
+    "gto_lead_greatsword": {
+      "textures": "textures/items/lead_greatsword"
+    },
+    "gto_lead_sword": {
+      "textures": "textures/items/lead_sword"
+    },
+    "gto_lead_pickaxe": {
+      "textures": "textures/items/lead_pickaxe"
+    },
+    "gto_lead_shovel_basic": {
+      "textures": "textures/items/lead_shovel_basic"
+    },
+    "gto_lead_hoe": {
+      "textures": "textures/items/lead_hoe"
+    },
+    "gto_silver_hammer": {
+      "textures": "textures/items/silver_hammer"
+    },
+    "gto_silver_shears": {
+      "textures": "textures/items/silver_shears"
+    },
+    "gto_silver_scythe": {
+      "textures": "textures/items/silver_scythe"
+    },
+    "gto_silver_shovel": {
+      "textures": "textures/items/silver_shovel"
+    },
+    "gto_silver_lumberjack_axe": {
+      "textures": "textures/items/silver_lumberjack_axe"
+    },
+    "gto_silver_dagger": {
+      "textures": "textures/items/silver_dagger"
+    },
+    "gto_silver_rapier": {
+      "textures": "textures/items/silver_rapier"
+    },
+    "gto_silver_greatsword": {
+      "textures": "textures/items/silver_greatsword"
+    },
+    "gto_silver_sword": {
+      "textures": "textures/items/silver_sword"
+    },
+    "gto_silver_pickaxe": {
+      "textures": "textures/items/silver_pickaxe"
+    },
+    "gto_silver_shovel_basic": {
+      "textures": "textures/items/silver_shovel_basic"
+    },
+    "gto_silver_hoe": {
+      "textures": "textures/items/silver_hoe"
+    },
+    "gto_nickel_hammer": {
+      "textures": "textures/items/nickel_hammer"
+    },
+    "gto_nickel_shears": {
+      "textures": "textures/items/nickel_shears"
+    },
+    "gto_nickel_scythe": {
+      "textures": "textures/items/nickel_scythe"
+    },
+    "gto_nickel_shovel": {
+      "textures": "textures/items/nickel_shovel"
+    },
+    "gto_nickel_lumberjack_axe": {
+      "textures": "textures/items/nickel_lumberjack_axe"
+    },
+    "gto_nickel_dagger": {
+      "textures": "textures/items/nickel_dagger"
+    },
+    "gto_nickel_rapier": {
+      "textures": "textures/items/nickel_rapier"
+    },
+    "gto_nickel_greatsword": {
+      "textures": "textures/items/nickel_greatsword"
+    },
+    "gto_nickel_sword": {
+      "textures": "textures/items/nickel_sword"
+    },
+    "gto_nickel_pickaxe": {
+      "textures": "textures/items/nickel_pickaxe"
+    },
+    "gto_nickel_shovel_basic": {
+      "textures": "textures/items/nickel_shovel_basic"
+    },
+    "gto_nickel_hoe": {
+      "textures": "textures/items/nickel_hoe"
+    },
+    "gto_platinum_hammer": {
+      "textures": "textures/items/platinum_hammer"
+    },
+    "gto_platinum_shears": {
+      "textures": "textures/items/platinum_shears"
+    },
+    "gto_platinum_scythe": {
+      "textures": "textures/items/platinum_scythe"
+    },
+    "gto_platinum_shovel": {
+      "textures": "textures/items/platinum_shovel"
+    },
+    "gto_platinum_lumberjack_axe": {
+      "textures": "textures/items/platinum_lumberjack_axe"
+    },
+    "gto_platinum_dagger": {
+      "textures": "textures/items/platinum_dagger"
+    },
+    "gto_platinum_rapier": {
+      "textures": "textures/items/platinum_rapier"
+    },
+    "gto_platinum_greatsword": {
+      "textures": "textures/items/platinum_greatsword"
+    },
+    "gto_platinum_sword": {
+      "textures": "textures/items/platinum_sword"
+    },
+    "gto_platinum_pickaxe": {
+      "textures": "textures/items/platinum_pickaxe"
+    },
+    "gto_platinum_shovel_basic": {
+      "textures": "textures/items/platinum_shovel_basic"
+    },
+    "gto_platinum_hoe": {
+      "textures": "textures/items/platinum_hoe"
+    },
+    "gto_uranium_hammer": {
+      "textures": "textures/items/uranium_hammer"
+    },
+    "gto_uranium_shears": {
+      "textures": "textures/items/uranium_shears"
+    },
+    "gto_uranium_scythe": {
+      "textures": "textures/items/uranium_scythe"
+    },
+    "gto_uranium_shovel": {
+      "textures": "textures/items/uranium_shovel"
+    },
+    "gto_uranium_lumberjack_axe": {
+      "textures": "textures/items/uranium_lumberjack_axe"
+    },
+    "gto_uranium_dagger": {
+      "textures": "textures/items/uranium_dagger"
+    },
+    "gto_uranium_rapier": {
+      "textures": "textures/items/uranium_rapier"
+    },
+    "gto_uranium_greatsword": {
+      "textures": "textures/items/uranium_greatsword"
+    },
+    "gto_uranium_sword": {
+      "textures": "textures/items/uranium_sword"
+    },
+    "gto_uranium_pickaxe": {
+      "textures": "textures/items/uranium_pickaxe"
+    },
+    "gto_uranium_shovel_basic": {
+      "textures": "textures/items/uranium_shovel_basic"
+    },
+    "gto_uranium_hoe": {
+      "textures": "textures/items/uranium_hoe"
+    },
+    "gto_titanium_hammer": {
+      "textures": "textures/items/titanium_hammer"
+    },
+    "gto_titanium_shears": {
+      "textures": "textures/items/titanium_shears"
+    },
+    "gto_titanium_scythe": {
+      "textures": "textures/items/titanium_scythe"
+    },
+    "gto_titanium_shovel": {
+      "textures": "textures/items/titanium_shovel"
+    },
+    "gto_titanium_lumberjack_axe": {
+      "textures": "textures/items/titanium_lumberjack_axe"
+    },
+    "gto_titanium_dagger": {
+      "textures": "textures/items/titanium_dagger"
+    },
+    "gto_titanium_rapier": {
+      "textures": "textures/items/titanium_rapier"
+    },
+    "gto_titanium_greatsword": {
+      "textures": "textures/items/titanium_greatsword"
+    },
+    "gto_titanium_sword": {
+      "textures": "textures/items/titanium_sword"
+    },
+    "gto_titanium_pickaxe": {
+      "textures": "textures/items/titanium_pickaxe"
+    },
+    "gto_titanium_shovel_basic": {
+      "textures": "textures/items/titanium_shovel_basic"
+    },
+    "gto_titanium_hoe": {
+      "textures": "textures/items/titanium_hoe"
+    },
+    "gto_wood_hammer": {
+      "textures": "textures/items/wood_hammer"
+    },
+    "gto_wood_shears": {
+      "textures": "textures/items/wood_shears"
+    },
+    "gto_wood_scythe": {
+      "textures": "textures/items/wood_scythe"
+    },
+    "gto_wood_excavator": {
+      "textures": "textures/items/wood_excavator"
+    },
+    "gto_wood_lumberjack_axe": {
+      "textures": "textures/items/wood_lumberjack_axe"
+    },
+    "gto_wood_dagger": {
+      "textures": "textures/items/wood_dagger"
+    },
+    "gto_wood_rapier": {
+      "textures": "textures/items/wood_rapier"
+    },
+    "gto_wood_greatsword": {
+      "textures": "textures/items/wood_greatsword"
+    },
+    "gto_stone_hammer": {
+      "textures": "textures/items/stone_hammer"
+    },
+    "gto_stone_shears": {
+      "textures": "textures/items/stone_shears"
+    },
+    "gto_stone_scythe": {
+      "textures": "textures/items/stone_scythe"
+    },
+    "gto_stone_excavator": {
+      "textures": "textures/items/stone_excavator"
+    },
+    "gto_stone_lumberjack_axe": {
+      "textures": "textures/items/stone_lumberjack_axe"
+    },
+    "gto_stone_dagger": {
+      "textures": "textures/items/stone_dagger"
+    },
+    "gto_stone_rapier": {
+      "textures": "textures/items/stone_rapier"
+    },
+    "gto_stone_greatsword": {
+      "textures": "textures/items/stone_greatsword"
+    },
+    "gto_copper_hammer": {
+      "textures": "textures/items/copper_hammer"
+    },
+    "gto_copper_shears": {
+      "textures": "textures/items/copper_shears"
+    },
+    "gto_copper_scythe": {
+      "textures": "textures/items/copper_scythe"
+    },
+    "gto_copper_excavator": {
+      "textures": "textures/items/copper_excavator"
+    },
+    "gto_copper_lumberjack_axe": {
+      "textures": "textures/items/copper_lumberjack_axe"
+    },
+    "gto_copper_dagger": {
+      "textures": "textures/items/copper_dagger"
+    },
+    "gto_copper_rapier": {
+      "textures": "textures/items/copper_rapier"
+    },
+    "gto_copper_greatsword": {
+      "textures": "textures/items/copper_greatsword"
+    },
+    "gto_iron_hammer": {
+      "textures": "textures/items/iron_hammer"
+    },
+    "gto_iron_shears": {
+      "textures": "textures/items/iron_shears"
+    },
+    "gto_iron_scythe": {
+      "textures": "textures/items/iron_scythe"
+    },
+    "gto_iron_excavator": {
+      "textures": "textures/items/iron_excavator"
+    },
+    "gto_iron_lumberjack_axe": {
+      "textures": "textures/items/iron_lumberjack_axe"
+    },
+    "gto_iron_dagger": {
+      "textures": "textures/items/iron_dagger"
+    },
+    "gto_iron_rapier": {
+      "textures": "textures/items/iron_rapier"
+    },
+    "gto_iron_greatsword": {
+      "textures": "textures/items/iron_greatsword"
+    },
+    "gto_gold_hammer": {
+      "textures": "textures/items/gold_hammer"
+    },
+    "gto_gold_shears": {
+      "textures": "textures/items/gold_shears"
+    },
+    "gto_gold_scythe": {
+      "textures": "textures/items/gold_scythe"
+    },
+    "gto_gold_excavator": {
+      "textures": "textures/items/gold_excavator"
+    },
+    "gto_gold_lumberjack_axe": {
+      "textures": "textures/items/gold_lumberjack_axe"
+    },
+    "gto_gold_dagger": {
+      "textures": "textures/items/gold_dagger"
+    },
+    "gto_gold_rapier": {
+      "textures": "textures/items/gold_rapier"
+    },
+    "gto_gold_greatsword": {
+      "textures": "textures/items/gold_greatsword"
+    },
+    "gto_diamond_hammer": {
+      "textures": "textures/items/diamond_hammer"
+    },
+    "gto_diamond_shears": {
+      "textures": "textures/items/diamond_shears"
+    },
+    "gto_diamond_scythe": {
+      "textures": "textures/items/diamond_scythe"
+    },
+    "gto_diamond_excavator": {
+      "textures": "textures/items/diamond_excavator"
+    },
+    "gto_diamond_lumberjack_axe": {
+      "textures": "textures/items/diamond_lumberjack_axe"
+    },
+    "gto_diamond_dagger": {
+      "textures": "textures/items/diamond_dagger"
+    },
+    "gto_diamond_rapier": {
+      "textures": "textures/items/diamond_rapier"
+    },
+    "gto_diamond_greatsword": {
+      "textures": "textures/items/diamond_greatsword"
+    },
+    "gto_netherite_hammer": {
+      "textures": "textures/items/netherite_hammer"
+    },
+    "gto_netherite_shears": {
+      "textures": "textures/items/netherite_shears"
+    },
+    "gto_netherite_scythe": {
+      "textures": "textures/items/netherite_scythe"
+    },
+    "gto_netherite_excavator": {
+      "textures": "textures/items/netherite_excavator"
+    },
+    "gto_netherite_lumberjack_axe": {
+      "textures": "textures/items/netherite_lumberjack_axe"
+    },
+    "gto_netherite_dagger": {
+      "textures": "textures/items/netherite_dagger"
+    },
+    "gto_netherite_rapier": {
+      "textures": "textures/items/netherite_rapier"
+    },
+    "gto_netherite_greatsword": {
+      "textures": "textures/items/netherite_greatsword"
+    },
+    "gto_emerald_hammer": {
+      "textures": "textures/items/emerald_hammer"
+    },
+    "gto_emerald_shears": {
+      "textures": "textures/items/emerald_shears"
+    },
+    "gto_emerald_scythe": {
+      "textures": "textures/items/emerald_scythe"
+    },
+    "gto_emerald_excavator": {
+      "textures": "textures/items/emerald_excavator"
+    },
+    "gto_emerald_lumberjack_axe": {
+      "textures": "textures/items/emerald_lumberjack_axe"
+    },
+    "gto_emerald_dagger": {
+      "textures": "textures/items/emerald_dagger"
+    },
+    "gto_emerald_rapier": {
+      "textures": "textures/items/emerald_rapier"
+    },
+    "gto_emerald_greatsword": {
+      "textures": "textures/items/emerald_greatsword"
+    },
+    "gto_emerald_sword": {
+      "textures": "textures/items/emerald_sword"
+    },
+    "gto_emerald_pickaxe": {
+      "textures": "textures/items/emerald_pickaxe"
+    },
+    "gto_emerald_shovel": {
+      "textures": "textures/items/emerald_shovel"
+    },
+    "gto_emerald_hoe": {
+      "textures": "textures/items/emerald_hoe"
+    },
+    "gto_redstone_hammer": {
+      "textures": "textures/items/redstone_hammer"
+    },
+    "gto_redstone_shears": {
+      "textures": "textures/items/redstone_shears"
+    },
+    "gto_redstone_scythe": {
+      "textures": "textures/items/redstone_scythe"
+    },
+    "gto_redstone_excavator": {
+      "textures": "textures/items/redstone_excavator"
+    },
+    "gto_redstone_lumberjack_axe": {
+      "textures": "textures/items/redstone_lumberjack_axe"
+    },
+    "gto_redstone_dagger": {
+      "textures": "textures/items/redstone_dagger"
+    },
+    "gto_redstone_rapier": {
+      "textures": "textures/items/redstone_rapier"
+    },
+    "gto_redstone_greatsword": {
+      "textures": "textures/items/redstone_greatsword"
+    },
+    "gto_redstone_sword": {
+      "textures": "textures/items/redstone_sword"
+    },
+    "gto_redstone_pickaxe": {
+      "textures": "textures/items/redstone_pickaxe"
+    },
+    "gto_redstone_shovel": {
+      "textures": "textures/items/redstone_shovel"
+    },
+    "gto_redstone_hoe": {
+      "textures": "textures/items/redstone_hoe"
+    },
+    "gto_lapis_hammer": {
+      "textures": "textures/items/lapis_hammer"
+    },
+    "gto_lapis_shears": {
+      "textures": "textures/items/lapis_shears"
+    },
+    "gto_lapis_scythe": {
+      "textures": "textures/items/lapis_scythe"
+    },
+    "gto_lapis_excavator": {
+      "textures": "textures/items/lapis_excavator"
+    },
+    "gto_lapis_lumberjack_axe": {
+      "textures": "textures/items/lapis_lumberjack_axe"
+    },
+    "gto_lapis_dagger": {
+      "textures": "textures/items/lapis_dagger"
+    },
+    "gto_lapis_rapier": {
+      "textures": "textures/items/lapis_rapier"
+    },
+    "gto_lapis_greatsword": {
+      "textures": "textures/items/lapis_greatsword"
+    },
+    "gto_lapis_sword": {
+      "textures": "textures/items/lapis_sword"
+    },
+    "gto_lapis_pickaxe": {
+      "textures": "textures/items/lapis_pickaxe"
+    },
+    "gto_lapis_shovel": {
+      "textures": "textures/items/lapis_shovel"
+    },
+    "gto_lapis_hoe": {
+      "textures": "textures/items/lapis_hoe"
+    },
+    "gto_tin_helmet": {
+      "textures": "textures/items/tin_helmet"
+    },
+    "gto_tin_chestplate": {
+      "textures": "textures/items/tin_chestplate"
+    },
+    "gto_tin_leggings": {
+      "textures": "textures/items/tin_leggings"
+    },
+    "gto_tin_boots": {
+      "textures": "textures/items/tin_boots"
+    },
+    "gto_aluminum_helmet": {
+      "textures": "textures/items/aluminum_helmet"
+    },
+    "gto_aluminum_chestplate": {
+      "textures": "textures/items/aluminum_chestplate"
+    },
+    "gto_aluminum_leggings": {
+      "textures": "textures/items/aluminum_leggings"
+    },
+    "gto_aluminum_boots": {
+      "textures": "textures/items/aluminum_boots"
+    },
+    "gto_zinc_helmet": {
+      "textures": "textures/items/zinc_helmet"
+    },
+    "gto_zinc_chestplate": {
+      "textures": "textures/items/zinc_chestplate"
+    },
+    "gto_zinc_leggings": {
+      "textures": "textures/items/zinc_leggings"
+    },
+    "gto_zinc_boots": {
+      "textures": "textures/items/zinc_boots"
+    },
+    "gto_lead_helmet": {
+      "textures": "textures/items/lead_helmet"
+    },
+    "gto_lead_chestplate": {
+      "textures": "textures/items/lead_chestplate"
+    },
+    "gto_lead_leggings": {
+      "textures": "textures/items/lead_leggings"
+    },
+    "gto_lead_boots": {
+      "textures": "textures/items/lead_boots"
+    },
+    "gto_silver_helmet": {
+      "textures": "textures/items/silver_helmet"
+    },
+    "gto_silver_chestplate": {
+      "textures": "textures/items/silver_chestplate"
+    },
+    "gto_silver_leggings": {
+      "textures": "textures/items/silver_leggings"
+    },
+    "gto_silver_boots": {
+      "textures": "textures/items/silver_boots"
+    },
+    "gto_nickel_helmet": {
+      "textures": "textures/items/nickel_helmet"
+    },
+    "gto_nickel_chestplate": {
+      "textures": "textures/items/nickel_chestplate"
+    },
+    "gto_nickel_leggings": {
+      "textures": "textures/items/nickel_leggings"
+    },
+    "gto_nickel_boots": {
+      "textures": "textures/items/nickel_boots"
+    },
+    "gto_platinum_helmet": {
+      "textures": "textures/items/platinum_helmet"
+    },
+    "gto_platinum_chestplate": {
+      "textures": "textures/items/platinum_chestplate"
+    },
+    "gto_platinum_leggings": {
+      "textures": "textures/items/platinum_leggings"
+    },
+    "gto_platinum_boots": {
+      "textures": "textures/items/platinum_boots"
+    },
+    "gto_uranium_helmet": {
+      "textures": "textures/items/uranium_helmet"
+    },
+    "gto_uranium_chestplate": {
+      "textures": "textures/items/uranium_chestplate"
+    },
+    "gto_uranium_leggings": {
+      "textures": "textures/items/uranium_leggings"
+    },
+    "gto_uranium_boots": {
+      "textures": "textures/items/uranium_boots"
+    },
+    "gto_titanium_helmet": {
+      "textures": "textures/items/titanium_helmet"
+    },
+    "gto_titanium_chestplate": {
+      "textures": "textures/items/titanium_chestplate"
+    },
+    "gto_titanium_leggings": {
+      "textures": "textures/items/titanium_leggings"
+    },
+    "gto_titanium_boots": {
+      "textures": "textures/items/titanium_boots"
+    },
+    "gto_emerald_helmet": {
+      "textures": "textures/items/emerald_helmet"
+    },
+    "gto_emerald_chestplate": {
+      "textures": "textures/items/emerald_chestplate"
+    },
+    "gto_emerald_leggings": {
+      "textures": "textures/items/emerald_leggings"
+    },
+    "gto_emerald_boots": {
+      "textures": "textures/items/emerald_boots"
+    },
+    "gto_redstone_helmet": {
+      "textures": "textures/items/redstone_helmet"
+    },
+    "gto_redstone_chestplate": {
+      "textures": "textures/items/redstone_chestplate"
+    },
+    "gto_redstone_leggings": {
+      "textures": "textures/items/redstone_leggings"
+    },
+    "gto_redstone_boots": {
+      "textures": "textures/items/redstone_boots"
+    },
+    "gto_lapis_helmet": {
+      "textures": "textures/items/lapis_helmet"
+    },
+    "gto_lapis_chestplate": {
+      "textures": "textures/items/lapis_chestplate"
+    },
+    "gto_lapis_leggings": {
+      "textures": "textures/items/lapis_leggings"
+    },
+    "gto_lapis_boots": {
+      "textures": "textures/items/lapis_boots"
+    },
+    "gto_tin_ingot": {
+      "textures": "textures/items/tin_ingot"
+    },
+    "gto_raw_tin": {
+      "textures": "textures/items/raw_tin"
+    },
+    "gto_tin_nugget": {
+      "textures": "textures/items/tin_nugget"
+    },
+    "gto_aluminum_ingot": {
+      "textures": "textures/items/aluminum_ingot"
+    },
+    "gto_raw_aluminum": {
+      "textures": "textures/items/raw_aluminum"
+    },
+    "gto_aluminum_nugget": {
+      "textures": "textures/items/aluminum_nugget"
+    },
+    "gto_zinc_ingot": {
+      "textures": "textures/items/zinc_ingot"
+    },
+    "gto_raw_zinc": {
+      "textures": "textures/items/raw_zinc"
+    },
+    "gto_zinc_nugget": {
+      "textures": "textures/items/zinc_nugget"
+    },
+    "gto_lead_ingot": {
+      "textures": "textures/items/lead_ingot"
+    },
+    "gto_raw_lead": {
+      "textures": "textures/items/raw_lead"
+    },
+    "gto_lead_nugget": {
+      "textures": "textures/items/lead_nugget"
+    },
+    "gto_silver_ingot": {
+      "textures": "textures/items/silver_ingot"
+    },
+    "gto_raw_silver": {
+      "textures": "textures/items/raw_silver"
+    },
+    "gto_silver_nugget": {
+      "textures": "textures/items/silver_nugget"
+    },
+    "gto_nickel_ingot": {
+      "textures": "textures/items/nickel_ingot"
+    },
+    "gto_raw_nickel": {
+      "textures": "textures/items/raw_nickel"
+    },
+    "gto_nickel_nugget": {
+      "textures": "textures/items/nickel_nugget"
+    },
+    "gto_platinum_ingot": {
+      "textures": "textures/items/platinum_ingot"
+    },
+    "gto_raw_platinum": {
+      "textures": "textures/items/raw_platinum"
+    },
+    "gto_platinum_nugget": {
+      "textures": "textures/items/platinum_nugget"
+    },
+    "gto_uranium_ingot": {
+      "textures": "textures/items/uranium_ingot"
+    },
+    "gto_raw_uranium": {
+      "textures": "textures/items/raw_uranium"
+    },
+    "gto_uranium_nugget": {
+      "textures": "textures/items/uranium_nugget"
+    },
+    "gto_titanium_ingot": {
+      "textures": "textures/items/titanium_ingot"
+    },
+    "gto_raw_titanium": {
+      "textures": "textures/items/raw_titanium"
+    },
+    "gto_titanium_nugget": {
+      "textures": "textures/items/titanium_nugget"
+    },
+    "gto_ruby": {
+      "textures": "textures/items/ruby"
+    },
+    "gto_topaz": {
+      "textures": "textures/items/topaz"
+    },
+    "gto_opal": {
+      "textures": "textures/items/opal"
+    },
+    "gto_peridot": {
+      "textures": "textures/items/peridot"
+    },
+    "gto_sapphire": {
+      "textures": "textures/items/sapphire"
+    },
+    "gto_aquamarine": {
+      "textures": "textures/items/aquamarine"
+    },
+    "gto_rose_quartz": {
+      "textures": "textures/items/rose_quartz"
+    },
+    "gto_beheading_tome_1": {
+      "textures": "textures/items/beheading_tome_1"
+    },
+    "gto_beheading_tome_2": {
+      "textures": "textures/items/beheading_tome_2"
+    },
+    "gto_beheading_tome_3": {
+      "textures": "textures/items/beheading_tome_3"
+    },
+    "gto_beheading_tome_4": {
+      "textures": "textures/items/beheading_tome_4"
+    },
+    "gto_beheading_tome_5": {
+      "textures": "textures/items/beheading_tome_5"
+    },
+    "gto_trophy_head": {
+      "textures": "textures/items/trophy_head"
+    },
+    "gto_copper_powder_small": {
+      "textures": "textures/items/copper_powder_small"
+    },
+    "gto_gold_powder_small": {
+      "textures": "textures/items/gold_powder_small"
+    },
+    "gto_iron_powder_small": {
+      "textures": "textures/items/iron_powder_small"
+    },
+    "gto_lapis_powder_small": {
+      "textures": "textures/items/lapis_powder_small"
+    },
+    "gto_tin_powder_small": {
+      "textures": "textures/items/tin_powder_small"
+    },
+    "gto_tin_powder_medium": {
+      "textures": "textures/items/tin_powder_medium"
+    },
+    "gto_tin_powder_large": {
+      "textures": "textures/items/tin_powder_large"
+    },
+    "gto_aluminum_powder_small": {
+      "textures": "textures/items/aluminum_powder_small"
+    },
+    "gto_aluminum_powder_medium": {
+      "textures": "textures/items/aluminum_powder_medium"
+    },
+    "gto_aluminum_powder_large": {
+      "textures": "textures/items/aluminum_powder_large"
+    },
+    "gto_zinc_powder_small": {
+      "textures": "textures/items/zinc_powder_small"
+    },
+    "gto_zinc_powder_medium": {
+      "textures": "textures/items/zinc_powder_medium"
+    },
+    "gto_zinc_powder_large": {
+      "textures": "textures/items/zinc_powder_large"
+    },
+    "gto_lead_powder_small": {
+      "textures": "textures/items/lead_powder_small"
+    },
+    "gto_lead_powder_medium": {
+      "textures": "textures/items/lead_powder_medium"
+    },
+    "gto_lead_powder_large": {
+      "textures": "textures/items/lead_powder_large"
+    },
+    "gto_silver_powder_small": {
+      "textures": "textures/items/silver_powder_small"
+    },
+    "gto_silver_powder_medium": {
+      "textures": "textures/items/silver_powder_medium"
+    },
+    "gto_silver_powder_large": {
+      "textures": "textures/items/silver_powder_large"
+    },
+    "gto_nickel_powder_small": {
+      "textures": "textures/items/nickel_powder_small"
+    },
+    "gto_nickel_powder_medium": {
+      "textures": "textures/items/nickel_powder_medium"
+    },
+    "gto_nickel_powder_large": {
+      "textures": "textures/items/nickel_powder_large"
+    },
+    "gto_platinum_powder_small": {
+      "textures": "textures/items/platinum_powder_small"
+    },
+    "gto_platinum_powder_medium": {
+      "textures": "textures/items/platinum_powder_medium"
+    },
+    "gto_platinum_powder_large": {
+      "textures": "textures/items/platinum_powder_large"
+    },
+    "gto_uranium_powder_small": {
+      "textures": "textures/items/uranium_powder_small"
+    },
+    "gto_uranium_powder_medium": {
+      "textures": "textures/items/uranium_powder_medium"
+    },
+    "gto_uranium_powder_large": {
+      "textures": "textures/items/uranium_powder_large"
+    },
+    "gto_titanium_powder_small": {
+      "textures": "textures/items/titanium_powder_small"
+    },
+    "gto_titanium_powder_medium": {
+      "textures": "textures/items/titanium_powder_medium"
+    },
+    "gto_titanium_powder_large": {
+      "textures": "textures/items/titanium_powder_large"
+    }
+  }
+}

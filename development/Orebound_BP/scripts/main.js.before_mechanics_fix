@@ -1,0 +1,394 @@
+import { world, system, ItemStack, BlockTypes } from "@minecraft/server";
+import { ROLES, GREAT_BASE } from "./data.js";
+import "./gems.js";
+
+// ===== Orebound =====
+const METALS = {
+  tin: ["tin"],
+  silver: ["silver"],
+  lead: ["lead"],
+  nickel: ["nickel"],
+  aluminum: ["aluminum", "aluminium"],
+  zinc: ["zinc"],
+  platinum: ["platinum"],
+  titanium: ["titanium"],
+  uranium: ["uranium"],
+};
+
+const UNBREAKABLE = new Set([
+  "minecraft:bedrock", "minecraft:barrier", "minecraft:command_block", "minecraft:chain_command_block",
+  "minecraft:repeating_command_block", "minecraft:structure_block", "minecraft:reinforced_deepslate",
+  "minecraft:end_portal_frame", "minecraft:end_portal", "minecraft:portal", "minecraft:mob_spawner",
+  "minecraft:jigsaw", "minecraft:light_block",
+]);
+
+function toolType(item) {
+  return item ? ROLES[item.typeId] : undefined;
+}
+
+function getBlock(dim, x, y, z) {
+  try {
+    return dim.getBlock({ x, y, z });
+  } catch {
+    return undefined;
+  }
+}
+
+function isPick(b) {
+  return b.hasTag("stone") || b.hasTag("metal") || b.hasTag("minecraft:is_pickaxe_item_destructible");
+}
+function isShovelable(b) {
+  return (
+    b.hasTag("dirt") || b.hasTag("sand") || b.hasTag("gravel") || b.hasTag("minecraft:is_shovel_item_destructible")
+  );
+}
+function isLog(id) {
+  return id.includes("_log") || id.includes("_stem") || id.includes("_wood") || id.includes("_hyphae");
+}
+function isLeaf(id) {
+  return id.includes("leaves");
+}
+
+function destroy(dim, x, y, z) {
+  if (![x, y, z].every(Number.isFinite)) return false;
+  try {
+    dim.runCommand(`setblock ${Math.trunc(x)} ${Math.trunc(y)} ${Math.trunc(z)} air destroy`);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function useDurability(player, amount) {
+  const inv = player.getComponent("inventory")?.container;
+  if (!inv) return;
+  const slot = player.selectedSlotIndex;
+  const item = inv.getItem(slot);
+  if (!item) return;
+  const dur = item.getComponent("minecraft:durability");
+  if (!dur) return;
+  dur.damage = Math.min(dur.maxDurability, dur.damage + amount);
+  if (dur.damage >= dur.maxDurability) {
+    inv.setItem(slot, undefined);
+    player.playSound("random.break");
+  } else {
+    inv.setItem(slot, item);
+  }
+}
+
+function remaining(item) {
+  const dur = item.getComponent("minecraft:durability");
+  return dur ? dur.maxDurability - dur.damage : 0;
+}
+
+// 3x3 plane perpendicular to the direction the player is looking
+function planeOffsets(player) {
+  const rot = player.getRotation();
+  const out = [];
+  if (Math.abs(rot.x) > 50) {
+    for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) out.push([a, 0, b]);
+  } else {
+    const yaw = (rot.y * Math.PI) / 180;
+    const dx = -Math.sin(yaw);
+    const dz = Math.cos(yaw);
+    if (Math.abs(dx) > Math.abs(dz)) {
+      for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) out.push([0, a, b]);
+    } else {
+      for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) out.push([a, b, 0]);
+    }
+  }
+  return out;
+}
+
+function areaBreak(player, origin, dim, test, item) {
+  let count = 0;
+  const budget = remaining(item) - 1;
+  for (const [ox, oy, oz] of planeOffsets(player)) {
+    if (ox === 0 && oy === 0 && oz === 0) continue;
+    if (count >= budget) break;
+    const b = getBlock(dim, origin.x + ox, origin.y + oy, origin.z + oz);
+    if (!b || b.isAir || b.isLiquid || UNBREAKABLE.has(b.typeId) || !test(b)) continue;
+    if (destroy(dim, b.x, b.y, b.z)) count++;
+  }
+  return count;
+}
+
+function chopTree(player, origin, dim, item) {
+  const budget = Math.min(remaining(item) - 1, 256);
+  const seen = new Set([`${origin.x},${origin.y},${origin.z}`]);
+  const queue = [origin];
+  let head = 0;
+  let count = 0;
+  while (head < queue.length && count < budget) {
+    const cur = queue[head++];
+    for (let dx = -1; dx <= 1; dx++)
+      for (let dy = -1; dy <= 1; dy++)
+        for (let dz = -1; dz <= 1; dz++) {
+          const x = cur.x + dx, y = cur.y + dy, z = cur.z + dz;
+          const key = `${x},${y},${z}`;
+          if (seen.has(key)) continue;
+          seen.add(key);
+          const b = getBlock(dim, x, y, z);
+          if (!b || !isLog(b.typeId)) continue;
+          if (count >= budget) continue;
+          if (destroy(dim, x, y, z)) {
+            count++;
+            queue.push({ x, y, z });
+          }
+        }
+  }
+  return count;
+}
+
+function cutLeaves(player, origin, dim, item) {
+  const budget = remaining(item) - 1;
+  let count = 0;
+  const R = 3;
+  for (let dx = -R; dx <= R; dx++)
+    for (let dy = -R; dy <= R; dy++)
+      for (let dz = -R; dz <= R; dz++) {
+        if (count >= budget) return count;
+        if (dx === 0 && dy === 0 && dz === 0) continue;
+        const b = getBlock(dim, origin.x + dx, origin.y + dy, origin.z + dz);
+        if (!b || !isLeaf(b.typeId)) continue;
+        if (destroy(dim, b.x, b.y, b.z)) count++;
+      }
+  return count;
+}
+
+// ===== Unify drops from other addons' ores =====
+function metalOf(name) {
+  for (const [metal, aliases] of Object.entries(METALS)) {
+    if (aliases.some((a) => name.includes(a))) return metal;
+  }
+  return undefined;
+}
+
+function isForeign(id) {
+  return !id.startsWith("minecraft:") && !id.startsWith("gto:");
+}
+
+function unifyDrops(dim, loc) {
+  let items;
+  try {
+    items = dim.getEntities({ type: "minecraft:item", location: loc, maxDistance: 4 });
+  } catch {
+    return;
+  }
+  for (const e of items) {
+    try {
+      const stack = e.getComponent("minecraft:item")?.itemStack;
+      if (!stack || !isForeign(stack.typeId)) continue;
+      const name = stack.typeId.split(":")[1];
+      const metal = metalOf(name);
+      if (!metal) continue;
+      let newId;
+      if (name.includes("raw")) newId = `gto:raw_${metal}`;
+      else if (name.includes("ingot")) newId = `gto:${metal}_ingot`;
+      else if (name.includes("nugget")) newId = `gto:${metal}_nugget`;
+      if (!newId) continue;
+      const pos = e.location;
+      const amount = stack.amount;
+      e.remove();
+      dim.spawnItem(new ItemStack(newId, amount), pos);
+    } catch {
+      /* entity vanished */
+    }
+  }
+}
+
+world.afterEvents.playerBreakBlock.subscribe((ev) => {
+  const { player, block, dimension, brokenBlockPermutation: perm, itemStackAfterBreak: item } = ev;
+  const id = perm.type.id;
+  const loc = { x: block.x, y: block.y, z: block.z };
+
+
+  // Foreign ore (from another addon) -> unify its drops
+  if (isForeign(id) && id.includes("ore")) {
+    system.runTimeout(() => unifyDrops(dimension, loc), 2);
+  }
+
+  const type = toolType(item);
+  if (!type || player.isSneaking) return; // sneak = break a single block
+
+  let used = 0;
+  if (type === "hammer" && (perm.hasTag("stone") || perm.hasTag("metal") || perm.hasTag("minecraft:is_pickaxe_item_destructible"))) {
+    used = areaBreak(player, loc, dimension, isPick, item);
+  } else if (type === "shovel" && (perm.hasTag("dirt") || perm.hasTag("sand") || perm.hasTag("gravel") || perm.hasTag("minecraft:is_shovel_item_destructible"))) {
+    used = areaBreak(player, loc, dimension, isShovelable, item);
+  } else if (type === "battle_axe" && isLog(id)) {
+    used = chopTree(player, loc, dimension, item);
+  } else if (type === "battle_axe" && /ore/.test(id)) {
+    used = areaBreak(player, loc, dimension, (b) => /ore/.test(b.typeId), item);
+  } else if (type === "scythe" && isLeaf(id)) {
+    used = cutLeaves(player, loc, dimension, item);
+  }
+  if (used > 0) useDurability(player, used);
+});
+
+// ===== Announce detected foreign ores =====
+world.afterEvents.playerSpawn.subscribe((ev) => {
+  if (!ev.initialSpawn) return;
+  try {
+    const foreign = BlockTypes.getAll().filter((t) => isForeign(t.id) && /_ore|ore_/.test(t.id));
+    if (foreign.length > 0) {
+      ev.player.sendMessage(
+        `§6[Orebound]§r Detectei §e${foreign.length}§r minérios de outros addons. Os drops de metais compatíveis serão unificados.`
+      );
+    }
+  } catch {
+    /* BlockTypes unavailable */
+  }
+});
+
+// ===== Rapier propulsion: grounded launch and repeatable mid-air impulse =====
+const rapierCooldown = new Map();
+const RAPIER_RE = /^gto:[a-z_]+_rapier$/;
+world.afterEvents.itemUse.subscribe((ev) => {
+  const player = ev.source;
+  if (!player || player.typeId !== "minecraft:player" || !RAPIER_RE.test(ev.itemStack?.typeId ?? "")) return;
+  const now = system.currentTick;
+  const until = rapierCooldown.get(player.id) ?? 0;
+  if (now < until) return;
+  rapierCooldown.set(player.id, now + 8);
+  try {
+    const dir = player.getViewDirection();
+    const horizontal = Math.hypot(dir.x, dir.z) || 1;
+    player.applyImpulse({ x: (dir.x / horizontal) * 1.25, y: 0.72 + Math.max(0, dir.y) * 0.22, z: (dir.z / horizontal) * 1.25 });
+    player.playSound("item.trident.riptide_1");
+    useDurability(player, 1);
+  } catch { /* player or movement component unavailable */ }
+});
+world.afterEvents.playerLeave.subscribe((ev) => rapierCooldown.delete(ev.playerId));
+
+// ===== Beheading (greatsword decapitation) =====
+const ROMAN = ["", "I", "II", "III", "IV", "V"];
+const GREAT_RE = { test: (id) => id in GREAT_BASE };
+const TOME_RE = /^gto:beheading_tome_([1-5])$/;
+const HEADS = {
+  "minecraft:zombie": "minecraft:zombie_head", "minecraft:husk": "minecraft:zombie_head",
+  "minecraft:drowned": "minecraft:zombie_head", "minecraft:zombie_villager": "minecraft:zombie_head",
+  "minecraft:skeleton": "minecraft:skeleton_skull", "minecraft:stray": "minecraft:skeleton_skull",
+  "minecraft:bogged": "minecraft:skeleton_skull", "minecraft:wither_skeleton": "minecraft:wither_skeleton_skull",
+  "minecraft:creeper": "minecraft:creeper_head", "minecraft:piglin": "minecraft:piglin_head",
+  "minecraft:piglin_brute": "minecraft:piglin_head", "minecraft:ender_dragon": "minecraft:dragon_head",
+  "minecraft:player": "minecraft:player_head",
+};
+const plain = (s) => s.replace(/§./g, "");
+
+function getBeheading(item) {
+  for (const l of item.getLore()) {
+    const m = /Beheading (V|IV|III|II|I)\b/.exec(plain(l));
+    if (m) return ROMAN.indexOf(m[1]);
+  }
+  return 0;
+}
+function setBeheading(item, lvl) {
+  const lore = item.getLore().filter((l) => !/Beheading/.test(plain(l)));
+  lore.push(`§r§7Beheading ${ROMAN[lvl]}`);
+  item.setLore(lore);
+}
+function beheadChance(item) {
+  const base = GREAT_BASE[item.typeId];
+  if (base === undefined) return 0;
+  return Math.min(50, base + 5 * getBeheading(item));
+}
+function say(player, text) {
+  try { player.onScreenDisplay.setActionBar(text); } catch { /* ignore */ }
+}
+
+// Using a tome applies Beheading to a greatsword (off-hand first, otherwise the first one in the inventory)
+world.afterEvents.itemUse.subscribe((ev) => {
+  const player = ev.source;
+  const tomeM = TOME_RE.exec(ev.itemStack?.typeId ?? "");
+  if (!tomeM || player.typeId !== "minecraft:player") return;
+  const tl = +tomeM[1];
+  const eq = player.getComponent("equippable");
+  const inv = player.getComponent("inventory")?.container;
+  if (!inv) return;
+  let target; let where;
+  const off = eq?.getEquipment("Offhand");
+  if (off && GREAT_RE.test(off.typeId)) { target = off; where = { off: true }; }
+  else {
+    for (let i = 0; i < inv.size; i++) {
+      const it = inv.getItem(i);
+      if (it && GREAT_RE.test(it.typeId)) { target = it; where = { slot: i }; break; }
+    }
+  }
+  if (!target) { say(player, "§cSegure uma Espada Pesada na mão secundária (ou deixe uma no inventário)."); return; }
+  const cur = getBeheading(target);
+  let next;
+  if (cur === 0 || tl > cur) next = tl;
+  else if (tl === cur && cur < 5) next = cur + 1;
+  else { say(player, `§cA espada já tem Beheading ${ROMAN[cur]}.`); return; }
+  setBeheading(target, next);
+  if (where.off) eq.setEquipment("Offhand", target); else inv.setItem(where.slot, target);
+  // consume one tome from the hand
+  const slot = player.selectedSlotIndex;
+  const held = inv.getItem(slot);
+  if (held && TOME_RE.test(held.typeId)) {
+    if (held.amount > 1) { held.amount -= 1; inv.setItem(slot, held); } else inv.setItem(slot, undefined);
+  }
+  say(player, `§6Beheading ${ROMAN[next]} aplicado §7(chance de decapitar: ${beheadChance(target)}%)`);
+});
+
+// Killing with a greatsword may decapitate
+world.afterEvents.entityDie.subscribe((ev) => {
+  const killer = ev.damageSource?.damagingEntity;
+  if (!killer || killer.typeId !== "minecraft:player") return;
+  const weapon = killer.getComponent("equippable")?.getEquipment("Mainhand");
+  if (!weapon || !GREAT_RE.test(weapon.typeId)) return;
+  const chance = beheadChance(weapon);
+  if (Math.random() * 100 >= chance) return;
+  const dead = ev.deadEntity;
+  let dim; let pos; let type;
+  try { dim = dead.dimension; pos = dead.location; type = dead.typeId; } catch { return; }
+  let stack;
+  if (HEADS[type]) {
+    try { stack = new ItemStack(HEADS[type], 1); } catch { stack = undefined; }
+  }
+  if (!stack) {
+    stack = new ItemStack("gto:trophy_head", 1);
+    stack.setLore([`§r§7${type.replace("minecraft:", "").replace(/_/g, " ")}`]);
+  }
+  try {
+    dim.spawnItem(stack, { x: pos.x, y: pos.y + 0.5, z: pos.z });
+    dim.spawnParticle("minecraft:large_explosion", pos);
+  } catch { /* ignore */ }
+  say(killer, "§c✂ Decapitação!");
+});
+
+// ===== Orebound cave crystal growth (per placed/generated cluster block) =====
+const CRYSTAL_IDS = new Set([
+  "gto:crystal_cluster_black",
+  "gto:crystal_cluster_blue",
+  "gto:crystal_cluster_brown",
+  "gto:crystal_cluster_cyan",
+  "gto:crystal_cluster_gray",
+  "gto:crystal_cluster_green",
+  "gto:crystal_cluster_light_blue",
+  "gto:crystal_cluster_light_gray",
+  "gto:crystal_cluster_lime",
+  "gto:crystal_cluster_magenta",
+  "gto:crystal_cluster_orange",
+  "gto:crystal_cluster_pink",
+  "gto:crystal_cluster_purple",
+  "gto:crystal_cluster_red",
+  "gto:crystal_cluster_white",
+  "gto:crystal_cluster_yellow"
+]);
+system.runInterval(() => {
+  for (const player of world.getAllPlayers()) {
+    try {
+      const dim = player.dimension, p = player.location;
+      for (let dx=-12; dx<=12; dx+=3) for (let dy=-8; dy<=8; dy+=4) for (let dz=-12; dz<=12; dz+=3) {
+        const b = getBlock(dim, Math.floor(p.x)+dx, Math.floor(p.y)+dy, Math.floor(p.z)+dz);
+        if (!b || !CRYSTAL_IDS.has(b.typeId)) continue;
+        const stage = b.permutation.getState("gto:growth");
+        if (typeof stage === "number" && stage < 2 && Math.random() < 0.006) {
+          b.setPermutation(b.permutation.withState("gto:growth", stage+1));
+        }
+      }
+    } catch { /* chunk may unload during scan */ }
+  }
+}, 200);

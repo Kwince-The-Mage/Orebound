@@ -1,0 +1,458 @@
+{
+  "resource_pack_name": "gto",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "gto_raw_tin_block": {
+      "textures": "textures/blocks/raw_tin_block"
+    },
+    "gto_raw_aluminum_block": {
+      "textures": "textures/blocks/raw_aluminum_block"
+    },
+    "gto_raw_zinc_block": {
+      "textures": "textures/blocks/raw_zinc_block"
+    },
+    "gto_raw_lead_block": {
+      "textures": "textures/blocks/raw_lead_block"
+    },
+    "gto_raw_silver_block": {
+      "textures": "textures/blocks/raw_silver_block"
+    },
+    "gto_raw_nickel_block": {
+      "textures": "textures/blocks/raw_nickel_block"
+    },
+    "gto_raw_platinum_block": {
+      "textures": "textures/blocks/raw_platinum_block"
+    },
+    "gto_raw_uranium_block": {
+      "textures": "textures/blocks/raw_uranium_block"
+    },
+    "gto_raw_titanium_block": {
+      "textures": "textures/blocks/raw_titanium_block"
+    },
+    "gto_ruby_block": {
+      "textures": "textures/blocks/ruby_block"
+    },
+    "gto_topaz_block": {
+      "textures": "textures/blocks/topaz_block"
+    },
+    "gto_opal_block": {
+      "textures": "textures/blocks/opal_block"
+    },
+    "gto_peridot_block": {
+      "textures": "textures/blocks/peridot_block"
+    },
+    "gto_sapphire_block": {
+      "textures": "textures/blocks/sapphire_block"
+    },
+    "gto_aquamarine_block": {
+      "textures": "textures/blocks/aquamarine_block"
+    },
+    "gto_rose_quartz_block": {
+      "textures": "textures/blocks/rose_quartz_block"
+    },
+    "gto_tin_block": {
+      "textures": "textures/blocks/tin_block"
+    },
+    "gto_aluminum_block": {
+      "textures": "textures/blocks/aluminum_block"
+    },
+    "gto_zinc_block": {
+      "textures": "textures/blocks/zinc_block"
+    },
+    "gto_lead_block": {
+      "textures": "textures/blocks/lead_block"
+    },
+    "gto_silver_block": {
+      "textures": "textures/blocks/silver_block"
+    },
+    "gto_nickel_block": {
+      "textures": "textures/blocks/nickel_block"
+    },
+    "gto_platinum_block": {
+      "textures": "textures/blocks/platinum_block"
+    },
+    "gto_uranium_block": {
+      "textures": "textures/blocks/uranium_block"
+    },
+    "gto_titanium_block": {
+      "textures": "textures/blocks/titanium_block"
+    },
+    "gto_tin_ore": {
+      "textures": "textures/blocks/tin_ore"
+    },
+    "gto_deepslate_tin_ore": {
+      "textures": "textures/blocks/deepslate_tin_ore"
+    },
+    "gto_granite_tin_ore": {
+      "textures": "textures/blocks/granite_tin_ore"
+    },
+    "gto_diorite_tin_ore": {
+      "textures": "textures/blocks/diorite_tin_ore"
+    },
+    "gto_andesite_tin_ore": {
+      "textures": "textures/blocks/andesite_tin_ore"
+    },
+    "gto_aluminum_ore": {
+      "textures": "textures/blocks/aluminum_ore"
+    },
+    "gto_deepslate_aluminum_ore": {
+      "textures": "textures/blocks/deepslate_aluminum_ore"
+    },
+    "gto_granite_aluminum_ore": {
+      "textures": "textures/blocks/granite_aluminum_ore"
+    },
+    "gto_diorite_aluminum_ore": {
+      "textures": "textures/blocks/diorite_aluminum_ore"
+    },
+    "gto_andesite_aluminum_ore": {
+      "textures": "textures/blocks/andesite_aluminum_ore"
+    },
+    "gto_zinc_ore": {
+      "textures": "textures/blocks/zinc_ore"
+    },
+    "gto_deepslate_zinc_ore": {
+      "textures": "textures/blocks/deepslate_zinc_ore"
+    },
+    "gto_granite_zinc_ore": {
+      "textures": "textures/blocks/granite_zinc_ore"
+    },
+    "gto_diorite_zinc_ore": {
+      "textures": "textures/blocks/diorite_zinc_ore"
+    },
+    "gto_andesite_zinc_ore": {
+      "textures": "textures/blocks/andesite_zinc_ore"
+    },
+    "gto_lead_ore": {
+      "textures": "textures/blocks/lead_ore"
+    },
+    "gto_deepslate_lead_ore": {
+      "textures": "textures/blocks/deepslate_lead_ore"
+    },
+    "gto_granite_lead_ore": {
+      "textures": "textures/blocks/granite_lead_ore"
+    },
+    "gto_diorite_lead_ore": {
+      "textures": "textures/blocks/diorite_lead_ore"
+    },
+    "gto_andesite_lead_ore": {
+      "textures": "textures/blocks/andesite_lead_ore"
+    },
+    "gto_silver_ore": {
+      "textures": "textures/blocks/silver_ore"
+    },
+    "gto_deepslate_silver_ore": {
+      "textures": "textures/blocks/deepslate_silver_ore"
+    },
+    "gto_granite_silver_ore": {
+      "textures": "textures/blocks/granite_silver_ore"
+    },
+    "gto_diorite_silver_ore": {
+      "textures": "textures/blocks/diorite_silver_ore"
+    },
+    "gto_andesite_silver_ore": {
+      "textures": "textures/blocks/andesite_silver_ore"
+    },
+    "gto_nickel_ore": {
+      "textures": "textures/blocks/nickel_ore"
+    },
+    "gto_deepslate_nickel_ore": {
+      "textures": "textures/blocks/deepslate_nickel_ore"
+    },
+    "gto_granite_nickel_ore": {
+      "textures": "textures/blocks/granite_nickel_ore"
+    },
+    "gto_diorite_nickel_ore": {
+      "textures": "textures/blocks/diorite_nickel_ore"
+    },
+    "gto_andesite_nickel_ore": {
+      "textures": "textures/blocks/andesite_nickel_ore"
+    },
+    "gto_platinum_ore": {
+      "textures": "textures/blocks/platinum_ore"
+    },
+    "gto_deepslate_platinum_ore": {
+      "textures": "textures/blocks/deepslate_platinum_ore"
+    },
+    "gto_granite_platinum_ore": {
+      "textures": "textures/blocks/granite_platinum_ore"
+    },
+    "gto_diorite_platinum_ore": {
+      "textures": "textures/blocks/diorite_platinum_ore"
+    },
+    "gto_andesite_platinum_ore": {
+      "textures": "textures/blocks/andesite_platinum_ore"
+    },
+    "gto_uranium_ore": {
+      "textures": "textures/blocks/uranium_ore"
+    },
+    "gto_deepslate_uranium_ore": {
+      "textures": "textures/blocks/deepslate_uranium_ore"
+    },
+    "gto_granite_uranium_ore": {
+      "textures": "textures/blocks/granite_uranium_ore"
+    },
+    "gto_diorite_uranium_ore": {
+      "textures": "textures/blocks/diorite_uranium_ore"
+    },
+    "gto_andesite_uranium_ore": {
+      "textures": "textures/blocks/andesite_uranium_ore"
+    },
+    "gto_titanium_ore": {
+      "textures": "textures/blocks/titanium_ore"
+    },
+    "gto_deepslate_titanium_ore": {
+      "textures": "textures/blocks/deepslate_titanium_ore"
+    },
+    "gto_granite_titanium_ore": {
+      "textures": "textures/blocks/granite_titanium_ore"
+    },
+    "gto_diorite_titanium_ore": {
+      "textures": "textures/blocks/diorite_titanium_ore"
+    },
+    "gto_andesite_titanium_ore": {
+      "textures": "textures/blocks/andesite_titanium_ore"
+    },
+    "gto_ruby_ore": {
+      "textures": "textures/blocks/ruby_ore"
+    },
+    "gto_deepslate_ruby_ore": {
+      "textures": "textures/blocks/deepslate_ruby_ore"
+    },
+    "gto_granite_ruby_ore": {
+      "textures": "textures/blocks/granite_ruby_ore"
+    },
+    "gto_diorite_ruby_ore": {
+      "textures": "textures/blocks/diorite_ruby_ore"
+    },
+    "gto_andesite_ruby_ore": {
+      "textures": "textures/blocks/andesite_ruby_ore"
+    },
+    "gto_topaz_ore": {
+      "textures": "textures/blocks/topaz_ore"
+    },
+    "gto_deepslate_topaz_ore": {
+      "textures": "textures/blocks/deepslate_topaz_ore"
+    },
+    "gto_granite_topaz_ore": {
+      "textures": "textures/blocks/granite_topaz_ore"
+    },
+    "gto_diorite_topaz_ore": {
+      "textures": "textures/blocks/diorite_topaz_ore"
+    },
+    "gto_andesite_topaz_ore": {
+      "textures": "textures/blocks/andesite_topaz_ore"
+    },
+    "gto_opal_ore": {
+      "textures": "textures/blocks/opal_ore"
+    },
+    "gto_deepslate_opal_ore": {
+      "textures": "textures/blocks/deepslate_opal_ore"
+    },
+    "gto_granite_opal_ore": {
+      "textures": "textures/blocks/granite_opal_ore"
+    },
+    "gto_diorite_opal_ore": {
+      "textures": "textures/blocks/diorite_opal_ore"
+    },
+    "gto_andesite_opal_ore": {
+      "textures": "textures/blocks/andesite_opal_ore"
+    },
+    "gto_peridot_ore": {
+      "textures": "textures/blocks/peridot_ore"
+    },
+    "gto_deepslate_peridot_ore": {
+      "textures": "textures/blocks/deepslate_peridot_ore"
+    },
+    "gto_granite_peridot_ore": {
+      "textures": "textures/blocks/granite_peridot_ore"
+    },
+    "gto_diorite_peridot_ore": {
+      "textures": "textures/blocks/diorite_peridot_ore"
+    },
+    "gto_andesite_peridot_ore": {
+      "textures": "textures/blocks/andesite_peridot_ore"
+    },
+    "gto_sapphire_ore": {
+      "textures": "textures/blocks/sapphire_ore"
+    },
+    "gto_deepslate_sapphire_ore": {
+      "textures": "textures/blocks/deepslate_sapphire_ore"
+    },
+    "gto_granite_sapphire_ore": {
+      "textures": "textures/blocks/granite_sapphire_ore"
+    },
+    "gto_diorite_sapphire_ore": {
+      "textures": "textures/blocks/diorite_sapphire_ore"
+    },
+    "gto_andesite_sapphire_ore": {
+      "textures": "textures/blocks/andesite_sapphire_ore"
+    },
+    "gto_aquamarine_ore": {
+      "textures": "textures/blocks/aquamarine_ore"
+    },
+    "gto_deepslate_aquamarine_ore": {
+      "textures": "textures/blocks/deepslate_aquamarine_ore"
+    },
+    "gto_granite_aquamarine_ore": {
+      "textures": "textures/blocks/granite_aquamarine_ore"
+    },
+    "gto_diorite_aquamarine_ore": {
+      "textures": "textures/blocks/diorite_aquamarine_ore"
+    },
+    "gto_andesite_aquamarine_ore": {
+      "textures": "textures/blocks/andesite_aquamarine_ore"
+    },
+    "gto_rose_quartz_ore": {
+      "textures": "textures/blocks/rose_quartz_ore"
+    },
+    "gto_deepslate_rose_quartz_ore": {
+      "textures": "textures/blocks/deepslate_rose_quartz_ore"
+    },
+    "gto_granite_rose_quartz_ore": {
+      "textures": "textures/blocks/granite_rose_quartz_ore"
+    },
+    "gto_diorite_rose_quartz_ore": {
+      "textures": "textures/blocks/diorite_rose_quartz_ore"
+    },
+    "gto_andesite_rose_quartz_ore": {
+      "textures": "textures/blocks/andesite_rose_quartz_ore"
+    },
+    "gto_granite_coal_ore": {
+      "textures": "textures/blocks/granite_coal_ore"
+    },
+    "gto_diorite_coal_ore": {
+      "textures": "textures/blocks/diorite_coal_ore"
+    },
+    "gto_andesite_coal_ore": {
+      "textures": "textures/blocks/andesite_coal_ore"
+    },
+    "gto_granite_copper_ore": {
+      "textures": "textures/blocks/granite_copper_ore"
+    },
+    "gto_diorite_copper_ore": {
+      "textures": "textures/blocks/diorite_copper_ore"
+    },
+    "gto_andesite_copper_ore": {
+      "textures": "textures/blocks/andesite_copper_ore"
+    },
+    "gto_granite_iron_ore": {
+      "textures": "textures/blocks/granite_iron_ore"
+    },
+    "gto_diorite_iron_ore": {
+      "textures": "textures/blocks/diorite_iron_ore"
+    },
+    "gto_andesite_iron_ore": {
+      "textures": "textures/blocks/andesite_iron_ore"
+    },
+    "gto_granite_gold_ore": {
+      "textures": "textures/blocks/granite_gold_ore"
+    },
+    "gto_diorite_gold_ore": {
+      "textures": "textures/blocks/diorite_gold_ore"
+    },
+    "gto_andesite_gold_ore": {
+      "textures": "textures/blocks/andesite_gold_ore"
+    },
+    "gto_granite_redstone_ore": {
+      "textures": "textures/blocks/granite_redstone_ore"
+    },
+    "gto_diorite_redstone_ore": {
+      "textures": "textures/blocks/diorite_redstone_ore"
+    },
+    "gto_andesite_redstone_ore": {
+      "textures": "textures/blocks/andesite_redstone_ore"
+    },
+    "gto_granite_lapis_ore": {
+      "textures": "textures/blocks/granite_lapis_ore"
+    },
+    "gto_diorite_lapis_ore": {
+      "textures": "textures/blocks/diorite_lapis_ore"
+    },
+    "gto_andesite_lapis_ore": {
+      "textures": "textures/blocks/andesite_lapis_ore"
+    },
+    "gto_granite_diamond_ore": {
+      "textures": "textures/blocks/granite_diamond_ore"
+    },
+    "gto_diorite_diamond_ore": {
+      "textures": "textures/blocks/diorite_diamond_ore"
+    },
+    "gto_andesite_diamond_ore": {
+      "textures": "textures/blocks/andesite_diamond_ore"
+    },
+    "gto_granite_emerald_ore": {
+      "textures": "textures/blocks/granite_emerald_ore"
+    },
+    "gto_diorite_emerald_ore": {
+      "textures": "textures/blocks/diorite_emerald_ore"
+    },
+    "gto_andesite_emerald_ore": {
+      "textures": "textures/blocks/andesite_emerald_ore"
+    },
+    "gto_rose_quartz_block_top": {
+      "textures": "textures/blocks/rose_quartz_block_top"
+    },
+    "gto_rose_quartz_block_bottom": {
+      "textures": "textures/blocks/rose_quartz_block_bottom"
+    },
+    "gto_rose_quartz_bricks": {
+      "textures": "textures/blocks/rose_quartz_bricks"
+    },
+    "gto_chiseled_rose_quartz": {
+      "textures": "textures/blocks/chiseled_rose_quartz"
+    },
+    "gto_chiseled_rose_quartz_top": {
+      "textures": "textures/blocks/chiseled_rose_quartz_top"
+    },
+    "gto_crystal_white": {
+      "textures": "textures/blocks/crystal_white"
+    },
+    "gto_crystal_orange": {
+      "textures": "textures/blocks/crystal_orange"
+    },
+    "gto_crystal_magenta": {
+      "textures": "textures/blocks/crystal_magenta"
+    },
+    "gto_crystal_light_blue": {
+      "textures": "textures/blocks/crystal_light_blue"
+    },
+    "gto_crystal_yellow": {
+      "textures": "textures/blocks/crystal_yellow"
+    },
+    "gto_crystal_lime": {
+      "textures": "textures/blocks/crystal_lime"
+    },
+    "gto_crystal_pink": {
+      "textures": "textures/blocks/crystal_pink"
+    },
+    "gto_crystal_gray": {
+      "textures": "textures/blocks/crystal_gray"
+    },
+    "gto_crystal_light_gray": {
+      "textures": "textures/blocks/crystal_light_gray"
+    },
+    "gto_crystal_cyan": {
+      "textures": "textures/blocks/crystal_cyan"
+    },
+    "gto_crystal_purple": {
+      "textures": "textures/blocks/crystal_purple"
+    },
+    "gto_crystal_blue": {
+      "textures": "textures/blocks/crystal_blue"
+    },
+    "gto_crystal_brown": {
+      "textures": "textures/blocks/crystal_brown"
+    },
+    "gto_crystal_green": {
+      "textures": "textures/blocks/crystal_green"
+    },
+    "gto_crystal_red": {
+      "textures": "textures/blocks/crystal_red"
+    },
+    "gto_crystal_black": {
+      "textures": "textures/blocks/crystal_black"
+    }
+  }
+}

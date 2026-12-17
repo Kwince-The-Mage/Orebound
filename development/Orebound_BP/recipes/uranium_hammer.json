@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "gto:uranium_hammer"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "BIB",
+      " S ",
+      " S "
+    ],
+    "key": {
+      "B": {
+        "item": "gto:uranium_block"
+      },
+      "I": {
+        "item": "gto:uranium_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "gto:uranium_hammer",
+      "count": 1
+    }
+  }
+}

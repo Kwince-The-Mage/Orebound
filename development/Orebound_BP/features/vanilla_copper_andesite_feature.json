@@ -1,0 +1,17 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "gto:vanilla_copper_andesite_feature"
+    },
+    "count": 8,
+    "replace_rules": [
+      {
+        "places_block": "gto:andesite_copper_ore",
+        "may_replace": [
+          "minecraft:andesite"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "gto:uranium_nugget_from_ingot"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "gto:uranium_ingot"
+      }
+    ],
+    "result": {
+      "item": "gto:uranium_nugget",
+      "count": 9
+    }
+  }
+}

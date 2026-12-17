@@ -1,0 +1,14 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "gto:deepslate_silver_ore_smelt"
+    },
+    "tags": [
+      "furnace",
+      "blast_furnace"
+    ],
+    "input": "gto:deepslate_silver_ore",
+    "output": "gto:silver_ingot"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "gto:titanium_hammer"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "BIB",
+      " S ",
+      " S "
+    ],
+    "key": {
+      "B": {
+        "item": "gto:titanium_block"
+      },
+      "I": {
+        "item": "gto:titanium_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "gto:titanium_hammer",
+      "count": 1
+    }
+  }
+}

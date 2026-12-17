@@ -1,0 +1,35 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:single_block_feature": {
+    "description": {
+      "identifier": "gto:crystal_green_ceiling"
+    },
+    "places_block": {
+      "name": "gto:crystal_cluster_green",
+      "states": {
+        "gto:dir": 0
+      }
+    },
+    "enforce_placement_rules": true,
+    "enforce_survivability_rules": true,
+    "may_replace": [
+      "minecraft:air"
+    ],
+    "may_attach_to": {
+      "min_sides_must_attach": 1,
+      "auto_rotate": false,
+      "top": [
+        "minecraft:stone",
+        "minecraft:deepslate",
+        "minecraft:andesite",
+        "minecraft:diorite",
+        "minecraft:granite",
+        "minecraft:tuff",
+        "minecraft:calcite",
+        "minecraft:dripstone_block",
+        "minecraft:basalt",
+        "minecraft:smooth_basalt"
+      ]
+    }
+  }
+}

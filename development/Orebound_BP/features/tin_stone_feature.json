@@ -1,0 +1,17 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "gto:tin_stone_feature"
+    },
+    "count": 9,
+    "replace_rules": [
+      {
+        "places_block": "gto:tin_ore",
+        "may_replace": [
+          "minecraft:stone"
+        ]
+      }
+    ]
+  }
+}

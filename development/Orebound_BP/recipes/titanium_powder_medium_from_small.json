@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "gto:titanium_powder_medium_from_small"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "PPP",
+      "PPP",
+      "PPP"
+    ],
+    "key": {
+      "P": {
+        "item": "gto:titanium_powder_small"
+      }
+    },
+    "result": {
+      "item": "gto:titanium_powder_medium",
+      "count": 1
+    }
+  }
+}

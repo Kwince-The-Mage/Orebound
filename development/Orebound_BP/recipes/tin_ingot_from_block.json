@@ -1,0 +1,20 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "gto:tin_ingot_from_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "gto:tin_block"
+      }
+    ],
+    "result": {
+      "item": "gto:tin_ingot",
+      "count": 9
+    }
+  }
+}

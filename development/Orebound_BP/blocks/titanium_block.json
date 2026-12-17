@@ -1,0 +1,30 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "gto:titanium_block",
+      "menu_category": {
+        "category": "construction",
+        "group": "itemGroup.name.ore"
+      }
+    },
+    "components": {
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "gto_titanium_block",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 5.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:map_color": "#7e86aa",
+      "tag:metal": {},
+      "tag:minecraft:is_pickaxe_item_destructible": {}
+    }
+  }
+}

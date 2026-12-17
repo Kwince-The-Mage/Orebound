@@ -1,0 +1,17 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "gto:peridot_deepslate_feature"
+    },
+    "count": 5,
+    "replace_rules": [
+      {
+        "places_block": "gto:deepslate_peridot_ore",
+        "may_replace": [
+          "minecraft:deepslate"
+        ]
+      }
+    ]
+  }
+}

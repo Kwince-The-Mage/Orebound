@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "gto:silver_powder_large_from_medium"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "PPP",
+      "PPP",
+      "PPP"
+    ],
+    "key": {
+      "P": {
+        "item": "gto:silver_powder_medium"
+      }
+    },
+    "result": {
+      "item": "gto:silver_powder_large",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "gto:silver_hammer"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "BIB",
+      " S ",
+      " S "
+    ],
+    "key": {
+      "B": {
+        "item": "gto:silver_block"
+      },
+      "I": {
+        "item": "gto:silver_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "gto:silver_hammer",
+      "count": 1
+    }
+  }
+}
