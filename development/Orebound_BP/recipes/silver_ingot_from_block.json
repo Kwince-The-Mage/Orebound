@@ -1,0 +1,20 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "gto:silver_ingot_from_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "gto:silver_block"
+      }
+    ],
+    "result": {
+      "item": "gto:silver_ingot",
+      "count": 9
+    }
+  }
+}

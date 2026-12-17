@@ -1,0 +1,261 @@
+{
+  "namespace": "orebound",
+  "status": "design_only",
+  "notes": [
+    "Alturas preservadas das especificações históricas do Orebound.",
+    "Pesos, tamanhos de veios e probabilidades ainda não definidos.",
+    "Rochas hospedeiras registradas; implementação requer testes no Bedrock."
+  ],
+  "host_rocks": [
+    "stone",
+    "deepslate",
+    "diorite",
+    "granite",
+    "andesite"
+  ],
+  "ores": [
+    {
+      "id": "aluminio",
+      "name": "Alumínio",
+      "block_id": "orebound:aluminio_ore",
+      "raw_item_id": "orebound:raw_aluminio",
+      "min_y": 0,
+      "max_y": 90,
+      "primary_layer": "stone",
+      "host_rocks": [
+        "stone",
+        "deepslate",
+        "diorite",
+        "granite",
+        "andesite"
+      ],
+      "generation": {
+        "enabled": false,
+        "vein_size": null,
+        "attempts_per_chunk": null,
+        "weight": null
+      },
+      "drops": {
+        "silk_touch": "self",
+        "fortune": "pending",
+        "raw_quantity": "pending"
+      }
+    },
+    {
+      "id": "estanho",
+      "name": "Estanho",
+      "block_id": "orebound:estanho_ore",
+      "raw_item_id": "orebound:raw_estanho",
+      "min_y": -24,
+      "max_y": 64,
+      "primary_layer": "stone",
+      "host_rocks": [
+        "stone",
+        "deepslate",
+        "diorite",
+        "granite",
+        "andesite"
+      ],
+      "generation": {
+        "enabled": false,
+        "vein_size": null,
+        "attempts_per_chunk": null,
+        "weight": null
+      },
+      "drops": {
+        "silk_touch": "self",
+        "fortune": "pending",
+        "raw_quantity": "pending"
+      }
+    },
+    {
+      "id": "zinco",
+      "name": "Zinco",
+      "block_id": "orebound:zinco_ore",
+      "raw_item_id": "orebound:raw_zinco",
+      "min_y": -32,
+      "max_y": 56,
+      "primary_layer": "stone",
+      "host_rocks": [
+        "stone",
+        "deepslate",
+        "diorite",
+        "granite",
+        "andesite"
+      ],
+      "generation": {
+        "enabled": false,
+        "vein_size": null,
+        "attempts_per_chunk": null,
+        "weight": null
+      },
+      "drops": {
+        "silk_touch": "self",
+        "fortune": "pending",
+        "raw_quantity": "pending"
+      }
+    },
+    {
+      "id": "chumbo",
+      "name": "Chumbo",
+      "block_id": "orebound:chumbo_ore",
+      "raw_item_id": "orebound:raw_chumbo",
+      "min_y": -48,
+      "max_y": 32,
+      "primary_layer": "stone",
+      "host_rocks": [
+        "stone",
+        "deepslate",
+        "diorite",
+        "granite",
+        "andesite"
+      ],
+      "generation": {
+        "enabled": false,
+        "vein_size": null,
+        "attempts_per_chunk": null,
+        "weight": null
+      },
+      "drops": {
+        "silk_touch": "self",
+        "fortune": "pending",
+        "raw_quantity": "pending"
+      }
+    },
+    {
+      "id": "prata",
+      "name": "Prata",
+      "block_id": "orebound:prata_ore",
+      "raw_item_id": "orebound:raw_prata",
+      "min_y": -56,
+      "max_y": 16,
+      "primary_layer": "stone",
+      "host_rocks": [
+        "stone",
+        "deepslate",
+        "diorite",
+        "granite",
+        "andesite"
+      ],
+      "generation": {
+        "enabled": false,
+        "vein_size": null,
+        "attempts_per_chunk": null,
+        "weight": null
+      },
+      "drops": {
+        "silk_touch": "self",
+        "fortune": "pending",
+        "raw_quantity": "pending"
+      }
+    },
+    {
+      "id": "niquel",
+      "name": "Níquel",
+      "block_id": "orebound:niquel_ore",
+      "raw_item_id": "orebound:raw_niquel",
+      "min_y": -64,
+      "max_y": 0,
+      "primary_layer": "stone",
+      "host_rocks": [
+        "stone",
+        "deepslate",
+        "diorite",
+        "granite",
+        "andesite"
+      ],
+      "generation": {
+        "enabled": false,
+        "vein_size": null,
+        "attempts_per_chunk": null,
+        "weight": null
+      },
+      "drops": {
+        "silk_touch": "self",
+        "fortune": "pending",
+        "raw_quantity": "pending"
+      }
+    },
+    {
+      "id": "platina",
+      "name": "Platina",
+      "block_id": "orebound:platina_ore",
+      "raw_item_id": "orebound:raw_platina",
+      "min_y": -60,
+      "max_y": -16,
+      "primary_layer": "deepslate",
+      "host_rocks": [
+        "stone",
+        "deepslate",
+        "diorite",
+        "granite",
+        "andesite"
+      ],
+      "generation": {
+        "enabled": false,
+        "vein_size": null,
+        "attempts_per_chunk": null,
+        "weight": null
+      },
+      "drops": {
+        "silk_touch": "self",
+        "fortune": "pending",
+        "raw_quantity": "pending"
+      }
+    },
+    {
+      "id": "uranio",
+      "name": "Urânio",
+      "block_id": "orebound:uranio_ore",
+      "raw_item_id": "orebound:raw_uranio",
+      "min_y": -64,
+      "max_y": -24,
+      "primary_layer": "deepslate",
+      "host_rocks": [
+        "stone",
+        "deepslate",
+        "diorite",
+        "granite",
+        "andesite"
+      ],
+      "generation": {
+        "enabled": false,
+        "vein_size": null,
+        "attempts_per_chunk": null,
+        "weight": null
+      },
+      "drops": {
+        "silk_touch": "self",
+        "fortune": "pending",
+        "raw_quantity": "pending"
+      }
+    },
+    {
+      "id": "titanio",
+      "name": "Titânio",
+      "block_id": "orebound:titanio_ore",
+      "raw_item_id": "orebound:raw_titanio",
+      "min_y": -64,
+      "max_y": -38,
+      "primary_layer": "deepslate",
+      "host_rocks": [
+        "stone",
+        "deepslate",
+        "diorite",
+        "granite",
+        "andesite"
+      ],
+      "generation": {
+        "enabled": false,
+        "vein_size": null,
+        "attempts_per_chunk": null,
+        "weight": null
+      },
+      "drops": {
+        "silk_touch": "self",
+        "fortune": "pending",
+        "raw_quantity": "pending"
+      }
+    }
+  ]
+}

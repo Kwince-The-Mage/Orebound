@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "gto:silver_chestplate"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "I I",
+      "III",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "gto:silver_ingot"
+      }
+    },
+    "result": {
+      "item": "gto:silver_chestplate",
+      "count": 1
+    }
+  }
+}

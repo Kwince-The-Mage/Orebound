@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "gto:lead_scythe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "IIB",
+      "  S",
+      "  S"
+    ],
+    "key": {
+      "B": {
+        "item": "gto:lead_block"
+      },
+      "I": {
+        "item": "gto:lead_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "gto:lead_scythe",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,11 @@
+
+=== BLOCOS ===
+Identificadores: 150
+Duplicações na categoria: 0
+
+=== ITENS ===
+Identificadores: 436
+Duplicações na categoria: 0
+
+=== JSON INVÁLIDOS ===
+Nenhum

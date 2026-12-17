@@ -1,0 +1,14 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "gto:platinum_smelt"
+    },
+    "tags": [
+      "furnace",
+      "blast_furnace"
+    ],
+    "input": "gto:raw_platinum",
+    "output": "gto:platinum_ingot"
+  }
+}

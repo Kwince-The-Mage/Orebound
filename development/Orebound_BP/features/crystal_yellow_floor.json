@@ -1,0 +1,31 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:single_block_feature": {
+    "description": {
+      "identifier": "gto:crystal_yellow_floor"
+    },
+    "places_block": {
+      "name": "gto:crystal_cluster_yellow",
+      "states": {
+        "gto:dir": 1
+      }
+    },
+    "enforce_placement_rules": true,
+    "enforce_survivability_rules": true,
+    "may_replace": [
+      "minecraft:air"
+    ],
+    "may_place_on": [
+      "minecraft:stone",
+      "minecraft:deepslate",
+      "minecraft:andesite",
+      "minecraft:diorite",
+      "minecraft:granite",
+      "minecraft:tuff",
+      "minecraft:calcite",
+      "minecraft:dripstone_block",
+      "minecraft:basalt",
+      "minecraft:smooth_basalt"
+    ]
+  }
+}

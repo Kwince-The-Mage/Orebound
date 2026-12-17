@@ -1,0 +1,14 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "gto:andesite_nickel_ore_smelt"
+    },
+    "tags": [
+      "furnace",
+      "blast_furnace"
+    ],
+    "input": "gto:andesite_nickel_ore",
+    "output": "gto:nickel_ingot"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "gto:zinc_ingot_from_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "gto:zinc_block"
+      }
+    ],
+    "result": {
+      "item": "gto:zinc_ingot",
+      "count": 9
+    }
+  }
+}

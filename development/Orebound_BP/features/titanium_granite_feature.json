@@ -1,0 +1,17 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "gto:titanium_granite_feature"
+    },
+    "count": 4,
+    "replace_rules": [
+      {
+        "places_block": "gto:granite_titanium_ore",
+        "may_replace": [
+          "minecraft:granite"
+        ]
+      }
+    ]
+  }
+}

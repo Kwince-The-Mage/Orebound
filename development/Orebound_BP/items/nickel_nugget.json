@@ -1,0 +1,20 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "gto:nickel_nugget",
+      "menu_category": {
+        "category": "items",
+        "group": "itemGroup.name.rawResources"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "gto_nickel_nugget"
+        }
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

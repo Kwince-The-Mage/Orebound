@@ -1,0 +1,14 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "gto:andesite_aluminum_ore_smelt"
+    },
+    "tags": [
+      "furnace",
+      "blast_furnace"
+    ],
+    "input": "gto:andesite_aluminum_ore",
+    "output": "gto:aluminum_ingot"
+  }
+}

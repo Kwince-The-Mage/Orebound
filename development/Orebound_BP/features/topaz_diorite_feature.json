@@ -1,0 +1,17 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "gto:topaz_diorite_feature"
+    },
+    "count": 5,
+    "replace_rules": [
+      {
+        "places_block": "gto:diorite_topaz_ore",
+        "may_replace": [
+          "minecraft:diorite"
+        ]
+      }
+    ]
+  }
+}

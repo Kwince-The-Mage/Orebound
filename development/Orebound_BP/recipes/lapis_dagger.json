@@ -1,0 +1,27 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "gto:lapis_dagger"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " I",
+      "S "
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:lapis_lazuli"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "gto:lapis_dagger",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "namespace": "orebound",
+  "status": "design_only",
+  "total_blocks": 45,
+  "host_rocks": [
+    "stone",
+    "deepslate",
+    "diorite",
+    "granite",
+    "andesite"
+  ],
+  "blocks": [
+    {
+      "id": "orebound:aluminio_ore",
+      "name": "Minério de Alumínio",
+      "ore_id": "aluminio",
+      "host_rock": "stone",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:deepslate_aluminio_ore",
+      "name": "Minério de Alumínio",
+      "ore_id": "aluminio",
+      "host_rock": "deepslate",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:diorite_aluminio_ore",
+      "name": "Minério de Alumínio",
+      "ore_id": "aluminio",
+      "host_rock": "diorite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:granite_aluminio_ore",
+      "name": "Minério de Alumínio",
+      "ore_id": "aluminio",
+      "host_rock": "granite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:andesite_aluminio_ore",
+      "name": "Minério de Alumínio",
+      "ore_id": "aluminio",
+      "host_rock": "andesite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:estanho_ore",
+      "name": "Minério de Estanho",
+      "ore_id": "estanho",
+      "host_rock": "stone",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:deepslate_estanho_ore",
+      "name": "Minério de Estanho",
+      "ore_id": "estanho",
+      "host_rock": "deepslate",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:diorite_estanho_ore",
+      "name": "Minério de Estanho",
+      "ore_id": "estanho",
+      "host_rock": "diorite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:granite_estanho_ore",
+      "name": "Minério de Estanho",
+      "ore_id": "estanho",
+      "host_rock": "granite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:andesite_estanho_ore",
+      "name": "Minério de Estanho",
+      "ore_id": "estanho",
+      "host_rock": "andesite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:zinco_ore",
+      "name": "Minério de Zinco",
+      "ore_id": "zinco",
+      "host_rock": "stone",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:deepslate_zinco_ore",
+      "name": "Minério de Zinco",
+      "ore_id": "zinco",
+      "host_rock": "deepslate",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:diorite_zinco_ore",
+      "name": "Minério de Zinco",
+      "ore_id": "zinco",
+      "host_rock": "diorite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:granite_zinco_ore",
+      "name": "Minério de Zinco",
+      "ore_id": "zinco",
+      "host_rock": "granite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:andesite_zinco_ore",
+      "name": "Minério de Zinco",
+      "ore_id": "zinco",
+      "host_rock": "andesite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:chumbo_ore",
+      "name": "Minério de Chumbo",
+      "ore_id": "chumbo",
+      "host_rock": "stone",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:deepslate_chumbo_ore",
+      "name": "Minério de Chumbo",
+      "ore_id": "chumbo",
+      "host_rock": "deepslate",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:diorite_chumbo_ore",
+      "name": "Minério de Chumbo",
+      "ore_id": "chumbo",
+      "host_rock": "diorite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:granite_chumbo_ore",
+      "name": "Minério de Chumbo",
+      "ore_id": "chumbo",
+      "host_rock": "granite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:andesite_chumbo_ore",
+      "name": "Minério de Chumbo",
+      "ore_id": "chumbo",
+      "host_rock": "andesite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:prata_ore",
+      "name": "Minério de Prata",
+      "ore_id": "prata",
+      "host_rock": "stone",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:deepslate_prata_ore",
+      "name": "Minério de Prata",
+      "ore_id": "prata",
+      "host_rock": "deepslate",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:diorite_prata_ore",
+      "name": "Minério de Prata",
+      "ore_id": "prata",
+      "host_rock": "diorite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:granite_prata_ore",
+      "name": "Minério de Prata",
+      "ore_id": "prata",
+      "host_rock": "granite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:andesite_prata_ore",
+      "name": "Minério de Prata",
+      "ore_id": "prata",
+      "host_rock": "andesite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:niquel_ore",
+      "name": "Minério de Níquel",
+      "ore_id": "niquel",
+      "host_rock": "stone",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:deepslate_niquel_ore",
+      "name": "Minério de Níquel",
+      "ore_id": "niquel",
+      "host_rock": "deepslate",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:diorite_niquel_ore",
+      "name": "Minério de Níquel",
+      "ore_id": "niquel",
+      "host_rock": "diorite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:granite_niquel_ore",
+      "name": "Minério de Níquel",
+      "ore_id": "niquel",
+      "host_rock": "granite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:andesite_niquel_ore",
+      "name": "Minério de Níquel",
+      "ore_id": "niquel",
+      "host_rock": "andesite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:platina_ore",
+      "name": "Minério de Platina",
+      "ore_id": "platina",
+      "host_rock": "stone",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:deepslate_platina_ore",
+      "name": "Minério de Platina",
+      "ore_id": "platina",
+      "host_rock": "deepslate",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:diorite_platina_ore",
+      "name": "Minério de Platina",
+      "ore_id": "platina",
+      "host_rock": "diorite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:granite_platina_ore",
+      "name": "Minério de Platina",
+      "ore_id": "platina",
+      "host_rock": "granite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:andesite_platina_ore",
+      "name": "Minério de Platina",
+      "ore_id": "platina",
+      "host_rock": "andesite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:uranio_ore",
+      "name": "Minério de Urânio",
+      "ore_id": "uranio",
+      "host_rock": "stone",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:deepslate_uranio_ore",
+      "name": "Minério de Urânio",
+      "ore_id": "uranio",
+      "host_rock": "deepslate",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:diorite_uranio_ore",
+      "name": "Minério de Urânio",
+      "ore_id": "uranio",
+      "host_rock": "diorite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:granite_uranio_ore",
+      "name": "Minério de Urânio",
+      "ore_id": "uranio",
+      "host_rock": "granite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:andesite_uranio_ore",
+      "name": "Minério de Urânio",
+      "ore_id": "uranio",
+      "host_rock": "andesite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:titanio_ore",
+      "name": "Minério de Titânio",
+      "ore_id": "titanio",
+      "host_rock": "stone",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:deepslate_titanio_ore",
+      "name": "Minério de Titânio",
+      "ore_id": "titanio",
+      "host_rock": "deepslate",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:diorite_titanio_ore",
+      "name": "Minério de Titânio",
+      "ore_id": "titanio",
+      "host_rock": "diorite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:granite_titanio_ore",
+      "name": "Minério de Titânio",
+      "ore_id": "titanio",
+      "host_rock": "granite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    },
+    {
+      "id": "orebound:andesite_titanio_ore",
+      "name": "Minério de Titânio",
+      "ore_id": "titanio",
+      "host_rock": "andesite",
+      "texture": null,
+      "loot_table": null,
+      "implementation": "pending",
+      "generation": "disabled"
+    }
+  ],
+  "pending": [
+    "Texturas oficiais",
+    "Resistência e tempo de mineração",
+    "Ferramenta necessária",
+    "Loot tables",
+    "Testes de importação no Bedrock"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Orebound — Pacote de Comportamento",
+    "description": "Orebound 1.0.11 experimental — addon de minérios, ferramentas, armas e armaduras.",
+    "uuid": "7d3c2a10-5b1e-4c7a-9a55-3f1d0a6b0001",
+    "version": [
+      1,
+      0,
+      11
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      50
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "7d3c2a10-5b1e-4c7a-9a55-3f1d0a6b0002",
+      "version": [
+        1,
+        0,
+        11
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "7d3c2a10-5b1e-4c7a-9a55-3f1d0a6b0003",
+      "version": [
+        1,
+        0,
+        11
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "7d3c2a10-5b1e-4c7a-9a55-3f1d0a6b0004",
+      "version": [
+        1,
+        0,
+        11
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.15.0"
+    }
+  ]
+}

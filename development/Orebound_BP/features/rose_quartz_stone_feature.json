@@ -1,0 +1,17 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "gto:rose_quartz_stone_feature"
+    },
+    "count": 7,
+    "replace_rules": [
+      {
+        "places_block": "gto:rose_quartz_ore",
+        "may_replace": [
+          "minecraft:stone"
+        ]
+      }
+    ]
+  }
+}

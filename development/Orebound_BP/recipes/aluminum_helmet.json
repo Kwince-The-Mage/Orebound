@@ -1,0 +1,24 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "gto:aluminum_helmet"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "III",
+      "I I"
+    ],
+    "key": {
+      "I": {
+        "item": "gto:aluminum_ingot"
+      }
+    },
+    "result": {
+      "item": "gto:aluminum_helmet",
+      "count": 1
+    }
+  }
+}
